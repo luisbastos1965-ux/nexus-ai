@@ -72,8 +72,8 @@ export default function HomePage() {
     void loadProgramManifest().then(setManifest);
     // Depois da hidratação, fora do corpo síncrono do efeito
     queueMicrotask(() => {
-      const saved = loadSessions();
-      setSessions(saved); setActiveId(saved[0]?.id ?? ''); setReady(true);
+            const saved = loadSessions();
+      setSessions(saved); setReady(true);
     });
   }, []);
   useEffect(() => { if (ready) saveSessions(sessions); }, [sessions, ready]);
