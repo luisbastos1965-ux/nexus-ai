@@ -3,6 +3,7 @@ import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import { Newsreader, Archivo } from 'next/font/google';
 import { ArrowDown, ArrowUp, Menu, Pencil, Sparkles, Square } from 'lucide-react';
 import Sidebar from '@/components/layout/Sidebar';
+import MobileDrawer from '@/components/layout/MobileDrawer';
 import TopicPicker from '@/components/chat/TopicPicker';
 import SourceModal from '@/components/chat/SourceModal';
 import Sources from '@/components/chat/Sources';
@@ -72,7 +73,7 @@ export default function HomePage() {
     void loadProgramManifest().then(setManifest);
     // Depois da hidratação, fora do corpo síncrono do efeito
     queueMicrotask(() => {
-            const saved = loadSessions();
+      const saved = loadSessions();
       setSessions(saved); setReady(true);
     });
   }, []);
@@ -169,12 +170,9 @@ export default function HomePage() {
           </div>
         ))}
       </aside>
-      {drawer && (
-        <div className="fixed inset-0 z-40 flex md:hidden">
-          <div className="w-72 max-w-[85vw]"><Sidebar {...side} collapsed={false} onClose={() => setDrawer(false)} /></div>
-          <button className="flex-1 bg-black/50" aria-label="Fechar menu" onClick={() => setDrawer(false)} />
-        </div>
-      )}
+      <MobileDrawer open={drawer} onClose={() => setDrawer(false)}>
+        <Sidebar {...side} collapsed={false} onClose={() => setDrawer(false)} />
+      </MobileDrawer>
       <main className="grid-paper flex min-h-0 min-w-0 flex-1 flex-col">
         <div className="safe-top px-3 md:hidden">
           <button className="btn rounded-lg" onClick={() => setDrawer(true)} aria-label="Abrir menu"><Menu size={20} /></button>
