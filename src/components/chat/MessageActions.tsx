@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { Check, Copy, Plus, Share2, Square, Volume2 } from 'lucide-react';
+import { Check, Copy, Languages, Plus, Share2, Square, Volume2, X } from 'lucide-react';
 import { FOLLOW_UPS } from '@/lib/llm';
 import type { ChatMessage } from '@/lib/storage';
 
@@ -24,6 +24,17 @@ function bestVoice() {
   return voices.sort((a, b) => score(b) - score(a))[0];
 }
 
+const LANGUAGES = [
+  ['en', 'English'], ['es', 'Español'], ['fr', 'Français'], ['it', 'Italiano'], ['de', 'Deutsch'],
+  ['uk', 'Українська'], ['zh', '中文'], ['hi', 'हिन्दी'], ['bn', 'বাংলা'], ['ar', 'العربية'],
+] as const;
+
+// Tradutor integrado no browser (Chrome para computador): ainda não vem nos tipos do TypeScript
+type BrowserTranslator = {
+  create(options: { sourceLanguage: string; targetLanguage: string }): Promise<{ translate(text: string): Promise<string> }>;
+};
+const translatorApi = () => (window as unknown as { Translator?: BrowserTranslator }).Translator;
+
 type Props = {
   message: ChatMessage;
   isLast: boolean;
@@ -36,12 +47,17 @@ export default function MessageActions({ message, isLast, busy, onSend }: Props)
   const [speaking, setSpeaking] = useState(false);
   const [open, setOpen] = useState(false); // barra de ferramentas do "+"
   const [can, setCan] = useState({ speak: false, share: false });
+  const [langs, setLangs] = useState(false);
+  const [translation, setTranslation] = useState<{ lang: string; text: string } | null>(null);
+  const [status, setStatus] = useState('');
+  const [canTranslate, setCanTranslate] = useState(false);
   const reading = useRef(false);
   const chipsRef = useRef<HTMLDivElement>(null);
 
   // Só no cliente: cada botão aparece apenas se o browser o suportar
   useEffect(() => {
     setCan({ speak: 'speechSynthesis' in window, share: typeof navigator.share === 'function' });
+    setCanTranslate(!!translatorApi());
     // pede já a lista de vozes: alguns browsers só a carregam depois do primeiro pedido
     if ('speechSynthesis' in window) window.speechSynthesis.getVoices();
     return () => {
@@ -80,6 +96,23 @@ export default function MessageActions({ message, isLast, busy, onSend }: Props)
     setSpeaking(parts.length > 0);
   }
 
+  async function translate(lang: string) {
+    setTranslation(null);
+    setStatus('A traduzir… na primeira vez, o browser descarrega a língua.');
+    try {
+      const translator = await translatorApi()!.create({ sourceLanguage: 'pt', targetLanguage: lang });
+      // linha a linha, para manter as listas e os parágrafos
+      const lines: string[] = [];
+      for (const line of plain(message.content).split('\n')) {
+        lines.push(line.trim() ? await translator.translate(line) : '');
+      }
+      setTranslation({ lang, text: lines.join('\n') });
+      setStatus('');
+    } catch {
+      setStatus('Não foi possível traduzir para esta língua neste dispositivo.');
+    }
+  }
+
   async function copy() {
     try {
       await navigator.clipboard.writeText(plain(message.content));
@@ -106,9 +139,34 @@ export default function MessageActions({ message, isLast, busy, onSend }: Props)
         {icon(copied ? 'Copiado' : 'Copiar', copied ? <Check size={16} /> : <Copy size={16} className="rotate-180" />, () => void copy())}
         {can.speak && icon(speaking ? 'Parar leitura' : 'Ouvir', speaking ? <Square size={14} /> : <Volume2 size={16} />, listen, speaking)}
         {can.share && icon('Partilhar', <Share2 size={16} />, () => void navigator.share({ text: plain(message.content) }).catch(() => {}))}
+        {canTranslate && !message.quiz && icon('Traduzir', <Languages size={16} />, () => { setLangs(!langs); setTranslation(null); setStatus(''); }, langs)}
         {!!chips.length && icon(open ? 'Fechar ferramentas' : 'Mais ferramentas',
           <Plus size={18} className={`transition-transform ${open ? 'rotate-45' : ''}`} />, () => setOpen(!open), open)}
       </div>
+      {langs && (
+        <div className="rounded-2xl border border-[var(--line)] p-1">
+          {/* uma só linha; em ecrãs estreitos desliza para o lado */}
+          <div className="thin-scrollbar flex justify-between gap-0.5 overflow-x-auto" role="group" aria-label="Traduzir para">
+            {LANGUAGES.map(([code, name]) => (
+              <button key={code} type="button" lang={code} aria-pressed={translation?.lang === code} onClick={() => void translate(code)}
+                className="shrink-0 whitespace-nowrap rounded-xl px-2.5 py-1.5 text-xs hover:bg-[var(--paper)] aria-pressed:bg-[var(--ink)] aria-pressed:text-[var(--sheet)]">
+                {name}
+              </button>
+            ))}
+          </div>
+          {status && <p role="status" className="muted px-2.5 py-2 text-xs">{status}</p>}
+          {translation && (
+            <div className="line mt-1 border-t px-2.5 py-2">
+              <p lang={translation.lang} dir="auto" className="whitespace-pre-line">{translation.text}</p>
+              <div className="muted mt-2 flex items-center justify-between gap-2 text-xs">
+                <span>Tradução automática, pode ter erros</span>
+                <button type="button" aria-label="Fechar tradução" title="Fechar" className="grid h-7 w-7 place-items-center rounded-lg hover:bg-[var(--paper)]"
+                  onClick={() => setTranslation(null)}><X size={14} /></button>
+              </div>
+            </div>
+          )}
+        </div>
+      )}
       {open && !!chips.length && (
         // cada botão estica para a linha ir até ao fim direito da caixa
         <div ref={chipsRef} className="flex w-full flex-wrap gap-2">

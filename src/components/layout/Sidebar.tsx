@@ -1,11 +1,12 @@
 'use client';
 import { useState } from 'react';
-import { Menu, Moon, MoreHorizontal, Sun, PanelLeftClose, Pencil, Pin, Plus, Trash2, X } from 'lucide-react';
+import { Menu, Moon, MoreHorizontal, Sun, PanelLeftClose, Pencil, Pin, Plus, Sparkles, Trash2, X } from 'lucide-react';
 import type { ChatSession } from '@/lib/storage';
 
 interface Props {
   sessions: ChatSession[]; activeId: string; collapsed: boolean;
   dark: boolean; onHome(): void; onTheme(): void; onToggle(): void; onClose?(): void; onNew(): void; onSelect(id: string): void;
+  onAI(): void; aiLabel: string;
   onPin(id: string): void; onRename(id: string, title: string): void; onDelete(id: string): void;
 }
 
@@ -47,6 +48,11 @@ export default function Sidebar(p: Props) {
         </ul>
       )}
       <div className="line mt-auto shrink-0 border-t px-2 pt-2">
+        <button onClick={p.onAI} aria-label={p.aiLabel} title={p.aiLabel}
+          className={`flex h-10 w-full items-center gap-3 rounded-lg text-sm hover:bg-[var(--paper)] ${p.collapsed ? 'justify-center' : 'px-3'}`}>
+          <Sparkles size={18} />
+          {!p.collapsed && p.aiLabel}
+        </button>
         <button onClick={p.onTheme} aria-label={p.dark ? 'Mudar para tema claro' : 'Mudar para tema escuro'}
           className={`flex h-10 w-full items-center gap-3 rounded-lg text-sm hover:bg-[var(--paper)] ${p.collapsed ? 'justify-center' : 'px-3'}`}>
           {p.dark ? <Sun size={18} /> : <Moon size={18} />}

@@ -12,7 +12,7 @@ import MessageActions from '@/components/chat/MessageActions';
 import QuizCards from '@/components/QuizCards';
 import { loadProgramManifest } from '@/lib/rag';
 import { loadSessions, saveSessions, type ChatCitation, type ChatMessage, type ChatSession } from '@/lib/storage';
-import { generateGroundedTutorReply, QUICK_ACTIONS, type QuickActionType } from '@/lib/llm';
+import { generateGroundedTutorReply, QUICK_ACTIONS, hasWebGPU, isWebLLMReady, loadWebLLM, type QuickActionType } from '@/lib/llm';
 import { areaOf, type ProgramManifest } from '@/lib/types';
 
 const display = Newsreader({ subsets: ['latin'], variable: '--font-display' });
@@ -44,6 +44,8 @@ export default function HomePage() {
   const [source, setSource] = useState<ChatCitation | null>(null);
   const [scrolledUp, setScrolledUp] = useState(false);
   const [intro, setIntro] = useState(false); // animação de entrada a correr
+  const [askAI, setAskAI] = useState(false);
+  const [engine, setEngine] = useState('');  // estado do carregamento do WebLLM
   const inputRef = useRef<HTMLInputElement>(null);
   const end = useRef<HTMLDivElement>(null);
 
@@ -55,7 +57,7 @@ export default function HomePage() {
   }, []);
   useEffect(() => { if (ready) saveSessions(sessions); }, [sessions, ready]);
   useEffect(() => {
-    const esc = (e: KeyboardEvent) => { if (e.key === 'Escape') { setDrawer(false); setTools(false); } };
+    const esc = (e: KeyboardEvent) => { if (e.key === 'Escape') { setAskAI(false); setDrawer(false); setTools(false); } };
     window.addEventListener('keydown', esc);
     return () => window.removeEventListener('keydown', esc);
   }, []);
@@ -86,10 +88,17 @@ export default function HomePage() {
       await new Promise((done) => setTimeout(done, Math.min(3500, 600 + size * 1.5)));
       const replyId = crypto.randomUUID();
       if (!r.quiz?.length) setTyping(replyId);
-      add({ role: 'assistant', content: r.text, citations: r.citations, quiz: r.quiz }, replyId);
+      add({ role: 'assistant', content: r.engineLabel === 'WebLLM' ? `${r.text}\n\nParafraseado por WebLLM: confirma nas fontes.` : r.text, citations: r.citations, quiz: r.quiz }, replyId);
     } catch {
       add({ role: 'assistant', content: 'Não foi possível ler as fontes. Tenta enviar de novo.' });
     } finally { setBusy(''); }
+  }
+
+  async function activate() {
+    if (!hasWebGPU()) { setEngine('Sem WebGPU neste dispositivo'); return; }
+    setEngine('A carregar 0%');
+    const error = await loadWebLLM((n) => setEngine(`A carregar ${n}%`));
+    setEngine(error ? `Falhou o carregamento: ${error}` : '');
   }
 
   if (!ready) return null;
@@ -103,6 +112,8 @@ export default function HomePage() {
   const accent = free ? 'var(--SOCIEDADE)' : `var(--${areaOf({ subthemeCode: tp })})`;
   const side = {
     sessions, activeId,
+    onAI: () => { setDrawer(false); setAskAI(true); },
+    aiLabel: isWebLLMReady() ? 'IA ativa' : engine.startsWith('A carregar') ? engine : 'Ativar IA',
     onHome: () => { setActiveId(''); setInput(''); setDrawer(false); },
     onToggle: () => setCollapsed((c) => !c),
     onNew: () => { setDrawer(false); setPicking(true); },
@@ -225,6 +236,23 @@ export default function HomePage() {
           </form>
         </div>
       </main>
+      {askAI && (
+        <div className="fixed inset-0 z-50 grid place-items-center bg-black/50 p-4" role="dialog" aria-modal="true" aria-labelledby="ai-title">
+          <div className="sheet w-full max-w-sm space-y-3 rounded-2xl p-5 text-sm">
+            <h2 id="ai-title" className="text-lg">{isWebLLMReady() ? 'A IA está ativa' : 'Melhorar as respostas com IA?'}</h2>
+            {!isWebLLMReady() && (
+              <p>As respostas podem ficar mais naturais, mas é preciso descarregar um modelo grande (cerca de 1 GB ou mais) para este dispositivo. Usa Wi-Fi. <strong className="mt-2 block text-base">Sem ele, o Nexus continua a funcionar.</strong></p>
+            )}
+            {engine && <p role="status">{engine}</p>}
+            <div className="flex justify-end gap-2">
+              <button type="button" className="rounded-lg px-3 py-2" onClick={() => setAskAI(false)}>{isWebLLMReady() || engine.startsWith('A carregar') ? 'Fechar' : 'Agora não'}</button>
+              {!isWebLLMReady() && (
+                <button type="button" className="rounded-lg bg-[var(--ink)] px-3 py-2 text-[var(--sheet)] disabled:opacity-40" disabled={engine.startsWith('A carregar')} onClick={() => void activate()}>Descarregar e ativar</button>
+              )}
+            </div>
+          </div>
+        </div>
+      )}
       {picking && <TopicPicker manifest={manifest} onPick={startSession} onClose={() => setPicking(false)} />}
       {source && <SourceModal key={source.id} citation={source} onClose={() => setSource(null)} />}
     </div>

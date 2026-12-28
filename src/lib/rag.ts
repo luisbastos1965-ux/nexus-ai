@@ -474,12 +474,15 @@ export async function searchKnowledgeBase(
         share.set(code, (share.get(code) ?? 0) + (strength / sum) * s.weight);
       });
     }
-    const top = [...share].sort((a, b) => b[1] - a[1])[0]?.[0];
-    const main = scored.filter((h) => h.chunk.subthemeCode === top);
-    // Pergunta com dois conceitos de temas diferentes: acrescenta só o que o tema principal não cobre
-    const covered = new Set(main.flatMap((h) => h.terms));
-    const extra = scored.filter((h) => h.chunk.subthemeCode !== top && h.terms.some((t) => !covered.has(t)));
-    results = [...main, ...extra];
+    const ranked = [...share].sort((a, b) => b[1] - a[1]).map(([code]) => code);
+    const best = scored[0]?.total ?? 0;
+    // Vários TP: entram os que têm pelo menos metade da força do melhor excerto
+    const groups = ranked
+      .map((code) => scored.filter((h) => h.chunk.subthemeCode === code))
+      .filter((g) => g.length && g[0].total >= best * 0.5)
+      .slice(0, 3);
+    // Intercala para o limite não ser gasto por um só TP
+    results = [0, 1, 2, 3, 4, 5, 6, 7].flatMap((i) => groups.flatMap((g) => (g[i] ? [g[i]] : [])));
   }
 
   const maxTotal = Math.max(...results.map((h) => h.total), 1);
