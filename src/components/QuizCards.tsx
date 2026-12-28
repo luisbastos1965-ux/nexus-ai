@@ -79,7 +79,7 @@ export default function QuizCards({ messageId, questions }: { messageId: string;
             {chosen && (
               <div role="status" style={{ marginTop: 8 }}>
                 <strong>
-                  {chosen === q.correctOptionId ? 'Nexus: Acertaste!' : `Nexus: Não é essa. A opção certa é «${correct?.label}».`}
+                  {chosen === q.correctOptionId ? 'Nexus: Acertaste!' : `Nexus: Não é essa. A opção certa é «${correct?.label.replace(/\.$/, '')}».`}
                 </strong>
                 <p style={{ margin: '4px 0 0' }}>{q.feedback}</p>
               </div>

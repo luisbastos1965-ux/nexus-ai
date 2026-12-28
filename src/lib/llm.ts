@@ -1,6 +1,6 @@
 import { formatCitation, getChunksByFilter, loadBlockDataset, normalizeText, searchKnowledgeBase, type QueryTerm } from './rag';
 import { areaOf, type BlockChunk, type BlockDataset, type BlockFilter, type QuizQuestion, type Scope, type SubthemeCode } from './types';
-import type { ChatCitation } from './storage';
+import type { ChatCitation, ChatMessage } from './storage';
 
 export type QuickActionType = 'summary' | 'concepts' | 'recovery' | 'quiz';
 
@@ -734,14 +734,211 @@ function quizAsText(questions: QuizQuestion[]): string {
   ].join('\n\n');
 }
 
+// ---------- Conversa básica e seguimentos ----------
+
+type Intent = 'status' | 'greeting' | 'thanks' | 'help' | 'ack' | 'continue' | 'simpler' | 'example' | 'criteria' | 'cross' | 'quiz' | 'concepts';
+
+// A ordem conta: os 3 primeiros ficam à vista, o resto atrás de "Mais"
+export const FOLLOW_UPS = {
+  simpler: 'Mais simples',
+  example: 'Exemplo',
+  quiz: 'Quiz',
+  continue: 'Continua',
+  concepts: 'Conceitos',
+  criteria: 'Critério',
+  cross: 'Outra área',
+} as const;
+
+// Só conta se a mensagem INTEIRA for isto: "olá, o que é a cultura?" segue para a pesquisa
+const INTENTS: [Intent, RegExp][] = [
+  ['status', /^((ola|oi|boas) )?(tudo bem|tudo bom|como estas|como vais|como e que estas|tas bem)$/],
+  ['greeting', /^(ola|oi|boas|bom dia|boa tarde|boa noite|hey|hello)( (nexus|stor|stora|a todos))?$/],
+  ['thanks', /^((ok|boa) )?((muito )?obrigad[oa]|obg|top|fixe|brutal|altamente|valeu)( (nexus|stor|stora|mesmo))?$/],
+  ['help', /^((o que|que e que|q) (e que )?(fazes|podes fazer|sabes fazer)|como (e que )?(funcionas|me podes ajudar)|ajuda( me)?|preciso de ajuda)$/],
+  ['ack', /^(ok|okay|sim|esta bem|ta bem|certo|percebi|entendi)$/],
+  ['continue', /^((ok|sim|e) )?(continua|continuar|diz mais|conta mais|mais|desenvolve|explica melhor)( por favor| pf)?$/],
+  ['simpler', /^((ok|nao percebi|nao entendi) )?((explica )?(isso )?(de (forma|maneira) )?(mais simples|mais facil)|simplifica|nao percebi|nao entendi)( por favor| pf)?$/],
+  ['example', /^((da|dar|diz) )?(me )?(um )?exemplo( pratico| concreto)?( por favor| pf)?$/],
+  ['criteria', /^((verificar|ver|qual e o) )?criterios?( de (aprovacao|avaliacao))?$/],
+  ['cross', /^(cruzar (isto )?com )?outra area$/],
+  ['quiz', /^(faz me um )?quiz( (disto|do tema|deste tema))?$/],
+  ['concepts', /^conceitos( (do|deste) tema)?$/],
+];
+
+// Palavras com outro sentido corrente ("valores baixos"): criariam ligações falsas entre áreas
+const AMBIGUOUS = new Set(['valores', 'pessoa', 'trabalho']);
+
+function detectIntent(prompt: string): Intent | null {
+  const text = normalizeText(prompt).replace(/[.-]/g, ' ').replace(/\s+/g, ' ').trim();
+  return INTENTS.find(([, re]) => re.test(text))?.[0] ?? null;
+}
+
+const SMALL_TALK: Partial<Record<Intent, string>> = {
+  greeting: 'Olá! Sou o Nexus, o teu tutor de Área de Integração. Sobre que tema ou conceito queres falar?',
+  status: 'Tudo bem, obrigado! Pronto para estudar. Que tema de Área de Integração queres ver?',
+  thanks: 'De nada! Se quiseres, pergunta mais sobre o mesmo tema ou muda para outro.',
+  help: 'Respondo a perguntas de Área de Integração com base nas fontes carregadas. Também faço resumos, listas de conceitos-chave, guiões de recuperação e quizzes (no botão de funções). Depois de uma resposta, podes pedir "continua", "mais simples" ou "exemplo prático".',
+  ack: 'Certo. Queres que continue, que diga de forma mais simples ou que procure um exemplo prático?',
+};
+
+function toCitation(h: Candidate): ChatCitation {
+  return {
+    id: h.chunk.id,
+    label: h.citationLabel,
+    subthemeCode: h.chunk.subthemeCode,
+    subthemeTitle: h.chunk.subthemeTitle,
+    sourceTitle: h.chunk.sourceTitle,
+    pageOrSection: h.chunk.pageOrSection,
+    excerpt: h.chunk.content,
+    criteria: h.chunk.assessmentCriteria,
+    area: areaOf(h.chunk),
+    descriptors: h.chunk.competencyDescriptors,
+  };
+}
+
+const answer = (text: string, chunks: BlockChunk[] = []): TutorResponse => ({
+  text,
+  citations: uniqueBySection(
+    chunks.map((chunk) => ({ chunk, score: 0, citationLabel: formatCitation(chunk) })),
+    4
+  ).map(toCitation),
+  engineLabel: 'RAG Local (Fallback)',
+});
+
+// Última resposta com fontes e a pergunta que a originou
+function previousTurn(history: ChatMessage[]): { question: string; ids: string[] } | null {
+  const questionBefore = (i: number) =>
+    history.slice(0, i).reverse().find((m) => m.role === 'user' && !detectIntent(m.content))?.content ?? '';
+
+  for (let i = history.length - 1; i >= 0; i -= 1) {
+    const m = history[i];
+    if (m.role !== 'assistant') continue;
+    if (m.citations?.length) return { question: questionBefore(i), ids: m.citations.map((c) => c.id) };
+    // Uma pergunta sem resposta nas fontes corta o contexto: não se volta a um tema antigo
+    const asked = history[i - 1];
+    if (!asked || !detectIntent(asked.content)) return null;
+  }
+  return null;
+}
+
+const sentencesOf = (c: BlockChunk) => splitSentences(c.content, c.pageOrSection).map(stripLeadingConnector);
+
+// Quiz e conceitos do TP em conversa: reaproveita as ações rápidas
+const topicAction = (action: 'quiz' | 'concepts', code: SubthemeCode) =>
+  generateGroundedTutorReply({ prompt: action, blockFilter: `T${code[0]}` as BlockFilter, subthemeCode: code, action });
+
+async function followUp(intent: Intent, history: ChatMessage[], topic: SubthemeCode | 'ALL'): Promise<TutorResponse> {
+  const turn = previousTurn(history);
+  const all = turn ? await getChunksByFilter('ALL') : [];
+  const cited = all.filter((c) => turn?.ids.includes(c.id));
+  if (!turn || !cited.length) {
+    // Numa sessão com TP escolhido, o quiz e os conceitos não precisam de resposta anterior
+    if ((intent === 'quiz' || intent === 'concepts') && topic !== 'ALL') return topicAction(intent, topic);
+    return answer('Ainda não temos um tema em cima da mesa. Faz primeiro uma pergunta de Área de Integração e depois pede o que precisas.');
+  }
+
+  const code = cited[0].subthemeCode;
+  if (intent === 'quiz' || intent === 'concepts') return topicAction(intent, code);
+  const sameTopic = all.filter((c) => c.subthemeCode === code);
+  const hits = turn.question ? await searchKnowledgeBase(turn.question, 'ALL', { limit: 1 }) : [];
+  const queryTerms = hits[0]?.queryTerms ?? [];
+
+  if (intent === 'continue') {
+    const shown = new Set(history.flatMap((m) => m.citations?.map((c) => c.id) ?? []));
+    const sections = new Set(cited.map(sectionKey));
+    const last = sameTopic.findIndex((c) => c.id === cited[cited.length - 1].id);
+    // Primeiro o resto da mesma secção, depois o que vem a seguir no manual
+    const rest = [...sameTopic.slice(last + 1), ...sameTopic.slice(0, last + 1)]
+      .filter((c) => !shown.has(c.id) && sentencesOf(c).length)
+      .sort((a, b) => Number(sections.has(sectionKey(b))) - Number(sections.has(sectionKey(a))));
+    const used = rest.slice(0, 2);
+    if (!used.length) return answer(`Já não tenho mais excertos novos do TP ${code} para acrescentar.`);
+    return answer(finalizeProse(used.flatMap((c) => sentencesOf(c).slice(0, 3)).join(' ')), used);
+  }
+
+  if (intent === 'simpler') {
+    const asHits: HitLike[] = cited.map((chunk) => ({ chunk }));
+    const lines = selectRelevantSentences(asHits, turn.question, 3, 450, queryTerms);
+    if (!lines.length) return answer('Não consigo encurtar mais este excerto. Abre a fonte para o leres completo.', cited);
+    return answer(['O essencial, em menos frases:', ...lines.map((s) => `- ${finalizeProse(s)}`)].join('\n'), cited);
+  }
+
+  if (intent === 'example') {
+    const marker = /(por exemplo|é o caso d|como acontece\b|exemplo disso|a título de exemplo)/i;
+    const sections = new Set(cited.map(sectionKey));
+    const groups = [cited, sameTopic.filter((c) => sections.has(sectionKey(c))), sameTopic];
+    for (let i = 0; i < groups.length; i += 1) {
+      // Primeiro os exemplos que falam do que foi perguntado
+      const about = (s: string) =>
+        queryTerms.filter((q) => !q.generic && q.forms.some((f) => new RegExp(`\\b${f}\\b`).test(normalizeText(s)))).length;
+      const ranked = groups[i]
+        .flatMap((chunk) => sentencesOf(chunk).filter((s) => marker.test(s)).map((s) => ({ chunk, s, score: about(s) })))
+        .sort((a, b) => b.score - a.score);
+      const found = ranked.slice(0, 2).filter((f, k) => k === 0 || f.score > 0);
+      if (!found.length) continue;
+      const intro = i < 2 ? 'Exemplo tirado das fontes:' : `Sobre esta parte não encontrei um exemplo. Este é de outra secção do TP ${code}:`;
+      return answer(`${intro}\n\n${finalizeProse(found.map((f) => f.s).join(' '))}`, found.map((f) => f.chunk));
+    }
+    return answer(`As fontes carregadas do TP ${code} não trazem um exemplo que eu consiga citar.`, cited);
+  }
+
+  if (intent === 'criteria') {
+    const dataset = await loadBlockDataset(`T${code[0]}` as `T${'1' | '2' | '3' | '4' | '5' | '6' | '7' | '8' | '9'}`, code);
+    const criteria = Array.from(
+      new Set([...sameTopic.map((c) => c.assessmentCriteria ?? ''), ...(dataset?.recoveryGuide?.minimumCriteria ?? [])])
+    ).filter(Boolean);
+    return answer(
+      criteria.length
+        ? [`Critérios de avaliação do TP ${code}:`, ...criteria.map((c) => `- ${c}`)].join('\n')
+        : `As fontes carregadas do TP ${code} não incluem critérios de aprovação. Confirma-os com o professor da disciplina.`,
+      cited
+    );
+  }
+
+  // intent === 'cross': o mesmo conceito noutra área, do mais próximo da resposta para o mais geral
+  const area = areaOf(cited[0]);
+  const sections = new Set(cited.map(sectionKey));
+  const concepts = Array.from(
+    new Set(
+      [
+        ...queryTerms.filter((q) => !q.generic).map((q) => q.term),
+        ...cited.flatMap((c) => c.keywords),
+        ...sameTopic.filter((c) => sections.has(sectionKey(c))).flatMap((c) => c.keywords),
+      ].map(normalizeText)
+    )
+  ).filter((k) => k.length > 4 && !AMBIGUOUS.has(k));
+  const others = all.filter((c) => areaOf(c) !== area);
+
+  for (const concept of concepts) {
+    const mention = new RegExp(`\\b${concept}\\b`);
+    const [best] = others
+      .map((chunk) => ({ chunk, found: sentencesOf(chunk).filter((s) => mention.test(normalizeText(s))) }))
+      .filter((o) => o.found.length)
+      .sort((a, b) => b.found.length - a.found.length);
+    if (!best) continue;
+    const label = { PESSOA: 'A Pessoa', SOCIEDADE: 'A Sociedade', MUNDO: 'O Mundo' }[areaOf(best.chunk)];
+    return answer(
+      `Possível ligação com a área «${label}» (TP ${best.chunk.subthemeCode}), através de «${concept}»:\n\n${finalizeProse(best.found.slice(0, 2).join(' '))}\n\nA ligação foi feita por palavras em comum: confirma se faz sentido para o teu trabalho.`,
+      [best.chunk, cited[0]]
+    );
+  }
+  return answer('Não encontrei nas fontes carregadas uma ligação clara a outra área.', cited);
+}
+
 export async function generateGroundedTutorReply(params: {
   prompt: string;
   blockFilter: BlockFilter;
   subthemeCode?: SubthemeCode | 'ALL';
   action?: QuickActionType;
   scope?: Scope;
+  /** Mensagens anteriores da sessão, para os pedidos de seguimento */
+  history?: ChatMessage[];
 }): Promise<TutorResponse> {
   const { prompt, blockFilter, subthemeCode = 'ALL', action, scope } = params;
+
+  // Antes da pesquisa: cumprimentos, agradecimentos e pedidos de seguimento
+  const intent = action ? null : detectIntent(prompt);
+  if (intent) return SMALL_TALK[intent] ? answer(SMALL_TALK[intent]!) : followUp(intent, params.history ?? [], subthemeCode);
 
   const filter: BlockFilter = scope ? 'ALL' : blockFilter;
   const inScope = (chunk: BlockChunk): boolean =>
@@ -787,18 +984,7 @@ export async function generateGroundedTutorReply(params: {
   );
   const cited = uniqueBySection(pool.filter((h) => usedIds.has(h.chunk.id)), 4);
 
-  const citations: ChatCitation[] = (cited.length ? cited : hitsForCitations).map((h) => ({
-    id: h.chunk.id,
-    label: h.citationLabel,
-    subthemeCode: h.chunk.subthemeCode,
-    subthemeTitle: h.chunk.subthemeTitle,
-    sourceTitle: h.chunk.sourceTitle,
-    pageOrSection: h.chunk.pageOrSection,
-    excerpt: h.chunk.content,
-    criteria: h.chunk.assessmentCriteria,
-    area: areaOf(h.chunk),
-    descriptors: h.chunk.competencyDescriptors,
-  }));
+  const citations: ChatCitation[] = (cited.length ? cited : hitsForCitations).map(toCitation);
 
   if (hitsForSynthesis.length === 0) {
     return {
