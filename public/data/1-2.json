@@ -1,0 +1,958 @@
+{
+  "discipline": "Área de Integração",
+  "blockId": "T1",
+  "code": "1.2",
+  "title": "Pessoa e cultura",
+  "status": "completo",
+  "autor": "Prof. Luís Bastos",
+  "escola": "Profitecla",
+  "fonteFicheiro": "Manual (2).docx",
+  "enquadramento": {
+    "area": "ÁREA I - A PESSOA",
+    "unidadeTematica": "Unidade Temática 1 - O sujeito lógico-psicológico",
+    "temaProblema": "Tema-problema 1.2 - Pessoa e cultura",
+    "descricao": "A presente Unidade Temática organiza-se em torno do conceito de indivíduo: entidade complexa, em que o biológico e o social se entrelaçam, afetando decisivamente as múltiplas dimensões do sujeito humano. Com o Tema-problema 1.2 - Pessoa e cultura pretende-se que o aluno compreenda o caráter congénito e sociocultural da personalidade, pensando e agindo tendo em conta o papel normalizador e controlador dos processos e agentes da socialização e dos padrões de cultura."
+  },
+  "seccoes": [
+    {
+      "ordem": 1,
+      "titulo": "Pessoa e Personalidade",
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "conteudo": "“Pessoa” é todo o ser humano, biológico, mas também social e moral."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A palavra “pessoa” deriva do latim persona, que significa a máscara usada por um ator no teatro clássico. Colocar a máscara ajuda um ator a assumir uma personagem, a desempenhar um determinado papel. Ao espectador, a máscara dá uma ideia do papel que o ator vai representar. Naturalmente, o ator é diferente da personagem e ele pode representar o seu papel bem ou mal."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 1. Máscara utilizada no teatro clássico, Museu Capitolinos de Roma, Itália. Uma máscara dá-nos pistas, evidencia certas características."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Cada um de nós desempenha diversos papéis sociais. Por isso, podemos dizer que usamos diferentes máscaras em função dos diversos papéis que representamos. Podemos ser, em simultâneo e ao longo da vida, diversas personagens: filho/a, neto/a, aluno/a, adepto/a de um clube, chefe, ativista político, etc. A cada papel e personagem corresponde um determinado comportamento: não te comportas da mesma maneira quando estás a passear na rua com os teus amigos ou quando estás à mesa diante dos teus pais. Diferentes personagens, diferentes papéis, diferentes modos de estar."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Pessoa não é só um indivíduo, com a sua herança biológica e características físicas que o definem, mas é, também, o ser que se dá a conhecer pela máscara que usa, isto é, um ser “moldado” pelo meio físico, cultural e social em que vive. Então, ser pessoa é já ser um ente social: existir como pessoa."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Pessoa",
+          "definicao": "Característica do indivíduo dotado de personalidade."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A nossa personalidade relaciona-se com os papéis sociais que representamos nos diversos palcos do mundo social."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "No seu sentido mais comum, a personalidade designa o conjunto de traços psicológicos que caracterizam um indivíduo, tais como os seus gostos e interesses, os seus modos de ser e de estar (como ser extrovertido ou introvertido, por exemplo). Esses traços também se traduzem em certas tendências comportamentais, tornando relativamente previsível o seu modo de ser. Mas o que significa dizer que somos uma pessoa? A pessoa é o ser único que cada um de nós é, um ser diferente dos demais, e que está por detrás da (ou, segundo alguns autores, consiste na) diversidade de papéis e de traços psicológicos de um indivíduo."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 2. Representação de diversos traços de personalidade através de emojis."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Se imaginares a vida como um enorme palco, o termo máscara revela o seu sentido. Será que mostras aos outros, em todas as ocasiões, aquilo que realmente és? Ou, dependendo do contexto e do papel que representas, a tua máscara/personagem vai mudando?"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Na Idade Média, o termo pessoa passou a ter um novo significado, referindo-se a “substância individual de natureza racional” (Boécio, sécs. V-VI). Uma pessoa é, pois, um indivíduo racional dotado de personalidade. A personalidade é o que permite distinguir os indivíduos pelas características próprias de cada um, como as formas de pensar, sentir e agir."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "No século XX, alcançou outros sentidos. Após duas guerras mundiais e períodos de grande convulsão política, social e moral, o conceito de pessoa foi encarado de forma absoluta e o seu valor tornado supremo. O expoente máximo desta nova condição é a Declaração Universal dos Direitos Humanos, proclamada em 1948 pelas Nações Unidas, que promove o valor de cada pessoa, estipulando os seus direitos mais básicos e fundamentais, estando na base de muitas das legislações nacionais de Estados democráticos."
+        },
+        {
+          "tipo": "nota",
+          "titulo": "Sabias que…",
+          "conteudo": "Na Declaração Universal dos Direitos Humanos (1948), promovem-se a dignidade e o valor da pessoa humana, expressando-se os seus direitos fundamentais. O Dia Internacional dos Direitos Humanos é comemorado, desde 1950, no dia 10 de dezembro."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Nos nossos dias, pessoa significa ser humano dotado de direitos e deveres, ou seja, ser autoconsciente e racional. Assim, o termo pessoa está, em geral, associado à existência da capacidade de consciência de si, de racionalidade, de controlo e de capacidade para agir."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Ser pessoa é ser-se um ser humano único, singular e irrepetível. Não existem dois seres humanos iguais, cada um tem as suas características e a sua forma de ver, pensar e agir sobre o mundo, construindo e afirmando a sua identidade em todas as dimensões da vida. Cada pessoa constrói uma identidade que a distingue das demais. É um estado de permanente insatisfação e orientação da ação para a autorrealização."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Pessoa e personalidade são dois termos que se relacionam de forma próxima, embora com diferenças entre eles. A personalidade é mais uma característica que permite distinguir os indivíduos; é como a maneira de “representar” específica de um indivíduo; é a sua “máscara”. Pode ser definida como o conjunto de características psicológicas que determinam a individualidade pessoal e social dos seres humanos. Falar da personalidade de alguém é referirmo-nos a uma maneira de agir esperada em determinadas situações. Representa uma tendência comportamental previsível em face de certas circunstâncias. É a personalidade que torna os nossos comportamentos, de certo modo, congruentes e previsíveis. Já nos referimos, certamente, a alguém afirmando que o seu comportamento é próprio da sua personalidade."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O processo de formação da personalidade é complexo (resulta da interação de inúmeros intervenientes), gradual (a personalidade forma-se ao longo de muitos anos), e único (o processo de formação da personalidade é exclusivo de cada um de nós)."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Esquema: Processo de formação da personalidade (Complexo, Gradual, Único)."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "“A personalidade é um conceito que implica dinamismo e integra todo o processo de crescimento e desenvolvimento do sistema psicológico e físico do indivíduo, em interação com o que o rodeia, e que determina a sua adaptação ao meio, de uma maneira única.” Assim, qualquer indivíduo, ao ser uma pessoa, é portador de uma personalidade única, o que nos permite afirmar que pessoa é a característica do indivíduo dotado de personalidade."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Personalidade",
+          "definicao": "É a organização dinâmica, no interior do indivíduo, dos sistemas psicofísicos que determinam a sua adaptação ao meio, de uma maneira que lhe é única. Pode ser entendida como o sistema de tendências do comportamento total de uma pessoa."
+        }
+      ]
+    },
+    {
+      "ordem": 2,
+      "titulo": "Herança biológica e cultural",
+      "blocos": [
+        {
+          "tipo": "subtitulo",
+          "conteudo": "A formação da personalidade: fatores biológicos e culturais"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Cada pessoa é dotada de personalidade, a qual lhe confere características próprias. A sua formação resulta da interação de diversos fatores, forma-se ao longo da vida e é exclusiva de cada um. Por isso, ela é um processo complexo, gradual e único. Para a formação da nossa personalidade contribuem fundamentalmente dois fatores: o fator biológico, a herança genética, e o fator cultural. Da conjugação dessa dupla herança com a experiência de vida de cada um, resulta o desenvolvimento e estruturação da personalidade individual."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A personalidade constrói-se com base em quatro princípios fundamentais:"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "Totalidade: integra todas as características de um indivíduo (aspetos fisiológicos, morais, psicológicos e sociais);",
+            "Singularidade: diferencia um indivíduo de outros;",
+            "Continuidade: comportamento constante e, muitas vezes, previsível de um indivíduo;",
+            "Dinamismo: reflete o estado de permanente construção dos indivíduos."
+          ]
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Paul Horton e Chester Hunt (1992), Sociologia, Nova Iorque, McGraw-Hill (adaptado)",
+          "texto": "“Como é que um indivíduo chega a uma noção da espécie de pessoa que é? Este conceito do “eu” é desenvolvido através de um processo gradual e complexo que continua ao longo de toda a vida. O conceito é uma imagem que a pessoa forma somente com o auxílio das outras pessoas. Uma criança a quem os familiares e outras pessoas dizem que é bonita, frequentemente e de modo coerente, adquire essa autoimagem, sucedendo o contrário quando as apreciações são negativas. É através das respostas dos outros que a criança decide se é bonita ou feia, inteligente ou não, amada ou rejeitada, artista ou sem jeito nenhum. No entanto, à medida que vamos crescendo, já somos mais críticos e seletivos em relação à imagem que os outros têm de nós. Uma criança pode aferir o seu talento musical pela opinião dos pais, mas, mais tarde, dará valor a especialistas da área musical e ignorará outros.”"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Na base das nossas ações poderá estar o fator biológico, mas facilmente poderemos observar que tudo aquilo que fazemos e o modo como nos comportamos são, simultaneamente, influenciados pela(s) cultura(s) de que fazemos parte. Por exemplo, comer é a resposta a um impulso biológico, mas o modo como o fazemos resulta de opções culturais e pessoais: diferentes rotinas, regras, dietas, hábitos e preferências."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Fioratti, C. (27 janeiro 2021). Gémeos idênticos na verdade não têm o ADN 100% idêntico. Super Interessante. Disponível em www.super.abril.com.br [consult. out 2023] (texto adaptado)",
+          "texto": "“Gémeos idênticos na verdade não têm o ADN 100% idêntico. Gémeos idênticos (ou monozigóticos) originam-se de um único óvulo, que primeiro é fecundado pelo espermatozoide e só então se divide em dois. Por possuírem exatamente a mesma coleção de genes, esses pares de bebés são essenciais para pesquisas em medicina e em psicologia. A razão é simples: se eles são iguais no ADN, quaisquer diferenças entre os dois só podem ser atribuídas a influências externas. Por exemplo: pense numa dupla de gémeos em que um fuma e o outro não. Se apenas o primeiro desenvolver cancro do pulmão, é mais provável que isso tenha ocorrido exclusivamente por influência de algo posterior ao nascimento – no caso, o cigarro. Mas, caso os dois enfrentem a doença, aí é uma boa aposta que os genes também tenham culpa no cartório (embora fumar, é claro, nunca faça bem). Mas, e se os gémeos não fossem exatamente iguais geneticamente? É isso que afirma uma pesquisa publicada na revista Nature Genetics. De acordo com pesquisadores da farmacêutica islandesa deCODE, os gémeos idênticos passam por diferentes mutações durante o crescimento embrionário. Ou seja: antes mesmo de nascerem já sofrem alterações aleatórias nas suas sequências de ADN que os tornam, ainda que de forma subtil, diferentes.”"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "É na interação entre as tendências genéticas e o meio, entre os fatores biológicos e os culturais, que se constroem os nossos traços de personalidade, os diversos padrões característicos de pensamento, sensação e comportamento dos indivíduos."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Os traços de personalidade são particularidades que caracterizam os indivíduos e que permitem descrevê-los, identificá-los e categorizá-los. Para além disso, influenciam as atitudes e os comportamentos dos indivíduos e perduram ao longo do tempo. Existem diferentes perspetivas sobre os traços de personalidade, das quais destacamos a perspetiva sociocultural de Henry Gleitman (1925-2015), que tenta diferenciar o que é universal na personalidade humana e o que é específico da cultura."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Esquema: Traços de personalidade (alguns exemplos: Confiança, Ansiedade, Timidez, Agressividade, Impulsividade, Amabilidade, Despreocupação, Extroversão, Criatividade, Abertura à experiência)."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Traços de personalidade",
+          "definicao": "“Atributos que estabelece, distinções nos desejos e sentimentos dominantes e nos modos típicos de os exprimir, os quais são característicos de pessoas diferentes. O princípio subjacente da teoria dos traços é o de que eles são essencialmente consistentes no tempo e nas situações.” Henry Gleitman (2014), Psicologia, Lisboa, Fundação Calouste Gulbenjian, p. 890."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O meio físico é considerado pelos estudiosos como um dos fatores que menos condiciona a personalidade dos indivíduos. Constitui, contudo, um dos fatores que influencia bastante a cultura dos povos, isto é, a sua maneira de pensar, sentir e agir coletiva, mas não a individual. Isto dá-se porque, apesar da criança já trazer os genes necessários ao ser humano, ao nascer é, ainda, um ser culturalmente em branco. À medida que toma contacto como ambiente grupal que a rodeia, a criança torna-se, rapidamente, um ser cultural. Efetivamente, a criança vai tomando consciência do que lhe é exterior, repetindo e imitando atitudes e comportamentos que descobre nos outros indivíduos, inicialmente nos seus familiares. Gradualmente, a criança vai assimilando valores e normas, adotando atitudes e comportamentos, aprendendo técnicas e práticas, ultrapassando a sua fase biológica. Esta regulação de comportamentos pelos padrões de conduta do grupo mostra que o comportamento individual não é instintivo, antes resulta de um processo de aprendizagem. À medida que interage com os restantes elementos do grupo, cada indivíduo assimila a cultura que lhe é legada, tornando-se um ser cultural."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 3. Há muitos valores e costumes japoneses diferentes dos portugueses. Na imagem, vemos representada a cerimónia do chá."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A experiência de vida é, talvez, um dos fatores que mais fortemente contribui para a construção da personalidade. Quando se refere a experiência de vida, devemos entender o conjunto de vivências que é único em cada um de nós. Mais ninguém viveu como nós as diferentes situações pelas quais fomos passando. O impacte de uma experiência vivida resulta da sua integração com outras que a antecederam. Uma experiência bem-sucedida poderá criar autoestima e impulsionar o indivíduo para tarefas mais arrojadas e criativas; pelo contrário, a ausência de autoestima poderá justificar retração, medo e fazer tender para uma personalidade diferente da do primeiro sujeito."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Esquema: Herança biológica + Experiências de vida e cultura -> Personalidade (cruzamento entre o biológico e o cultural)."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Pode concluir-se, a partir do exposto anteriormente, que a personalidade se vai contruindo no cruzamento entre o hereditário e o cultural."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Sabater, F. (22 dezembro 2022). Porque sou assim? (a formação da personalidade). A mente é maravilhosa. Disponível em www.amenteemaravilhosa.com.br [consult. out 2023] (texto adaptado)",
+          "texto": "“Quando nos perguntamos “porque sou assim” fazemo-lo procurando origens causais. Esquecemos que, de certa forma, também somos responsáveis pelo nosso modo de ser. […] Tanto a genética quanto o ambiente em que crescemos influenciam a formação da nossa personalidade. O ambiente, os hábitos de comunicação e a relação que estabelecemos com a família e a escola, as primeiras experiências, o carinho recebido e até as variáveis socioeconómicas esculpem a nossa personalidade. Tão pouco podemos ignorar aspetos tão importantes como a nutrição, saúde física e desenvolvimento neuropsicológico. […] No entanto, mais do que o evento em si, influencia-nos a forma como o interpretamos. Hans J. Eysenck (1916-1997) foi um psicólogo inglês que dedicou a sua vida ao estudo da personalidade. Segundo ele, a estrutura da personalidade define-se em três áreas muito específicas: O caráter, que é definido pela educação recebida, o contexto cultural e o ambiente em que crescemos e nos desenvolvemos; O temperamento. Esta área está ligada à nossa biologia e, sobretudo, àqueles processos cerebrais em que os neurotransmissores nos tornam mais extrovertidos, introvertidos, impulsivos, emocionais, etc. Por fim, a nossa própria inteligência, aquele fator cognitivo que não apenas mostra o nosso potencial, mas também esculpe a nossa própria personalidade.”"
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Fatores biológicos na construção da personalidade"
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 4. Apesar das diferenças físicas, os seres humanos partilham 99,9% de material genético."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Quando alguém diz que uma pessoa é teimosa ou perfecionista como a mãe ou o pai, está a referir-se à influência genética. A herança genética corresponde à transmissão de características dos progenitores aos seus descendentes. A influência genética é particularmente notória nas características físicas. Por exemplo, na cor dos nossos olhos ou do nosso cabelo. Mas os genes também têm um papel essencial na constituição do sistema nervoso, endócrino e outras estruturas orgânicas, sendo importantes na formação da nossa personalidade."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Hereditariedade específica e individual"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Em termos genéticos, existem dois tipos de hereditariedade que coexistem no mesmo indivíduo: a hereditariedade específica e a hereditariedade individual. A hereditariedade específica referente à espécie, é a informação genética responsável pelas características comuns da mesma espécie, o que permite a distinção entre as diferentes espécies animais: constituição do rosto (testa, olhos, sobrancelhas, nariz, lábios, …) e das mãos (cinco dedos, sendo o polegar oponível aos outros), estrutura do esqueleto, do cérebro, etc. A hereditariedade individual, referente ao indivíduo, é a informação genética responsável pelas características individuais, o que permite diferenciar indivíduos da mesma espécie (espessura dos lábios, formato do queixo, cor dos olhos e do cabelo, tom de pele, altura, etc.). A primeira torna-nos humanos, a segunda torna-nos únicos."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Edgar Morin, O Paradigma Perdido, pp. 165-167",
+          "texto": "“Hereditariedade genética e herança cultural na produção da personalidade. Desde a nascença, todo o indivíduo começa a receber a herança cultural, que assegura a sua formação, a sua orientação, o seu desenvolvimento de ser social. A herança cultural não vem unicamente sobrepor-se à hereditariedade genética […] Desta maneira, cada cultura, por meio dos seus imprintings precoces, dos seus tabus, dos seus imperativos, do seu sistema de educação, do seu regime alimentar, dos talentos que ela requer para as suas práticas, dos seus modelos de comportamento no ecossistema, na sociedade, entre indivíduos, […] intervém para coorganizar e controlar o conjunto da personalidade. […] Toda a personalidade é o produto da interferência de dois princípios generativos, o biológico e o cultural (e, evidentemente, da interferência complementar, concorrente, antagonista, dos acontecimentos singulares da sua própria história). […] Na verdade, o sistema cultural não suplanta o sistema genético. É a herança cultural que, assegurando a integração do indivíduo numa determinada sociedade, complementa a hereditariedade e assegura a perpetuação da sociedade.”"
+        }
+      ]
+    },
+    {
+      "ordem": 3,
+      "titulo": "Cultura e Socialização",
+      "blocos": [
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Fatores culturais na construção da personalidade"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O aspeto, os hábitos e os comportamentos não resultam unicamente da transmissão genética. Para além daquilo que herdamos biologicamente, a nossa personalidade é moldada pelas formas mais ou menos padronizadas de comportamentos, valores e costumes das comunidades a que pertencemos."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Noção de cultura"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Em todos os tempos e lugares, a vida social tem suscitado crenças, criado normas, idealizado valores, encontrado soluções organizativas, inventado instrumentos de trabalho, desenvolvido capacidades, aperfeiçoado habilidades, concebido obras artísticas, entre outras produções humanas que a caracterizam e que lhe conferem originalidade. Deste modo, a vida em grupo é uma vida em estado de cultura, isto é, cada sociedade exprime-se e realiza-se através de uma cultura."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 5. A. Círculo Polar Ártico; B. Sibéria; C. Tailândia; D. Etiópia; E. Brasil; F. EUA."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Certamente sabemos reconhecer pessoas cultas e atividades culturais. Mas a ideia de que somos seres culturais e de que a nossa personalidade resulta de fatores culturais é muito mais abrangente do que isso. A língua que falamos, a forma como nos cumprimentamos, o vestuário que usamos, os nossos hábitos alimentares, tudo isso são exemplos da nossa cultura."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Imagina como teria sido a tua vida se tivesses crescido noutro país ou noutro tempo. Por exemplo, se tivesses crescido no Círculo Polar Ártico entre os esquimós, poderias usar como meio de transporte um trenó puxado por cães e usar roupas produzidas com pele de foca e de urso. Na Sibéria, entre os Nenets, farias tendas e roupas com peles de renas. Em certas regiões da Tailândia, se fosses uma mulher, poderias usar uma grande quantidade de argolas no pescoço (“mulher-girafa”) como símbolo de beleza. Entre os Surma, na Etiópia, enfeitar-te-ias, quotidianamente, com espetaculares penteados e poderias pintar o teu corpo com pigmentos naturais duas ou três vezes ao dia, como se estivesses a mudar de roupa. Se tivesses crescido numa cidade como Nova Iorque nos Estados Unidos da América conviverias diariamente com pessoas provenientes de diversas culturas. No Brasil, falarias o português, mas seria provável teres uma linguagem corporal mais expressiva."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A cultura está presente em todas as sociedades humanas. Não existe sociedade que não tenha criado um sistema de crenças, valores e hábitos associados ao nascimento, alimentação, reprodução ou morte. Tal como a sociedade, também a cultura é dinâmica e está em permanente mudança. É partilhada pelos membros de uma comunidade ou grupo social e influencia todos os domínios da vida humana, das leis à criação artística. Diferentes sociedades originam diferentes culturas ou manifestações culturais."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Assim, “cultura”, em sentido sociológico, é o conjunto de maneiras próprias de pensar, sentir e agir de qualquer grupo, de produções materiais e imateriais socialmente aprendidas, transformadas e transmitidas de geração em geração. Assim sendo, todos nós nos integramos numa cultura (de acordo com o sentido sociológico da palavra), embora uns sejam mais cultos do que outros (de acordo com o sentido comum da palavra)."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "De modo simplificado, pode dizer-se que a cultura representa a expressão de um grupo e concretiza tudo o que é socialmente aprendido e partilhado pelos membros desse grupo e que cada cultura é portadora dos seus valores, das suas normas e dos seus padrões de comportamento e modos de vida, que variam de sociedade para sociedade e ao longo do tempo e que são orientadores das ações dos indivíduos e dos grupos sociais."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Cada cultura é constituída por:"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "Uma língua ou grupo de línguas;",
+            "Uma história comum (oral e/ou escrita);",
+            "Uma religião dominante ou conjunto de crenças religiosas/espirituais;",
+            "Um sistema de organização social;",
+            "Artefactos característicos (arte);",
+            "Hábitos alimentares, de higiene, de conduta pessoal e social;",
+            "Sistema de valores comum (ética e moral)."
+          ]
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Em suma, a cultura é tudo aquilo que o Homem produz, tudo aquilo que não é Natureza e está presente em todas as sociedades humanas, tudo aquilo que resulta da intervenção da mão humana, onde devemos considerar que produtos, quer processos."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Anthony Giddens (n. 1938)",
+          "texto": "“diferentes valores representam aspetos centrais das variações culturais registadas: aquilo que os indivíduos valorizam depende enormemente da cultura em que vivem”."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "As vantagens da cultura"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Seria um erro pensar que o Homem desenvolve a cultura por puro capricho. Ele obteve muitas vantagens reais com as suas invenções extrabiológicas."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Destas, nenhuma é mais importante do que a flexibilidade na luta com o ambiente. Enquanto todos os mamíferos têm algum meio biológico que lhes permite manterem-se quentes, só os seres humanos podem adaptar casas, meios de aquecimento ou vestuário que proporcionam grande variedade de maneiras culturais de conservar o calor. […]"
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Misha Titiev, Introdução à Antropologia Cultural, pp. 15-16",
+          "texto": "“Outra vantagem importante da cultura é a maneira pela qual ela pode apoiar a fraqueza biológica ou, até certo ponto, executar o trabalho da biologia. Antes de cultura ter atingido um alto grau de eficiência, o Homem não tinha maneira de tornar saborosos os alimentos que eram impróprios para serem comidos no seu estado natural; se desejava deslocar-se com pressa a um local distante não tinha outro recurso a não ser correr ou ser carregado por outros; […] Hoje em dia cada um desses assuntos pode ser tratado de outra forma: a arte de cozinhar e outros métodos de preparação de alimentos tornam comestíveis muitas coisas que previamente eram impróprias para consumo humano; as pessoas que desejam alcançar depressa locais distantes empregam toda a espécie de veículos, em vez de correrem ou de serem transportadas por outros seres humanos […].”"
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Padrões de cultura"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A forma como os diferentes povos se adaptam ao meio determina modos particulares de ser e de viver, isto é, diferentes padrões culturais. Os padrões culturais conferem identidade às culturas, diferenciando-as entre si."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Padrão de cultura",
+          "definicao": "É o conjunto das maneiras específicas de pensar, sentir e agir de uma população, que permitem identificá-la e distingui-la de outras."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Um padrão cultural é um modo típico de ser e estar, uma prática, hábito ou crença comum aos membros de um grupo de uma determinada cultura. Os indivíduos mostram a sua adesão ao grupo assumindo como seus os padrões culturais desse grupo. Por outro lado, quando são adotados, pacífica ou violentamente, padrões culturais de outras comunidades ou culturas, falamos em aculturação."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Aculturação",
+          "definicao": "Adoção, seleção e adaptação de novos elementos culturais de uma cultura por outra."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Quais são as principais funções dos padrões culturais numa sociedade?"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "Facilitar a integração e adaptação do indivíduo ao grupo/comunidade de pertença;",
+            "Permitir a integração social e a adoção das regras da sociedade de pertença;",
+            "Favorecer a coesão social, estabelecendo os limites do certo e do errado."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Como os padrões culturais condicionam o comportamento individual"
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Henry Gleitman et al., Psicologia, pp. 561",
+          "texto": "“O desejo de manter um espaço pessoal mínimo é provavelmente universal, mas a dimensão desse espaço depende de vários fatores sociais. Em termos gerais, o espaço pessoal aumenta com a idade e com o estatuto socioeconómico. Também em função dos padrões de cada cultura. Na América do Norte, pessoas que se conhecem e têm uma conversa mantêm um espaço de cerca de meio metro entre elas. Se uma das pessoas se aproxima, a outra sente-se demasiado próxima ou empurrada para uma intimidade que não deseja. Para os latino-americanos a distância aceitável é mais curta. Sendo assim, os mal entendidos são inevitáveis: o norte-americano considerará o latino-americano demasiado intrusivo e o latino-americano o norte-americano frio e antipático.”"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Os padrões culturais não são estáticos, mas dinâmicos e, por isso, vão-se transformando ao longo dos tempos. Alguns são herdados, outros são construídos ou modificados (por exemplo, a forma de vestir, o que é considerado certo ou errado, etc.) no espaço e no tempo em que o indivíduo vive."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Somos, simultaneamente, produto e produtores de cultura. Se, por um lado, somos influenciados pela cultura que herdámos, por outro lado, no modo como vivemos o nosso dia a dia, somos produtores de cultura. Assim, a cultura que produzimos fará parte dos padrões culturais que as gerações futuras herdarão."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Tribos urbanas – culturas urbanas"
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Semanário Tal & Qual, 6 de janeiro de 1990",
+          "texto": "Skinheads. O único grupo realmente organizado e ciente da sua existência como tal. Oriundos da Inglaterra os skins têm os seus ideais e objetivos bem definidos e estudados. Querem a Europa para os brancos. Para atingir esse alvo impõem a si próprios uma disciplina militarista virada para ações violentas contra indivíduos de qualquer outra raça que surjam no seu território. Vestem calças de ganga, botas “Doc Martens”, T-shirt branca ou com motivos skin, suspensórios, blusões largos tipo militar, ótimos para esconder a sua arma de trabalho: o taco de baseball. O cabelo rapado completa a sua imagem de marca. Nada os diverte mais do que ouvir e cantar hinos nazis, fazendo a saudação hitleriana depois de terem espancado alguns “pretos”, indianos, comunas, etc. São contra as drogas, mas adoram ficar completamente embriagados, de preferência com cerveja. Metálicos. Seguidores do que se chama rock da pesada, conhecido internacionalmente como heavy metal ou trash metal. Idolatram as bandas de rock metálico, chegando por vezes a jurar fidelidade a uma só banda. Ténis grandes ou de basquetebol, pulseiras de picos, calças muito apertadas. T-shirt alusiva à música que ouvem ou diretamente ligada às bandas que a tocam são os seus adereços mais comuns. O cabelo é comprido e nada lhes dá mais gozo do que abaná-lo ao som da sua música, imitando os gestos e atitudes dos metálicos famosos. Este movimento tem em Portugal milhares de seguidores, atraídos pela facilidade de aquisição de vestuário e “extras” e pela pouca despesa que a operação envolve. A popularidade que detêm nas camadas mais jovens, especialmente nos subúrbios, funciona igualmente como aglutinador. Góticos. Há quem lhes chame darks por se vestirem sempre de preto. Usam cabelo comprido e bem penteado, brincos, pulseiras, anéis e colares (todos com uma simbologia mística, relacionada com a arte gótica). Este movimento foi iniciado em Inglaterra e cultiva o misticismo e as ciências ocultas. As conversas dos góticos giram à volta do misticismo e são alimentadas pelo cinema impressionista e pela literatura dos “autores malditos” (Poe, Baudelaire, Verlaine, etc.). A “ideologia gótica” está diretamente ligada a grupos de música. As “Goth-Band” mais importantes são: Sisters of Mercy, Mission e The Cult."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Elementos materiais e imateriais da cultura"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Todas as culturas produzem elementos materiais e imateriais. Os elementos materiais de uma cultura são todos os objetos físicos que a compõem. São elementos físicos tais como roupas, ferramentas, gastronomia ou monumentos. Os elementos imateriais da cultura são todas as ideias, símbolos, valores e crenças que compõem uma cultura. Exemplos disso são as suas leis, tradições, rituais ou hábitos de comportamento. Existe uma relação entre os dois tipos de elementos, já que uns se baseiam nos outros e se reforçam mutuamente."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Esquema: Cultura -> Material (Móvel: obras de arte, ferramentas, utensílios, vestuário, gastronomia; Imóvel: edifícios, urbanismo, sítios arqueológicos) e Imaterial (costumes, valores, normas, língua)."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Diversidade cultural e estereótipos"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Os elementos que compõem uma cultura resultam da criação humana. Mas, por este mundo fora, e ainda bem, não existe um único modelo cultural, mas distintos padrões culturais."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Perante tanta diversidade cultural, muitas vezes recorremos a estereótipos, incluindo os culturais, porque simplificam o modo como compreendemos o mundo. Os estereótipos são crenças que nos dão imagens simplificadas das características de um grupo ou dos membros de um grupo. São formas rápidas de nos orientarmos na vida social. Porém, o seu conteúdo é uma construção social que serve frequentemente para gerar preconceitos e justificar a discriminação."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Os estereótipos podem ser positivos ou negativos e podem estar relacionados com todo o tipo de grupos sociais, com a idade, género, etnia, religião ou nacionalidade. Um preconceito é uma atitude que envolve um pré-juízo, em geral negativo, em relação a pessoas ou grupos sociais. Na sua base estão os estereótipos e ambos se assimilam no processo de socialização."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Enculturação"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A assimilação cultural é um processo que ocorre por imitação dos comportamentos dos membros de uma sociedade (via informal) e por aprendizagem (via formal). Ao longo do tempo, o indivíduo vai-se ajustando à sociedade em que vive, absorvendo e incorporando os seus padrões culturais. Este processo denomina-se enculturação."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Em que consiste o processo de enculturação? A enculturação consiste na interiorização, assimilação, apropriação e aprendizagem dos padrões culturais da sociedade a que se pertence. É um processo social que se inicia na infância mediado pela família e, posteriormente, pelos amigos ou a partir de outros grupos sociais."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Mischa Titiev (2009), Introdução à Antropologia Cultural, FCG (adaptado)",
+          "texto": "“A partir do momento do nascimento, um bebé começa a sentir o impacto da cultura: na maneira como vem ao mundo; na maneira como o cordão umbilical é cortado e amarrado; na forma como é lavado e segurado; e na maneira como é enfaixado ou vestido. Um pouco mais tarde, cada criança começa a comportar-se bioculturalmente e, à medida que vai crescendo, irá abandonando os aspetos puramente biológicos e aceitando os valores culturais. Na realidade, no entanto, as atividades biológicas não podem nunca ser totalmente eliminadas do comportamento humano, mas, apenas, ajustadas aos padrões de cultura de uma sociedade.”"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "Ocorre, principalmente, na infância, sendo os adultos cuidadores, nessa fase, quem transmite os aspetos fundamentais da cultura de pertença.",
+            "Acontece ao longo da vida, uma vez que cada indivíduo se apropria, consciente ou inconscientemente, de elementos culturais partilhados pelos pares sociais, tornando-os seus (linguagem, atitudes, formas de expressão, etc.).",
+            "Envolve todos os indivíduos, que contribuem para a transmissão e consolidação da cultura de pertença.",
+            "Implica a aquisição de aspetos não materiais da cultura, como valores, crenças, costumes e padrões de comportamento."
+          ]
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Bernardo Bernardi (2014), Introdução aos Estudos Etno-Antropológicos, Edições 70 (adaptado)",
+          "texto": "“Nesta dinâmica da cultura, o que existe hoje não é necessariamente o que existiu ontem, ou o que existirá amanhã. Há, houve e haverá outros elementos, pois, como sistema dinâmico, há novas “entradas e saídas” de traços culturais, ou mesmo mutabilidades dos mesmos. Se estas mudanças são para pior ou para melhor, essa é uma questão relativa.”"
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Aculturação"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Da mesma forma que as gerações mais novas vão interiorizando a cultura da sua comunidade, também as pessoas externas a ela o podem fazer. A esse processo de adoção da cultura de outra comunidade chama-se aculturação. A aculturação pode ocorrer de forma pacífica, mas pode ser também um processo conflituoso e impositivo."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Se fores viver para outro país onde se fala outra língua, começarás a adaptar-te e a usar algumas palavras dessa língua, a provar algumas das suas propostas gastronómicas. Este tipo de aculturação é pacífico e pode ser vivido, por ambas as partes, como enriquecedor, já que aprendes coisas novas e os nativos aprendem também algo sobre a tua cultura. Se, pelo contrário, a adoção dos valores de outra cultura resultar de uma imposição, estamos perante um modo de aculturação conflituoso (por exemplo, a obrigatoriedade de ingerir determinados alimentos ausentes ou proscritos na cultura de origem)."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Para que a transmissão dos elementos de uma cultura ocorra, é necessário que, além da relação entre as culturas, haja a aceitação de alguns dos seus elementos e também a rejeição de outros."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A aculturação pode ser direta ou indireta. No caso da aculturação direta, ela ocorre, principalmente, por meio de processos que podem envolver guerras, imigração, colonização, etc. A conversão forçada ao cristianismo dos nativos brasileiros ou a escravização de pessoas negras são disso exemplo. A aculturação indireta ocorre, essencialmente, por influência dos meios de comunicação social, que, de forma indireta, influenciam o modo como as pessoas pensam e agem."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A aculturação dá-se por meio da assimilação de elementos externos à cultura de origem, o que pode ocasionar a perda de elementos internos."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Todavia, mesmo quando a aculturação não é pacífica, mas imposta, dela resulta sempre o surgimento de uma nova cultura, de novos padrões culturais. A cultura brasileira, por exemplo, é o resultado da combinação de diversos elementos de diferentes culturas (negra, indígena e portuguesa), mesmo que tenha resultado de uma relação de dominação colonial e escravocrata. Ainda hoje esses elementos são facilmente identificáveis: na gastronomia, em palavras e expressões, na música e dança, etc."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Nas sociedades atuais coexistem diversas culturas, fruto da globalização e dos movimentos migratórios ou de movimentos sociais, culturais, políticos e artísticos que, em alguns casos, desencadearam mudanças sociais."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O movimento estudantil das décadas de 1960 e 1970, em muitos países ocidentais, o Maio de 68, em França, e o movimento hippie, iniciado nos EUA e com fortes críticas à sociedade e à guerra do Vietname, por exemplo, provocaram abalos nas comunidades onde tiveram protagonismo e promoveram mudanças sociais, quer nas sociedades onde se iniciaram, quer noutras sociedades, através do fenómeno da aculturação."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 6. Esta obra, na cidade de Nova Iorque, atribuída a Banksy, é um exemplo de expressão da arte de rua (rebelde). Os temas mais representados na arte de rua são a multiculturalidade, o ambiente, a migração, a violência de género e o racismo."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Estes acontecimentos são movimentos de contracultura em oposição a valores, normas e comportamentos da cultura dominante, designando-se dessa forma por quererem romper com a cultura dominante e por apresentarem uma alternativa real de sociedade. Aliás, é por apresentarem essa alternativa à cultura dominante que se distinguem das subculturas que, começando por ser movimentos de contestação à cultura dominante, vão sendo por ela assimilados e tolerados, acabando por coexistir, como acontece com as subculturas juvenis."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Assim, todas as sociedades são portadoras de múltiplas subculturas que, no seu conjunto, coexistem com a cultura dominante. Deste modo, é possível encontrar grupos restritos cuja ação social se manifesta através de alguns traços culturais próprios e distintos dos que caracterizam a sociedade global."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Etnocentrismo"
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Denys Cuche, A Noção de Cultura nas Ciências Sociais, p. 47 (citando William G. Sumner, Folkways, 1906)",
+          "texto": "“O termo foi criado pelo sociólogo americano William G. Summer e aparece pela primeira vez em 1906, na sua obra Folkways. Segundo a sua definição, “[o etnocentrismo] é o termo técnico que designa essa visão das coisas segundo a qual o nosso próprio grupo é o centro de todas as coisas, sendo todos os demais grupos medidos e avaliados por referência ao primeiro […]. Cada grupo alimenta o seu próprio orgulho e a sua própria vaidade, se vangloria de ser superior, exalta as suas próprias divindades e considera com desprezo os estrangeiros. Cada grupo pensa que os seus próprios costumes (folkways) são os únicos bons e se observa que outros grupos têm outros costumes, estes provocam o seu desdém”. O etnocentrismo pode assumir formas extremas de intolerância cultural, religiosa ou ainda política. […] Em rutura total com esta conceção, a antropologia cultural introduz a ideia de relatividade das culturas e da sua impossível hierarquização a priori. E recomenda, para desembaraçar o inquérito de qualquer etnocentrismo, a aplicação do método da observação participante.”"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Nem sempre a relação com outros povos e culturas é pacífica. O etnocentrismo é a convicção de que o grupo étnico a que se pertence é superior aos demais, pelo que as outras culturas são avaliadas a partir da cultura de origem, a qual é tomada como referente, isto é, a partir dos seus valores e padrões culturais, dando origem a atitudes discriminatórias e preconceituosas, ao racismo e à xenofobia."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O etnocentrismo tem consequências desastrosas, materializadas, muitas vezes, na discriminação, segregação, pobreza e morte de elementos das etnias minoritárias (ou sem poder)."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Hitler foi um líder político etnocêntrico. Considerava os descendentes dos Árias (arianos) superior, o que resultou em práticas racistas hediondas. O seu regime perseguiu judeus, ciganos, homossexuais, comunistas, pessoas com deficiência…, que encaminhou para campos de concentração, matando-os através da fome, exaustão e gaseamento. Empurrou a Europa e o Mundo para uma guerra sangrenta e com consequências devastadoras, ancorado na ideia de superioridade de uma nação e de um povo."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Relativismo cultural"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O relativismo cultural defende que cada sistema cultural tem uma coerência própria que deve ser preservada. Rejeita a ideia de verdade absoluta no âmbito moral e cultural. Ou seja, os povos e as culturas devem ser entendidos a partir do seu próprio sistema de crenças e da sua dinâmica social, recusando-se a ideia de “superior” e “inferior”. Deste modo, nenhuma prática cultural e social das diferentes culturas pode ser hierarquizada, nem considerada certa ou errada, mas apenas diversa."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Quais são as características e os limites do relativismo cultural?"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "Respeito pelas características próprias de cada cultura. Todavia, como não emite juízos de certo ou errado, pode tornar-se indiferentes face a violações de direitos humanos reconhecidos como universais.",
+            "Apelo à tradição para justificar as práticas de uma determinada cultura. Se o aceitarmos, não podemos julgar ou intervir numa cultura que comete atos contra a dignidade e os direitos humanos, porque, nesta perspetiva, não é possível distinguir entre o que é uma tradição e o que é uma agressão.",
+            "Aceitação da convivência com outras culturas, mas mantendo a distância delas. Essa atitude pode originar práticas de segregação e isolamento de grupos sociais, tantas vezes na origem de conflitos sociais."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 7. Tudo coberto, exceto os olhos. Que cultura machista cruel! (esquerda); Nada coberto exceto os olhos. Que cultura machista cruel! (direita)."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Ao defender o relativismo cultural, adota-se uma posição de tolerância em relação às culturas diferentes da nossa. As culturas devem as suas diferenças ao contexto e ao processo em que se desenvolveram e não existe nenhuma hierarquia entre elas."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Interculturalismo"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A globalização económica, o desenvolvimento tecnológico e as migrações têm aproximado culturas. Se a relação entre as diferentes culturas se basear na igualdade e no respeito, isto é, na convivência e não na comparação e competição, o resultado é o enriquecimento cultural recíproco, assente em princípios de interação, compreensão e respeito entre as culturas e os grupos étnicos."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Quais são os princípios fundamentais do interculturalismo?"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "O reconhecimento da natureza plural das culturas humanas;",
+            "A promoção da interação entre diferentes culturas;",
+            "O desenvolvimento de vínculos entre as diferentes comunidades;",
+            "O incremento da universalidade dos direitos humanos;",
+            "A prevenção dos conflitos."
+          ]
+        },
+        {
+          "tipo": "citacao",
+          "autor": "UNESCO (adaptado)",
+          "texto": "“A paz é mais do que a ausência da guerra, é vivermos juntos com as diferenças uns dos outros – de género, etnia, língua, religião e cultura, enquanto alimentamos o respeito universal pela justiça e os Direitos Humanos em que essa mesma coexistência se baseia. Assim, a paz está permanentemente em construção e necessita de participação de todos, tratando-se de uma escolha que engloba um diálogo sincero com os outros indivíduos e comunidades. Hoje, mais do que nunca, é necessário promover valores, atitudes e comportamentos que fomentem o diálogo, a não violência, a tolerância e a reaproximação de culturas, princípios centrais à Declaração Universal da Diversidade Cultural da UNESCO. A paz está no centro da missão da UNESCO, pelo que contribuir para um pluralismo cultural assente em trocas culturais e contactos entre indivíduos e grupos de diferentes raízes culturais torna-se fundamental. O diálogo entre culturas é, portanto, um fator essencial para a construção de uma cultura de paz. Simultaneamente, tem um papel muito importante na coesão social, já que as sociedades são cada vez mais heterogéneas e possuem elementos de diferentes origens culturais. Este fenómeno faz das sociedades um organismo extremamente rico e em constante mudança. Para além disso, o diálogo intercultural contribui ainda para a riqueza das produções culturais e artísticas, já que favorece sincretismos e o surgimento de diferentes leituras e interpretações de um único bem cultural. (…) A aproximação das culturas parte da noção de que a segurança internacional e a inclusão social apenas podem ser alcançadas mediante o trabalho conjunto dos diferentes países e culturas. Tem como objetivo a erradicação do preconceito e dos estereótipos que lhe dão origem através do diálogo intercultural.”"
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Socialização"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A integração de cada um de nós numa determinada sociedade, a integração social, realiza-se através da chamada socialização. Este processo, que é decisivo para o desenvolvimento da nossa personalidade, consiste na interiorização dos diversos elementos da(s) sociedade(s) ou cultura(s) que nos envolve(m)."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Socialização",
+          "definicao": "É um processo dinâmico de aprendizagem das maneiras de pensar, sentir e agir do grupo em que o indivíduo se insere."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Através da observação e imitação de modelos, a maior parte das vezes sem disso termos noção (assimilação espontânea), cada um de nós está, constantemente, a ser condicionado pelos outros e pelo meio social e cultural, dos gestos mais simples aos comportamentos mais complexos. Vemos assimilando, paulatinamente, os valores (ideais coletivos de um grupo que representam o que é o desejável, influenciando os comportamentos) e normas (modelos de conduta de um grupo), adotando atitudes e comportamentos."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Valores",
+          "definicao": "Ideias sobre o que é desejável, apropriado, bom ou mau."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Esta regulação de comportamentos pelos padrões de conduta do grupo mostra que o comportamento individual não é instintivo: ele resulta de um processo de aprendizagem – a socialização."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Neste sentido, as decisões e os comportamentos individuais não são irregulares e totalmente subjetivos, nem desajustados do respetivo contexto cultural, adaptando-se, sim, às regras que partilhamos com os nossos pares (conjunto de indivíduos com características e experiências comuns)."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Os processos de socialização iniciam-se com o nascimento e terminam com a morte. À medida que a criança se torna adulta, vai ingressando em inúmeros grupos sociais, para além da família e da escola, onde é chamada a representar diferentes papéis em conformidade com o seu estatuto de membro do grupo. A nossa integração em grupos, sejam eles desportivos, culturais, políticos ou laborais, exige que assimilemos novas regras e padrões, no sentido de agirmos da maneira “certa”. A socialização é, pois, um processo dinâmico e permanente de transmissão de cultura. A socialização é um processo permanente, que começa com o nascimento e termina com a morte."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Processos de socialização",
+          "definicao": "Processo através do qual os indivíduos interiorizam valores, normas, atitudes e comportamentos do grupo em que se encontram inseridos."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Esquema: SOCIALIZAÇÃO (Características, Primária/Secundária, Etapas, Agentes)."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Anthony Giddens (2013), Sociologia, Lisboa, Fundação Calouste Gulbenkian",
+          "texto": "“Embora os processos de socialização sejam particularmente significativos durante a infância e a adolescência de um indivíduo, continuam até certo ponto presentes durante toda a vida. Nenhum ser humano está imune às reações de quem o rodeia, que influenciam e modificam o seu comportamento durante todas as fases do seu ciclo de vida”."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Identidade individual"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A identidade individual é um conjunto de características exclusivas de uma pessoa. Alguns elementos definem aspetos da nossa identidade, como o lugar onde nascemos e onde vivemos, a data do nosso nascimento, que nos situam no espaço e no tempo, ou o nome dos nossos pais que define a nossa pertença familiar, indicando a nossa ascendência direta. Outros dados reportam-se ao nosso corpo único e inconfundível, como a impressão digital que nos distingue de outros milhares de milhões de seres humanos."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A identidade depende da diferenciação que fazemos entre o “eu” e o “outro”. Passamos a ser alguém quando descobrimos o outro, porque, desta forma, adquirimos termos de comparação. (psicob.blogspot.com, adaptado)."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A socialização permite que o indivíduo aprenda a viver em sociedade, tornando-se seu membro."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Edgar Morin, “A complexidade do eu”, portal Ferramentas do Pensamento, 2014",
+          "texto": "“Somos possuídos pela sociedade, porque recebemos a linguagem, recebemos a cultura, que se colocam no interior de nós mesmos, o que quer dizer que, não somente os indivíduos estão na sociedade, mas a sociedade está no interior deles. Não somente os indivíduos estão na sociedade, mas a sociedade está no interior deles. Não somente os indivíduos estão no espaço, mas o espaço está no interior deles.”"
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Socialização primária e secundária"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A socialização é um processo que atravessa toda a vida do indivíduo e que se divide em duas etapas: a socialização primária e a socialização secundária."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Esquema: Fases dos processos de socialização (Socialização primária; Socialização secundária)."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A primeira é a socialização primária, referente à aquisição dos saberes e competências sociais mais básicas, e que se dá durante a infância e adolescência. Estas competências sociais mais básicas permitem o indivíduo adaptar-se às mais diversas situações da vida quotidiana, como, por exemplo, comunicar com os outros; regras básicas de educação (limpar a boca ao guardanapo, comer de faca e garfo, vestir determinadas peças de roupa, etc.); comportamentos respeitadores do convívio social (não ser ofensivo na forma como se dirige ao outro, manter um tom de voz de acordo com a situação, discutir com o outro os seus pontos de vista sem utilizar gestos e palavras impróprios, etc.). Neste processo, a família, a escola e o grupo de pares são os principais agentes de socialização, ou seja, são quem transmite as principais regras, princípios e hábitos da vida em sociedade, os quais são fundamentais para estabelecer uma relação harmoniosa entre o indivíduo e a sociedade que habita."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Agentes sociais",
+          "definicao": "Constituídos por indivíduos, grupos sociais ou instituições que defendem interesses comuns, onde os indivíduos interagem e desenvolvem processos de socialização. Os mais significativos são: família, escola, grupo de pares e meios de comunicação social. Os agentes sociais também podem ser considerados agentes de socialização ou agentes socializadores."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Esquema: Agentes sociais (exemplos: Família, Escola, Pares, Meios de comunicação social)."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "A família como agente de socialização"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A importância do grupo familiar no processo de socialização é indiscutível, dado que a criança vai aprendendo aquilo que os seus familiares realizam, quando se encontra mais permeável à aquisição da cultura. Esta permeabilidade, ou abertura, à aprendizagem e assimilação de novos conhecimentos nos primeiros anos de vida da criança deve-se ao facto de a socialização se fazer por via afetiva, revestida, pois, de forte componente emocional, sem que a criança tome consciência dela. Tudo é agradável e naturalmente recebido. A importância da socialização nos primeiros anos de vida do indivíduo é, assim, indubitável. (PAIS, Maria João. Manual de AI, p. 14. Texto Editora. 2013)."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "A Escola como agente de socialização"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Ao sairmos do grupo familiar somos forçados a inserir-nos em vários outros, continuando a nossa aprendizagem. Desses novos grupos, a Escola surge como o grande agente de socialização. O elevado número de anos que passamos nos bancos escolares e a função própria da Escola – ministrar os conhecimentos e desenvolver as competências necessárias à transformação da criança num ser “útil” à sociedade – conferem-lhe esse estatuto de grande agente de socialização. A Escola é um agente de socialização formal (transmite conhecimentos, e desenvolve capacidades e competências próprias para a futura inserção no mundo do trabalho) e informal (ensina outros comportamentos indispensáveis à integração social, como o saber trabalhar em equipa, respeitar as hierarquias, etc.). (PAIS, Maria João. Manual de AI. Texto Editora. 2013)."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A segunda etapa é a socialização secundária. Esta decorre durante toda a vida adulta e corresponde aos processos de adaptação social do indivíduo a mudanças significativas da sua vida. Este tipo de socialização acontece sempre que ocorrem alterações no estatuto pessoa, profissional ou social de cada um, como, por exemplo, o casamento ou divórcio, a viuvez, a parentalidade, o emprego e o desemprego, a emigração, etc."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 8. Rituais como o casamento são elementos imateriais de cultura e exemplos de socialização secundária."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Mecanismos e agentes de socialização"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O ser humano é um ser social, gregário (vive em grupo), interagindo continuamente com agentes socializadores. Neste processo, através de diversos mecanismos de socialização (imitação, aprendizagem, …) constrói-se a sua personalidade e assimila os valores e as regras de comportamento da sociedade a que pertence, num processo contínuo de integração social."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Esquema: A integração social faz-se através de três mecanismos de socialização (Aprendizagem, Imitação, Identificação) realizados através de Agentes de socialização."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A socialização faz-se por aprendizagem (aprendemos por tentativas, erros e repetições), por imitação (observamos e repetimos mecanicamente atitudes e comportamentos observados) e por identificação (identificamo-nos com modelos de comportamentos e assumimos como nossos os comportamentos de pessoas com as quais nos identificamos)."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Família, escola, pares e meios de comunicação social"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Os agentes de socialização são estruturas sociais, grupos ou pessoas responsáveis pela nossa socialização. São os meios de aprendizagem que modelam o nosso comportamento, transmitindo-nos valores, normas e crenças. A família, a escola, os pares e a comunicação social são alguns dos agentes de socialização que mais nos influenciam, estando muitas vezes em competição uns com os outros."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A família é o primeiro agente socializador. O grupo familiar desempenha o primeiro papel de modelo que as crianças procuram imitar e com o qual pretendem identificar-se. As interações familiares têm uma forte componente afetiva e fornecem às crianças o seu primeiro sistema de valores, normas e crenças. A família promove comportamentos considerados corretos e aceitáveis, sendo, portanto, um agente fundamental para a integração do indivíduo na sociedade que não só assegura a continuidade biológica, mas também a continuidade cultural."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 9. Modelos familiares. A família é um agente de socialização (De origem, Extensa, Nuclear, Recomposta, Monoparental, Numerosa, Homoparental, Adotiva, De acolhimento, Sem filhos/as)."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Oliveira, L. & Costa, R. (2016). Sociologia para jovens do século XXI. INM, p. 40 (adaptado)",
+          "texto": "“A família como agente de socialização. Todos nascemos numa família, claro, mas nem todas são iguais ou se formam da mesma maneira. A família é a primeira instituição social com que o(s) indivíduo(s), ao nascer(em), entra(m) em contacto. E por ser uma instituição primordial, ela é a instituição social que mais influencia e tem impacto sobre as relações sociais. Mas ela também sofre as influências de outras instituições sociais e da História de uma determinada sociedade.”"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Diz-me com quem andas, dir-te-ei quem és… Os grupos de pares ou de amigos são muito influentes e desempenham um papel fundamental no processo de socialização e de construção da identidade social. Pessoas, geralmente, com idades próximas e/ou interesses comuns desenvolvem fortes laços relacionais, tornando-se um importante agente de socialização que desenvolve no indivíduo a sua autonomia, relações de solidariedade ou cooperação e que contribui para o seu desenvolvimento moral, bem como para a construção da sua identidade pessoal e social."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Grupo de pares",
+          "definicao": "“Grupo formado por laços de amizade composto por indivíduos com idade e status social semelhantes.” Anthony Giddens (2013), Sociologia, Fundação Calouste Gulbenkian."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Também os grupos sociais de natureza diversa (religiosos, políticos, associativos, etc.) constituem importantes agentes socializadores."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A escola tem várias funções sociais, desde a transmissão de conhecimentos, técnicas e competências que preparam os indivíduos para a sua inserção no mundo profissional (socialização formal), ao ensino de valores e comportamentos, como a honestidade e a solidariedade, e ideais éticos, políticos e sociais que facilitam a sua inserção social (socialização informal)."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Os meios de comunicação social sobrepõem-se, por vezes, nas sociedades modernas, à família e à escola. Estes têm um enorme poder na transmissão de estilos de vida e valores, modelando com facilidade atitudes e comportamentos, criando uma certa hegemonia na interpretação da realidade."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O cinema, a televisão, os jornais e as revistas, a rádio e a internet, por exemplo, são meios de comunicação que induzem comportamentos e atitudes. A publicidade veiculada pelos meios de comunicação, por exemplo, formata atitudes e modos de consumo. O discurso e as imagens utilizados têm um forte poder de persuasão e de inculcação de necessidades e valores nas pessoas, promovendo estilos de vida e criando a perceção de que se estes forem seguidos o processo de integração social será bem-sucedido. O seu papel é de tal modo importante para os nossos comportamentos, que chegamos a desvalorizar socialmente (riso, troça ou rejeição) quem não segue os modelos sugeridos."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Estudo sobre Instagram (https://repositorio.ucp.pt/bitstream/10400.14/39303/1/203087097.pdf, consultado em 08/05/24 e adaptado)",
+          "texto": "“As tecnologias digitais são uma constante na civilização atual, visto que os telemóveis conectados à internet são de uso frequente. Os utilizadores do Instagram apresentam geralmente uma imagem idealizada de si mesmos e estudos anteriores também sugerem a associação entre o uso desta rede social e a insatisfação com a aparência física. Em 2021, foi realizado um estudo em que os participantes eram maioritariamente indivíduos com idade superior a 18 anos, sendo a faixa etária mais representada a dos 22 aos 26 anos. Os resultados obtidos nesse estudo mostram que 64,6% dos participantes identifica a utilização do Instagram® como “Necessidades sociais”; 33,6% sente-se pressionado pelos outros membros da sociedade a utilizar a rede social Instagram®; 38,2% “utilizou o Instagram® a fim de reduzir a inquietação/nervosismo”; 36,8% “utilizou o Instagram® para esquecer os problemas pessoais”, e 29,1% “utilizou o Instagram® para reduzir sentimentos de culpa, ansiedade, impotência ou depressão.”"
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Esquema: Socialização (Características, Primária, Secundária, Etapas, Agentes). In Sociologia, Ensino Profissional, Volume I, pág. 54, Alfragide, Texto Editores."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Mudança social"
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Francesco Alberoni (1995), Valores, Bertrand",
+          "texto": "“Há uma forma de mudança que se dá gradualmente, por pequenos passos quase impercetíveis. É a forma mais frequente de mudança que muitos consideram ser a única importante e natural. É a lenta adaptação quase inconsciente à transformação social. Nós estamos inseridos numa realidade económica e produtiva que se transforma. Superamos provas, temos promoções, são-nos entregues novas tarefas, mudamos de empresa, de trabalho, de universidade, de país. Mas muda também o clima político, mudam os valores sociais e nós adaptamo-nos a eles. Primeiro, resistimos aos valores novos, depois, continuando a ouvi-los repetidos pela televisão, pelos jornais, tornamo-los nossos até nos convencermos de que aquilo que pensamos agora, sempre o pensámos.”"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A sociedade está em permanente transformação. As mudanças podem ocorrer nas normas, nas tradições, nos valores, refletindo-se nos modos de organização social das comunidades. Podem ser mudanças progressivas e graduais, resultantes de um processo cumulativo de transformações, ou abruptas e de rutura, resultantes, por exemplo, de revoluções."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "As mudanças sociais são fenómenos que têm, entre outras, as seguintes características:"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "Coletivas: abrangem vários grupos sociais e têm um impacto significativo em muitas pessoas;",
+            "Estruturais: originam alterações profundas na organização social, transformando, muitas vezes radicalmente, o modo de organização social anterior;",
+            "Datadas historicamente: ocorrem num determinado tempo histórico, estabelecendo um antes e um depois na realidade social."
+          ]
+        }
+      ]
+    },
+    {
+      "ordem": 4,
+      "titulo": "Condicionamento e controlo social",
+      "blocos": [
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Padrões culturais e influência social"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A identificação com determinados padrões culturais e a aculturação contribuem para a integração e aceitação do indivíduo num determinado grupo ou comunidade. Essa adaptação aumenta-lhe o sentimento de confiança. Além disso, ao adotar os padrões culturais, o indivíduo desenvolve um sentimento de pertença e uma perceção das diferenças em relação aos demais grupos. A diversidade cultural pode, e deve, originar o diálogo intercultural. No entanto, no extremo oposto, os conflitos de valores e perspetivas podem gerar atitudes intolerantes, desde o etnocentrismo, ao racismo, ou à xenofobia."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Comportamentos grupais"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Os padrões de cultura assumem um papel fundamental nos comportamentos de grupo. A coesão dos grupos sociais depende da aceitação de normas por parte dos seus membros e de outros processos de influência social, tais como o conformismo e a obediência. As razões que levam uma pessoa a conformar-se são as mesmas que a levam a fazer parte de grupos: a necessidade de ser aceite e de interagir com os outros."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Amigos e família à distância, clientes e consumidores, através das redes sociais, bem como, ídolos e influencers, com milhares e até milhões de seguidores, e representando importantes marcas de empresas, influenciam, condicionam e controlam os comportamentos grupais."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Mass media e Publicidade"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "No mundo de hoje, assistimos ao florescimento de outro importante e avassalador agente de socialização: os meios de comunicação de massas. A rádio, a televisão, a imprensa escrita e o cinema constituem hoje poderosos instrumentos de aprendizagem, uma vez que nos inculcam normas, crenças, valores, modelos de conduta, etc., isto é, modelam-nos os comportamentos."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Mass media",
+          "definicao": "São todos os meios de comunicação destinados a grandes massas populacionais. A televisão, a rádio, o cinema, a imprensa ou a internet são os principais exemplos."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Relativamente à publicidade, para além da sua função de criar o desejo de possuir os bens publicitados, a publicidade é, sem dúvida, um poderoso agente de socialização. O processo de identificação do consumidor com a personagem central dos anúncios leva à imitação dos seus comportamentos para além do produto anunciado. Pode-se então concluir que a publicidade exerce uma função de socialização ao transmitir de forma sugestiva e cativante muitas maneiras específicas de pensar, sentir a agir, isto é, a publicidade é um agente de socialização."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Líderes de opinião e a Opinião Pública"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Para além dos agentes de socialização já referidos, um outro agente que exerce uma enorme influência na forma como pensamos e agimos, modelando e condicionando o nosso comportamento, são os líderes de opinião. Um líder de opinião é alguém que, devido ao seu estatuto ou prestígio, tem o poder de influenciar populações. Pode ser uma estrela do mundo da arte, um ídolo do desporto, uma figura política consagrada ou um influenciador das redes sociais. Nesse sentido, são agentes de socialização que contribuem para a formação da opinião pública."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 10. A. O cantor The Weeknd foi considerado pela revista TIMES uma das pessoas mais influentes de 2020. B. e C. A cantora Beyoncé e o futebolista português Cristiano Ronaldo figuram entre os principais influenciadores do Instagram em 2022."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Opinião pública",
+          "definicao": "É a opinião de uma população acerca de um acontecimento ou situação."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A opinião pública pode ser um “agente de socialização”, na medida em que acrescenta novas maneiras de pensar, sentir e agir."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A opinião pública surge como a voz dos indivíduos, representando o seu pensar e sentir. A opinião pública tira o indivíduo do anonimato, fá-lo sentir mais participativo e interveniente. A opinião pública dá poder ao povo, não só porque ele faz ouvir a sua voz, mas também porque espera que essa sua opinião seja ouvida por quem de direito. Neste sentido, a opinião pública é um instrumento indispensável das sociedades democráticas."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Uma vez formada, a opinião pública leva à sociedade a maneira como esta interpreta os problemas ou os acontecimentos, reforçando a sua visão da realidade. A opinião pública reforça a cultura de uma sociedade e, nesse sentido, poderá ser um “agente de socialização”."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Condicionamento e controlo de comportamentos individuais"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Os processos e agentes de socialização têm também um papel condicionador e, potencialmente, controlador no comportamento dos indivíduos."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Os ídolos e influenciadores das redes sociais, por exemplo, modelam e condicionam o comportamento dos indivíduos que os seguem. Os indivíduos identificam-se com eles, imitam os seus comportamentos, aderem às causas e aprendem modelos culturais."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Contudo, a forma particular como em cada um de nós se misturam todo o tipo de influências (incluindo as biológicas, sociais e culturais), a singularidade com que as vivemos e com que interpretamos as experiências acaba por nos conferir uma personalidade pessoal e única. Uma personalidade que se escreve ao longo do tempo, sempre dentro de um mundo social e sempre, de algum modo, seguindo caminhos culturalmente construídos."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 11. Que autoridades devemos questionar?"
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Ordem social e comportamentos desviantes"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Numa sociedade ordenada, a maioria das pessoas atua em conformidade com os valores sociais e as normas estabelecidas, cumprindo os seus deveres para com os outros e exigindo os seus direitos: trabalhar e receber o salário, pagar os impostos, usufruir do sistema de saúde, cumprir as regras do código de estrada, entre outras condutas."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A adaptação dos indivíduos ao meio social é realizada através da partilha dos valores, das normas e dos modelos de comportamento, permitindo que todos os indivíduos sintam que pertencem à coletividade e assegurando a ordem social. Porém, nem sempre as normas são acatadas de forma pacífica e é possível a ocorrência de desvios, que se designam comportamentos desviantes. As pessoas de algumas ONG (Organizações Não Governamentais), como a Greenpeace, por exemplo, têm comportamentos desviantes a fim de chamarem a atenção para os graves desequilíbrios ecológicos ou para as injustiças sociais. Os eremitas e os delinquentes constituem também exemplos de indivíduos cujo comportamento se desvia das normas sociais convencionais."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Ordem social",
+          "definicao": "Existência de valores sociais, normas e comportamentos aceites pela generalidade das pessoas e que tornam a vida coletiva possível, pois estabelecem uma certa organização no quotidiano. A ordem social exige o cumprimento das normas sociais."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Comportamento desviante",
+          "definicao": "Conduta social que não está de acordo com as normas sociais."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O desvio só acontece, logicamente, por existirem normas sociais. Quer isto dizer que é a comunidade que define os comportamentos desviantes, na medida em que modela normas sociais e censura as pessoas que não as cumprem."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "No âmbito sociológico, o desvio não significa apenas a não conformidade às normas: desvio pode representar também uma contestação, mais ou menos consciente, dos modelos socialmente aceites e, simultaneamente, dos valores que o grupo valoriza."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Mecanismos de controlo social"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Da convivência entre os indivíduos resultam modelos gerais de comportamento coletivamente aceites, não sendo de estranhar que qualquer tendência desviante seja sentida pela sociedade como uma ameaça à ordem social."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Assim, a fim de prevenir esses comportamentos desviantes, o grupo exerce um certo controlo social sobre os seus membros, levando cada indivíduo a submeter-se às normas da coletividade e impedindo a ocorrência de atos contrários ao modo de vida e à conduta do grupo."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Controlo social",
+          "definicao": "Conjunto de meios e de processos através dos quais uma sociedade ou um grupo leva os seus membros a adotar um comportamento, de acordo com as normas socialmente aceites."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Esquema: Mecanismos de controlo social (Socialização, Pressão social, Sanções)."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "O controlo social através da socialização"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A maior parte das pessoas comporta-se de acordo com as normas socialmente aceites, seja por um ato consciente da vontade ou, meramente, por hábito ou tradição. A absorção dos valores e das normas da sociedade leva as pessoas a desempenhar voluntariamente os seus papéis sociais da maneira esperada, por hábito e costume, não tendo a perceção de que estão a agir em conformidade com a norma. A socialização contribui, assim, para a inclusão do indivíduo no grupo e na sociedade e, consequentemente, para a manutenção da ordem social."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "O controlo social por pressão social"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A necessidade de aceitação na sociedade ou no grupo leva as pessoas a adotar a opinião do outro e os comportamentos do grupo ou da comunidade, os quais, por sua vez, condicionam ou controlam os comportamentos dos indivíduos. Por exemplo, o habitante de uma aldeia que se veste de forma idêntica à dos vizinhos, frequenta o clube local, participa nas festas da terra e respeita os costumes locais é bem aceite na comunidade, sendo convidado para as reuniões do clube, para a festa de Natal ou para os casamentos, partilhando a vida do grupo a que pertence. O seu modo de vida vai, portanto, ao encontro da opinião do outro."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Contrariamente, se se adotar um comportamento diferente dos restantes membros da comunidade, isso será objeto de reprovação social por parte dos outros. A reprovação social poderá ser manifestada de uma forma pouco intensa (por exemplo, ridicularizando ou troçando de alguém), ou de uma forma mais profunda (como o ostracismo, situação em que a pessoa é excluída do grupo)."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "O controlo social através de sanções"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Em todas as sociedades são desenvolvidos sistemas de recompensas e de punições, isto é, de sanções positivas e sanções negativas que estimulam os seus membros a comportar-se de acordo com o que o grupo deles espera. A obtenção de uma bolsa de estudos ou a reprovação de ano são exemplos de sanções positivas e negativas, respetivamente, aplicadas ao estudante em função do seu comportamento. De igual forma, o trabalhador pode ser premiado com uma promoção ou punido com o despedimento. Consoante a finalidade a que se destinam e a forma como são organizadas, as sanções podem ser de vários tipos."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Sanções (grafia original no manual: Sansões)",
+          "definicao": "Sistemas de recompensas e punições que conduzem os membros do grupo a comportar-se de acordo com as normas sociais."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Tipos de sanções"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "Quanto à sua finalidade: Sanções negativas (destinam-se a punir os indivíduos que têm comportamentos contrários às normas: censura, reprovação social, crítica, multa e pena de prisão quando há violação das normas impostas pelo Estado/leis); Sanções positivas (destinam-se a premiar ou recompensar aqueles que se comportam em conformidade com as normas: medalhas, títulos, prémios, elogios).",
+            "Quanto à forma como são organizadas: Sanções informais (não organizadas, muitas vezes fruto de reações espontâneas: cortar a mesada, não convidar alguém para uma festa, fazer um elogio); Sanções formais (organizadas e aplicadas por determinados agentes: pena de prisão aplicada pelo tribunal, expulsão aplicada por dirigentes de um clube, condecoração)."
+          ]
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A vida em sociedade exige que os indivíduos tenham condutas de acordo com os valores sociais e normas estabelecidas. Os mecanismos de controlo social: socialização, pressão social e sanções fazem com que os indivíduos adequem os seus comportamentos aos valores e normas vigentes. A opinião do outro, em múltiplas situações sociais, condiciona e controla os comportamentos individuais, levando os indivíduos a submeter-se às normas do grupo social em que se encontram inseridos."
+        }
+      ]
+    }
+  ],
+  "referencias": [
+    "AZEVEDO, Daniela; et al. – Pessoa e Cultura, Areal Editores, 2023.",
+    "ALMEIDA, José; LOURENÇO, João – Ser Global Módulos 1-2, Porto Editora, 2017.",
+    "RIBEIRO, Cláudia Pinto; VIEIRA, Helena; COIMBRA, Miguel – Faz Parte!, Porto Editora, 2023.",
+    "RODRIGUES, Ana Luísa; et al. – PRO em AI, Texto Editora, 2023.",
+    "TELES, Adelaide; et al. – A Pessoa: O sujeito lógico-psicológico, Areal Editores, 2021."
+  ]
+}

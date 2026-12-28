@@ -1,0 +1,1634 @@
+{
+  "discipline": "Área de Integração",
+  "blockId": "T6",
+  "code": "6.1",
+  "title": "O trabalho, a sua evolução e estatuto no Ocidente",
+  "status": "completo",
+  "autor": "Prof. Luís Bastos",
+  "escola": "Profitecla",
+  "fonteFicheiro": "Manual (3).docx",
+  "enquadramento": {
+    "area": "ÁREA III - O MUNDO",
+    "unidadeTematica": "Unidade Temática 6 – O mundo do trabalho",
+    "temaProblema": "Tema-problema 6.1 - O trabalho, a sua evolução e estatuto no Ocidente",
+    "descricao": "Enquadramento histórico das mutações do trabalho e problematização da atual crise de alguns modelos de organização do mesmo, bem como as consequências das novas tecnologias ao nível do trabalho e do emprego e o papel das organizações do trabalho. O Tema-problema 6.1 - O trabalho, a sua evolução e estatuto no Ocidente aborda o conceito de trabalho, contextualizando historicamente as mutações que este foi sofrendo em consequência das transformações operadas na sociedade ao nível económico e social. Também irão ser estudadas as novas propostas de organização do trabalho (finais do Séc. XIX e início do Séc. XX) que estas transformações fizeram surgir – Taylorismo e Fordismo –, problematizando porque é que estes modelos se encontram em crise na atualidade."
+  },
+  "seccoes": [
+    {
+      "ordem": 1,
+      "titulo": "Trabalho, Ócio e Negócio",
+      "blocos": [
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Trabalho"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O trabalho consiste na realização de atividades produtivas ou criativas com vista a alcançar um determinado objetivo, realizar um produto ou prestar um serviço. Estas atividades, desenvolvidas pelos indivíduos e orientadas para a produção de bens e serviços como a produção de alimentos, a construção de casas ou a prestação de uma consulta médica, destinam-se à satisfação de necessidades humanas e exigem esforço físico e mental. Este conceito tem assumido múltiplos significados, acompanhando a evolução dos tempos e a relação entre a economia, sociedade, cultura e política."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Trabalho",
+          "definicao": "Qualquer atividade do ser humano, manual ou intelectual, produtiva, que tem por finalidade um resultado útil e, nessa medida, dotado de valor."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Trabalho físico e trabalho mental"
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Karl Marx (1996). O Capital: Crítica da Economia Política. São Paulo: Nova Cultura, 2ª edição, Vol. I (adaptado)",
+          "texto": "“Uma aranha executa operações semelhantes às do tecelão e uma abelha envergonha mais do que um arquiteto humano com a construção dos favos da sua colmeia. Mas o que distingue, primeiramente, o pior arquiteto da melhor abelha é que ele construiu o favo na sua cabeça antes de o contruir na cera. No fim do processo de trabalho obtém-se um resultado que desde o início existiu na imaginação do arquiteto (…).”"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Associados ao conceito de trabalho surgem ainda outros termos: o trabalho regular, aquele que existe de forma permanente e ao qual associamos, geralmente, o auferir de uma certa quantidade de dinheiro que permita combater as necessidades primárias como comer, vestir, ter uma habitação, etc., o trabalho suplementar vulgarmente denominado de horas extraordinárias, o horário de trabalho que atualmente é de 8 horas diárias, estipuladas por lei, em Portugal, e que se refere ao tempo de início e término diário do trabalho, o posto de trabalho, constituído pelo conjunto de tarefas atribuídas a um trabalhador e o contrato coletivo de trabalho que é um acordo elaborado entre os trabalhadores, representados pelo sindicato, e a entidade empregadora. Em suma, toda a energia despendida na realização das atividades produtivas indispensáveis à sobrevivência e bem-estar de homens e mulheres constitui a força de trabalho."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Trabalho regular",
+          "definicao": "Trabalho que ocorre de forma permanente ao longo do ano, com caráter regular."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Trabalho suplementar",
+          "definicao": "Trabalho prestado fora do horário de trabalho."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Horário de trabalho",
+          "definicao": "Determinação das horas de início e termo do período normal de trabalho diário e dos intervalos de descanso, bem como do descanso semanal."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Posto de trabalho",
+          "definicao": "Local onde um determinado trabalhador desenvolve as suas funções/atividades laborais."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Contrato coletivo de trabalho",
+          "definicao": "Conjunto de normas que regulam as relações profissionais de uma categoria de trabalhadores, estabelecidas entre estes, os representantes sindicais e a entidade empregadora."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Novo Código do Trabalho (em vigor a partir de 1 de agosto de 2021) – Capítulo II, Subsecção VII",
+          "texto": "Trabalho suplementar. Artigo 227.º - Condições de prestação de trabalho suplementar: 1 – O trabalho suplementar só pode ser prestado quando a empresa tenha de fazer face a acréscimo eventual e transitório de trabalho e não se justifique para tal a admissão de trabalhador. 2 – O trabalho suplementar pode ainda ser prestado em caso de força maior ou quando seja indispensável para prevenir ou reparar prejuízo grave para a empresa ou para a sua viabilidade. 3 – O trabalhador é obrigado a realizar a prestação de trabalho suplementar, salvo quando, havendo motivos atendíveis, expressamente solicite a sua dispensa. Artigo 228.º - Limites de duração do trabalho suplementar: 1.d) Em dia normal de trabalho, duas horas. Artigo 229.º - Descanso compensatório de trabalho suplementar: 1 – O trabalhador que presta trabalho suplementar em dia útil, em dia de descanso semanal complementar ou em feriado tem direito a descanso compensatório remunerado, correspondente a 25% das horas de trabalho suplementar realizadas (…). 3 – O trabalhador que presta trabalho suplementar impeditivo do gozo do descanso diário tem direito a descanso compensatório remunerado equivalente às horas de descanso em falta, a gozar num dos três dias úteis seguintes."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Ócio"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Por oposição ao trabalho, a palavra ócio refere-se ao tempo livre que sobra depois de terminado o trabalho e atendidas as necessidades vitais, como comer e dormir. O ócio torna-se socialmente aceite como complemento merecido do cumprimento de uma atividade, o trabalho."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Ócio",
+          "definicao": "Tempo de que o ser humano dispõe para nada fazer, para descansar, repousar, etc. É aquilo que não é necessário nem económica, nem vital, nem culturalmente."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O ócio, na sua primeira forma de manifestação, foi o descanso, o que fez surgir o desejo de ter alguma atividade. Se sobra tempo livre, o tempo de ócio torna-se ativo e a distração é a forma de ocupar esse tempo, vendo televisão, indo ao cinema, folheando uma revista, ou mesmo fazendo pequenas atividades artesanais que dão prazer. Geralmente, procuram-se as atividades mais fáceis, mais sugestivas, pouco complexas, mais estimulantes e que mais surpreendam, com a finalidade principal de distrair. O turismo é o exemplo máximo do ócio e com expressivo desenvolvimento nos últimos tempos."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Lazer e turismo, Biblioteca Salvat, 1979 (adaptado)",
+          "texto": "Trabalho e ócio. No extremo oposto do trabalho está a noção reconhecida por toda a gente como ócio, sem qualquer tipo de ambiguidade. É aquilo que o ser humano realiza fora das suas obrigações profissionais e à margem das necessidades vitais de ordem física e social. Aquilo que o ser humano faz e poderia não fazer é o ócio puro. Ócio é o que não se considera necessário quer do ponto de vista da produção económica, quer do da sobrevivência da espécie e da manutenção dos valores culturais."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Na década de 1990, surgiu o conceito de ócio criativo, cunhado pelo sociólogo italiano Domenico de Masi. Segundo o seu ponto de vista, o ócio é fundamental para estimular a liberdade e a criatividade dos indivíduos numa sociedade globalizada e pós-industrial, possibilitando também uma maior produtividade no trabalho. De acordo com esta teoria, o indivíduo deve experimentar o valor gerado pelo trabalho, o conhecimento adquirido através do estudo e vivenciar o prazer através do lazer."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Domenico de Masi",
+          "texto": "A plenitude da atividade humana é alcançada somente quando nela coincidem, se acumulam, se exaltam e se mesclam o trabalho, o estudo e o jogo; isto é, quando nós trabalhamos, aprendemos e nos divertimos, tudo ao mesmo tempo."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Negócio"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A palavra negócio deriva do latim (negotiu) e significa a negação do ócio."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 1. Exemplos de diferentes tipos de negócios. (FIG. 03 | Exemplos de diferentes negócios.)"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O negócio é uma atividade económica que pode ser de cariz comercial, agrícola, financeiro, educativo, industrial, etc., que gera um conjunto de bens ou serviços com o objetivo de gerar lucro. O negócio pode, pois, corresponder ao trabalho realizado por conta de outrem ou ao trabalho empreendedor."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Qualquer negócio deve ter um plano de negócios que deve ser elaborado de forma a identificar os objetivos e a viabilidade técnica, económica e financeira do projeto a desenvolver."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Negócio",
+          "definicao": "Atividade económica que envolve a transação de um bem ou de um serviço com vista à obtenção de lucro."
+        }
+      ]
+    },
+    {
+      "ordem": 2,
+      "titulo": "A noção de trabalho",
+      "blocos": [
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Significados da palavra trabalho"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A noção de trabalho tem assumido ao longo do tempo diferentes significados quanto à sua natureza, forma e valor. Da Pré-História à Antiguidade, da Idade Média à Idade Moderna, o trabalho, que é essencialmente uma forma de relação entre os homens em sociedade e a Natureza, viu a sua noção evoluir de trabalho-castigo para trabalho-realização. Eis algumas definições:"
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Karl Marx",
+          "texto": "“O trabalho é a essência do Homem, na medida em que é a forma pela qual ele (o Homem) se relaciona com a Natureza e transforma em bens a que confere valor.”"
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Papa João Paulo II",
+          "texto": "“Com a palavra trabalho estamos a englobar toda a atividade realizada pelo mesmo Homem, tanto manual, como intelectual, independentemente das suas características e circunstâncias, quer dizer, toda a atividade humana que se pode e deve reconhecer como trabalho, no meio de toda a riqueza de atividades para as quais o Homem tem capacidade e está predisposto pela própria natureza, em virtude da sua humanidade.”"
+        },
+        {
+          "tipo": "citacao",
+          "autor": "M. Carvalho da Silva",
+          "texto": "“O trabalho é tomado como valor estrutural e estruturante da sociedade em que vivemos. Está associado à criação de valores úteis e, por isso, sofre neste momento uma grande mutação em relação às formas como é prestado e organizado.”"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Verifica-se que o trabalho pode assumir muitos e variados significados. Podemos referi-lo em relação a toda e qualquer atividade humana manual ou mental, remunerada ou não, que:"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "Permita agir sobre a Natureza e obter dela os bens necessários (trabalho transformador);",
+            "Se defina pela produção de bens e serviços (trabalho produção);",
+            "Estabeleça relações entre os Homens, fomentando contactos sociais e troca de experiências (trabalho relação);",
+            "Esteja associada à criação de valores úteis (trabalho utilidade)."
+          ]
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A palavra trabalho é usualmente utilizada para designar o trabalho na fábrica, o trabalho do médico ou o trabalho da dona de casa, caso em que não é remunerado. Porém, um dos conceitos de trabalho mais vulgarizado implica que, para que este se realize, ele tenha de ocorrer num espaço definido e num horário estabelecido, sujeito a regras e técnicas de organização, com vista a obter um rendimento, produzir riqueza e proporcionar bem-estar. Esta definição de trabalho é a que assegura ao trabalhador a satisfação das suas necessidades e constitui o elemento gerador de riqueza das pessoas e países. Acrescente-se que o trabalho assim entendido tem também um significado social na vida do trabalhador e na vida em sociedade. Aos olhos dos outros homens como perante si mesmo, o trabalho dá ao trabalhador um sentimento de identidade, satisfação e realização."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Georges Lefranc, História do Trabalho e dos Trabalhadores",
+          "texto": "“Proudhon afirma que o Homem manifesta a sua coragem e dignidade mais pelo trabalho do que pela guerra. Marx revela o Homem como único e que produz as suas condições de existência.”"
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Enciclopédia Logos",
+          "texto": "“Trabalho: Atividade humana com finalidade útil (produção de bens e serviços) e, por isso, com valor económico. Assim entendido, o trabalho contrapõe-se a outras atividades predominantemente gratuitas, expressivas ou lúdicas: contemplação, conversa, arte, festa, jogo. Utilizando diversos critérios de classificação, podem distinguir-se múltiplas espécies de trabalho: manual, intelectual, individual, remunerado, independente. A crescente diversificação de tarefas que o processo técnico trouxe consigo eleva para dezenas de milhar as especificações profissionais. Paralelamente ao desenvolvimento e complexificação da economia, desenvolveram-se também inúmeras ciências do trabalho, cada vez mais autónomas: a sociologia, fisiologia, psicologia, o direito, a medicina e a tecnologia do trabalho.”"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Se o trabalho é algo fundamental na obtenção de rendimento e na criação de riqueza, não é menos fundamental no desenvolver (a quem o realiza e por ele se realiza) o respeito próprio e o respeito dos outros. O trabalho, sendo sinónimo de técnicas e estratégias postas ao serviço do processo de produção é, ao mesmo tempo, um fator de satisfação e de realização do Homem."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Etimologia da palavra trabalho"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Ao folhearmos qualquer dicionário ou enciclopédia, surgem-nos vários sinónimos para a palavra trabalho: tarefa; labor; labuta; exercício; esforço; produção; emprego; lida; função. Para a palavra trabalhar encontramos: Exercer alguma profissão; fazer com arte; labutar; emprenhar-se; desempenhar funções. Etimologicamente, a palavra “trabalho” radica no termo latino tripalium que significa “instrumento de tortura composto por três varas em cruz onde se prendia e torturava o réu” ou, ainda, “ferro em tripé que servia para ferrar as bestas e cavalos”. Do ponto de vista semântico, as noções de trabalho e de trabalhar aparecem associadas a algo penoso e doloroso, da dimensão do sacrifício e do sofrimento. Quem trabalha seria considerado inferior e olhado com desdém social. Do ponto de vista sociológico, a atitude é de desvalorização social do trabalho e do trabalhador."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Até ao século XI, a palavra “trabalho” não existia. Só no século XV começa a aparecer, associada à ideia de execução de uma obra. As atitudes mentais, ideológicas e culturais perante o trabalho mantêm-se praticamente inalteráveis até ao século XIX. A partir de Karl Marx e de Proudhon, o conceito de trabalho assume um valor universal, questionável e filosófico."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Brigitte Labbé, Filosofia para Crianças",
+          "texto": "“Quando percorremos a história dos homens, apercebemo-nos de que o Homem não trabalhava apenas para se alimentar e para sobreviver. O Homem trabalha e transforma o mundo. É evidente que, quando os adultos vão trabalhar de manhã, não pensamos que saem para construir o mundo! Mas, se um homem das cavernas voltasse hoje à Terra, confirmaria que o trabalho dos homens mudou completamente o Homem e o mundo.”"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Podemos referir que o conceito de trabalho é historicamente recente. O sentido do termo alarga-se, englobando todas as atividades humanas, manuais e intelectuais, passíveis de criar valor, utilidade e identidade."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Dimensão económica e social do trabalho"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Trabalho pode apresentar várias dimensões, como a cultural, a política, a psicológica, a económica e a social. Entre elas, a dimensão económica e a dimensão social assumem particular relevância, uma vez que são dois aspetos que, apesar de distintos, estão intimamente ligados. Uma abordagem equilibrada reconhece a importância de ambas as dimensões, procurando alcançar objetivos económicos de forma ética e sustentável, ao mesmo tempo que promove um ambiente de trabalho saudável e relações sociais enriquecedoras."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Dimensão económica do trabalho",
+          "definicao": "Diz respeito ao papel do trabalho como fator produtivo na economia."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Dimensão social do trabalho",
+          "definicao": "Diz respeito a aspetos relacionados com os efeitos do trabalho e das relações laborais na sociedade."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A dimensão económica do trabalho diz respeito, entre outros exemplos possíveis, a aspetos relacionados com:"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "A produção, a distribuição e o consumo de bens e serviços (centrada na produção de bens e serviços, bem como no investimento eficiente de recursos económicos);",
+            "Os salários auferidos pelos trabalhadores (os trabalhadores são compensados financeiramente pelo seu trabalho e as empresas procuram obter lucro por meio da comercialização de produtos e serviços);",
+            "A produtividade dos trabalhadores;",
+            "O mercado de trabalho;",
+            "As políticas económicas."
+          ]
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A dimensão social do trabalho diz respeito a aspetos relacionados com os efeitos do trabalho e das relações laborais na sociedade, abrangendo, entre outros exemplos:"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "Relações interpessoais (refere-se aos aspetos relacionados com as interações sociais, incluindo as dinâmicas entre os membros da organização);",
+            "Qualidade de vida no trabalho (equilíbrio entre a vida profissional e a pessoal, o ambiente de trabalho, as oportunidades de desenvolvimento pessoal e profissional, entre outros);",
+            "Impacto na comunidade (a dimensão social vai além da empresa, considerando o impacto do trabalho na comunidade mais ampla);",
+            "Os direitos dos trabalhadores;",
+            "As condições de trabalho;",
+            "A higiene e segurança no trabalho;",
+            "A igualdade de oportunidades;",
+            "A inclusão e a discriminação no local de trabalho."
+          ]
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Elsa Santos, Ekonomista, 15/01/2023 (adaptado)",
+          "texto": "Evolução de Portugal na igualdade de género no trabalho. “O Índice de Igualdade de Género mede o progresso da igualdade de género nos países da União Europeia, em áreas como, trabalho, finanças, educação, poder e saúde. No Índice de Igualdade de Género publicado em 2020 pelo Instituto Europeu para a Igualdade de Género, Portugal registou, em 2019, 61,3 pontos. Nos vários campos analisados no estudo, em Portugal a saúde é o que apresenta o índice mais elevado (84,6), seguido do trabalho (72,9) e das finanças (72,8). No que diz respeito ao trabalho, entre os que exercem a profissão a tempo inteiro, as mães e pais de famílias monoparentais apresentam as percentagens mais próximas entre si, com 79,9% de mulheres - valor superior à média europeia, 60,7% - e 76,3 de homens - valor próximo da média dos países da EU, 74,0%). Portugal ainda não está entre os melhores da Europa em questões de igualdade de género na Europa. A Suécia lidera, com um índice de 83,8 e logo a seguir está a Dinamarca, com 77,4. O pior dos países da UE é a Grécia, com 52,2.”"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Max Weber, um dos sociólogos mais influentes do século XX, considerou, não apenas a dimensão económica do trabalho, mas também o seu papel na formação da cultura, na estrutura social e nas relações de poder nas sociedades modernas. Para Weber, o trabalho era mais do que uma atividade económica, ele considerava-o uma parte essencial da vida e da experiência humana, com importância na formação da identidade e na estrutura social."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Também Émile Durkheim, um dos fundadores da sociologia moderna, considerou que o trabalho é mais do que uma atividade económica, sendo também um mecanismo central de integração social. Durkheim destacou a importância do trabalho na manutenção da ordem social e na coesão da sociedade."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A interligação entre a dimensão económica e a dimensão social do trabalho é fundamental para compreender os impactos globais do trabalho na economia e na sociedade e para desenvolver estratégias políticas e práticas sociais que promovam um equilíbrio saudável entre o desenvolvimento económico e o bem-estar social, assim como a autorrealização dos indivíduos."
+        }
+      ]
+    },
+    {
+      "ordem": 3,
+      "titulo": "A evolução histórica do trabalho",
+      "blocos": [
+        {
+          "tipo": "subtitulo",
+          "conteudo": "O trabalho como suporte da sobrevivência"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Ao longo da História da Humanidade, parece haver uma sentença que se perpetua: o ser humano trabalha para viver. A sobrevivência das pessoas esteve sempre relacionada com o esforço, que a garante, e com as relações interpessoais que se estabelecem a maior parte das nossas vidas."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "As sociedades humanas, desde o chamado comunismo primitivo ao esclavagismo, ao feudalismo, ao capitalismo, têm passado por um processo evolutivo contínuo. A atitude perante o trabalho também se modificou ao longo da História de acordo com o pensamento filosófico, social e religioso e com a evolução dos modos de produção. Na sociedade ocidental, o trabalho passou a refletir-se num direito à sobrevivência, num fator de valorização do indivíduo e num dever para o progresso social."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "O trabalho do Homem pré-histórico"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Num tempo primordial, a humanidade deve ter vivido uma época harmónica, em que tinha tudo à sua disposição, dando-lhe a Natureza tudo o que necessitava. O próprio Homem era um ser natural que vivia de acordo com os rigores e ritmos naturais. O cariz do trabalho humano era comunitário. A comunidade recolhia da Natureza os frutos, as bagas, as sementes, pescava o peixe nos rios e caçava. As tarefas eram distribuídas em função do sexo e da idade: as mulheres tratavam dos filhos, apanhavam bagas, frutos e raízes; os mais idosos transmitiam as suas experiências, preparavam ferramentas, amanhavam o peixe e a caça; e os mais jovens e robustos caçavam e pescavam é a divisão natural do trabalho, ainda associada ao Homem como ser nómada e recoletor. Como a dependia da recoleção, os grupos de indivíduos deslocavam-se à procura dos alimentos – nomadismo."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Recoletor",
+          "definicao": "Modo de vida em que se retira diretamente da Natureza o que se precisa para sobreviver."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Nomadismo",
+          "definicao": "Modo de vida das populações que se deslocam permanentemente de lugar para lugar."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 2. Representação da vida numa aldeia neolítica."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Fruto do acaso ou pressionado pela necessidade, o Homem aprendeu a observar a Natureza e a identificar as matérias-primas. Começou a perceber que havia animais que podia domesticar, sementes que podia selecionar, guardar e semear, o que, ao longo do tempo o tornou sedentário e produtor."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Invenções como o arco, a flecha e o arpão permitiram a sedentarização, o que se traduziu, posteriormente em melhoria da produtividade do trabalho e produção de excedentes, base necessária à revolução neolítica com início da agricultura e da pastorícia (domesticação e criação dos animais). Por outro lado, essa produção excedentária de alimentos conduziu também a um aumento da população e a uma maior concentração geográfica, surgindo, assim, as vilas, as aldeias e cidades."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Desta forma, o ser humano passou a controlar a produção dos seus meios de subsistência. O aumento da produção de alimentos, por se terem dedicado à pastorícia e à agricultura (divisão do trabalho entre pastores e agricultores), aliado à descoberta dos metais (cobre, estanho e, mais tarde, o ferro) provoca uma divisão social do trabalho, com alguma especialização das populações. Dá-se a divisão de tarefas e surgem novas atividades (cestaria, cerâmica, tecelagem), o que conduz ao aparecimento dos artesãos."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Divisão do trabalho",
+          "definicao": "Repartição de tarefas e de funções em que a cada indivíduo (ou grupo) são atribuídas as funções que permitem obter a máxima vantagem no processo produtivo."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Divisão social do trabalho",
+          "definicao": "Repartição do trabalho por diferentes atividades para que os indivíduos possam aumentar o seu nível de especialização e assim aumentar a produção de bens e serviços, permitindo as trocas."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A comunidade já não trabalha apenas para suprir necessidades imediatas, começa a planificar as colheitas, a armazenar alimentos, a criar gado para fazer face aos períodos de escassez provocados pelas alterações climáticas ou pelos desastres naturais. Surgem as profissões e a economia de trocas e emergem novas formas de organização social."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Organização social",
+          "definicao": "Forma como os indivíduos se organizam e interagem dentro de uma sociedade."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Sedentarização",
+          "definicao": "Povos ou comunidades que se fixam permanentemente a um território."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Antiguidade: o trabalho escravo"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O trabalho fomentou as hierarquias sociais assentes na riqueza e no poder. Das pirâmides egípcias aos templos gregos e romanos, vemos, em toda a sua dimensão, a exploração de trabalho forçado escravo. Toda a economia destas sociedades assentava na mão de obra escrava."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 3. Mercado de escravos no Recife, Brasil. Gravura holandesa do século XVII."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Georges Lefranc, História do Trabalho e dos Trabalhadores",
+          "texto": "“Em parte nenhuma a escravatura teve a importância que conheceu em Roma. Conhecemos mal a escravatura no Egito. Mas, sem esta mão de obra, os faraós não teriam podido edificar os seus túmulos e os seus templos. Numerosos escravos vinham da Núbia, da Líbia ou da Síria. Uns cativos de guerra; outros comprados nos mercados de escravos. Alguns procuravam fugir. Muitos eram apanhados. Na inscrição de um túmulo, um escriba faz a chamada dos escravos diante do senhor. Um escravo com as mãos atadas, é levado com uma corda em volta do pescoço. Outros dois são espancados. O escravo pode ser libertado pelo seu senhor. Sem dúvida, não havia entre a condição de homem livre e a de escravo a barreira rígida que, segundo os nossos conceitos jurídicos, temos tendência a projetar no passado. Podia-se “passar” duma para a outra condição, subir na condição de escravo à de homem livre, mas também o contrário: descer, de uma para outra.”"
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 4. Trabalho escravo num campo, na Tanzânia (ilustração de Bayard, 1865). (Legenda na imagem: FIG. 05 | Trabalho escravo num campo, na Tânzania (ilustração de Bayard, 1864).)"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O escravo era uma ferramenta viva (“uma mercadoria como qualquer outra\"), trabalhada em condições indignas e sub-humanas e não era raro rebelar-se contra os seus senhores, provocando revoltas generalizadas e em massa, como aconteceu em Roma. Face às condições a que estava sujeito, o escravo, mal alimentado e sem motivação, pouco produzia. As revoltas, a afirmação do discurso cristão primordial (de igualdade perante Deus e de justiça social) e a queda do Império Romano do Ocidente vão produzir alterações nas relações laborais. A sociedade esclavagista começa a desmoronar-se."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Avelãs Nunes, Os sistemas económicos, Coimbra, 1978 (citando Engels)",
+          "texto": "O esclavagismo. Assim escreveu Engels: “o aumento de produção em todos os ramos – criação de gado, agricultura, artesanato doméstico – deu à força de trabalho humano a capacidade de produzir mais que o necessário para a sua subsistência… torna-se desejável recorrer a novas forças de trabalho. A guerra fornece-as, os prisioneiros de guerra foram transformados em escravos. Aumentando a produtividade do trabalho, e, portanto, a riqueza, e alargando o campo de produção, a primeira grande divisão do trabalho em determinadas condições históricas produziu necessariamente a escravatura. Da primeira grande divisão social do trabalho nasceu a grande divisão da sociedade em duas classes: senhores e escravos, exploradores e explorados.”"
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Catão – estadista romano, cônsul e censor (195 a. C.)",
+          "texto": "Catão e o medo dos amos pelos escravos. Sede benevolentes com os vizinhos e não deixeis que os vossos escravos comentam contra eles faltas. Se a vossa vizinhança lhes for agradável, encontrarei mais facilidade em vender… em contratar os vossos operários… e se vier a acontecer alguma coisa, assim não o permita a divindade, eles virão de bom grado em vosso auxílio."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Memórias do Mundo: das origens ao ano 2000",
+          "texto": "Homens vendidos como escravos. O tráfico de homens existe já desde os tempos imemoriais, e não só na África. É abundantemente praticado pelos árabes que, desde a Antiguidade, organizam circuitos transarianos de captura e revenda: a escravatura é um dado tradicional das tribos africanas. Com a irrupção dos europeus o fenómeno muda de escala: o tráfico converte-se no meio indispensável à exploração do Novo Mundo e, enquanto tal, numa atividade altamente especulativa."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Memórias do Mundo: das origens ao ano 2000",
+          "texto": "O comércio triangular. O tráfico negreiro é montado sob a forma de “comércio triangular”. Armadores dos portos europeus da costa atlântica (Nantes, Bordéus, La Rochelle, Bristol, Lisboa, Amesterdão, Antuérpia, …) armam os navios que vão abastecer-se de mão de obra negra recolhida no interior do território africano, transportam-na para a América e regressam ao Velho Mundo com os porões cheios de produtos do Novo Mundo. Este comércio só virá a diminuir no século XIX, para cessar completamente depois da abolição da escravatura no Brasil, em 1888."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Feudalismo: o trabalho servil"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O esclavagismo perdurou até à Idade Média, quando começou gradualmente a ser substituído pelo servilismo, impulsionados pela ideia de que indivíduos livres e motivados produzem mais, pelas revoltas populares, pelos novos ideais trazidos pelo cristianismo, que sublinhavam os valores da igualdade e da justiça, e pela queda do Império Romano do Ocidente. De escravo, o trabalhador passa a servo: servo da gleba."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Servilismo",
+          "definicao": "Regime de servidão que vinculava o trabalhador/servo da gleba à terra. A servidão implicava trabalho forçado e/ou gratuito nos campos dos senhores e manutenção dos sistemas de defesa do senhor feudal em troca de proteção e de utilização de uma pequena parcela de terra, do senhor, para a sua subsistência."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Gleba",
+          "definicao": "Parcela de terreno para cultivar, a que estavam ligados os servos."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "A vida do servo da gleba"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Homens e famílias inteiras, vítimas da adversidade, sem outra alternativa para sobreviver, ofereciam-se a um proprietário agrícola, o senhor feudal, que os protegia e lhes permitia usar um pedaço de terra para cultivar. Em contrapartida, o servo jurava lealdade ao senhor e obrigava-se ao pagamento de um tributo. Esta situação de desigualdade gerava a extorsão e outros abusos como o trabalho não remunerado nas propriedades do senhor. Os servos vivam em condições miseráveis."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Esta nova forma de organizar o trabalho não é muito diferente da escravatura. O servo da gleba trabalha para o seu senhor nas grandes propriedades (reserva) deste e, em troca, tem de lhe pagar pesados tributos. É de tal modo asfixiado com obrigações para com o seu senhor, que mal consegue sobreviver e alimentar a família. Sem direitos, está subordinado ao seu senhor de forma hereditária. Este regime ficou conhecido por feudalismo e caracterizava-se por um trabalho dependente, servil e sem direitos, em que sujeitava os servos a sustentarem-se e a pagarem a corveia."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Reserva",
+          "definicao": "Parte do domínio senhorial explorada diretamente pelo senhor através de servos do trabalho dos camponeses ou colonos. Aqui se encontrava a igreja, o moinho, o lagar, o forno, os celeiros e a casa senhorial."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Feudalismo",
+          "definicao": "Modo de organização social e política baseada nas relações servo-contratuais (servis) que predominou na Europa durante a Idade Média."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Servo",
+          "definicao": "Camponês não livre, dependente de um senhor e pertencente a um domínio que não podia abandonar. Esta condição era hereditária."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Corveia",
+          "definicao": "Trabalho gratuito que os servos e camponeses deviam prestar ao seu senhor feudal em troca de proteção."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Georges Lefranc, História do Trabalho e dos Trabalhadores",
+          "texto": "“O direito do senhor é absoluto. Entre os servos há aqueles que estão tão sujeitos ao senhor que este pode tirar-lhes tudo o que possuem, na morte e na vida, e manter o corpo na prisão todas as vezes que lhe apeteça, seja com razão ou sem razão, não tendo de prestar constas senão a Deus.”"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O servilismo é, com efeito, um sistema que assenta num conceito de trabalho rural e agrário, sem direitos, onde o Homem está à mercê e na dependência do seu senhor, sendo de uso corrente o filho do servo ficar também sujeito à mesma condição. Esta estrutura social rígida e desequilibrada, assente na exploração quer dos servos, quer dos camponeses (vilãos ou colonos), acaba por impulsionar estes últimos para o êxodo rural, a partir do século XII, em busca de melhores condições de trabalho e de vida."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Camponeses (vilãos ou colonos)",
+          "definicao": "Homens livres que, mediante um contrato, exploravam uma pequena extensão de terra senhorial (mansos) em troca de um conjunto de obrigações."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "No final da Idade Média, o servilismo começa a ceder o lugar a novas relações de trabalho, devido ao renascimento comercial do século XII, ao ressurgimento da vida urbana, que leva a uma fuga do campo para a cidade (êxodo rural), e a alguma falta de mão de obra, fruto de uma elevada mortalidade causada por doenças epidémicas."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Êxodo rural",
+          "definicao": "Movimento de saída das pessoas do campo para a cidade."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "As corporações de ofícios"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "No final da Idade Média, a terra já não era considerada a única fonte de rendimento, pelo que o capital proveniente do comércio aumentou exponencialmente, muito devido ao maior espírito de iniciativa. Com efeito, os mercados expandiram-se, generalizando-se o uso da moeda."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 5. Representação de uma sapataria do século XVI."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A cidade e as atividades em torno do comércio passam a ser o local de atração de ofícios, produtos e pessoas. Com o objetivo de se protegerem, criaram as corporações de ofícios ou guildas, associações de artesãos e de mercadores de uma determinada cidade, que tinham como finalidade, através de leis e estatutos muito rígidos, regular a respetiva atividade, a nível de horários de trabalho (estendia-se desde o início do dia solar até ao fim, chegando no verão a prolongar-se por 18 horas) e qualidade dos produtos, controlar as regras de mercado e manter o monopólio das respetivas atividades. As corporações defendiam os interesses dos mestres, figura de destaque e fundamental neste tipo de organização. Para além dos mestres, as corporações tinham como membros os companheiros (ou oficiais) e os aprendizes. Os companheiros e os aprendizes concentravam todo o processo de produção, embora estivessem limitados em termos de liberdade criativa que estava na posse dos mestres. Ninguém podia exercer livremente uma atividade sem o consentimento da corporação. Estamos perante o trabalho corporativo."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Corporações de ofícios ou guildas",
+          "definicao": "Associações que surgiram na Idade Média, para regulamentar o processo produtivo artesanal nas cidades e para a defesa e o incremento da atividade dos membros associados. Cada corporação agrupava trabalhadores de um determinado ramo de trabalhado, por isso era chamada de corporação de ofício. As corporações dividiam-se por classes: mestres, companheiros ou oficiais e aprendizes."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Mestre",
+          "definicao": "Era geralmente o dono de oficina e com muita experiência no ramo em que atuava. Para se tornar “mestre” deveria realizar o exame da “obra do mestre”, exigência não imposta aos filhos dos mestres nem aos companheiros/oficiais, que casavam com a filha ou com a viúva de um mestre."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Companheiros/oficiais",
+          "definicao": "Tinham uma boa experiência na área e recebiam salário pela função exercida."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Aprendizes",
+          "definicao": "Jovens que pagavam para aprender um ofício. Não recebiam salário, mas tinham direito a alimentação e alojamento. Estavam submetidos a um mestre e a um rígido sistema de trabalho. A ascensão ao cargo de companheiro/oficial poderia demorar mais de dez anos."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Este sistema era uma forma ainda ligada a práticas servis de alguma violência e prepotência dos membros das corporações sobre aqueles que queriam exercer de modo livre uma atividade. As corporações eram uma forma de privilégio para os seus membros, cuja grande finalidade era incentivar o aumento da produção, evitar a concorrência entre os artesãos, tanto locais como de outras cidades, e adequar a produção ao consumo local. Por outro lado, fixavam o preço dos produtos, os salários dos trabalhadores, controlavam a qualidade das mercadorias e a quantidade de matérias-primas necessárias."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 6. O 28 de julho: Liberdade Guiando o Povo, Delacroix, 1830. \"Liberdade, Igualdade, Fraternidade\" - foi com este lema que a Revolução Francesa marcou o fim do feudalismo."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Contudo, as relações entre mestres, oficiais e aprendizes e os direitos de trabalho aproximavam este sistema do servilismo. Desta forma, as corporações foram-se diluindo com o aumento da liberdade do comércio, extinguindo-se no fim do século XVIII, com a Revolução Francesa. Em termos simbólicos a Revolução Francesa, representa, enquanto projeto de liberdade, igualdade e fraternidade, o fim do feudalismo como sistema."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "O comércio internacional"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Nos finais da Idade Média e início da Idade Moderna, com o aumento da produção agrícola e artesanal, intensificaram-se as trocas comerciais e incrementou-se o crescimento das vilas e cidades e emergiu uma nova classe social, denominada burguesia. Este novo grupo social, que englobava comerciantes e nobres, lançou-se na exploração de matérias-primas, nomeadamente das colónias já na Idade Moderna. Esta conjuntura socioeconómica e política marcou o início do comércio internacional e a mundialização da economia."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Burguesia",
+          "definicao": "Classe social que surgiu na Europa na Idade Média (séculos XI e XII) com o renascimento comercial e urbano. Dedicava-se ao comércio de mercadorias (roupas, especiarias, joias) e à prestação de serviços (atividades financeiras)."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Portugal e Espanha iniciaram, assim, a sua expansão marítima, procurando novos mercados e adotando uma política assente no mercantilismo."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Mercantilismo",
+          "definicao": "Termo utilizado pelo economista escocês Adam Smith, para designar o conjunto de ideias e práticas económicas desenvolvidas na Europa na Idade Moderna, entre o século XV e o final do século XVIII, que se caracterizam por uma forte intervenção do Estado na economia."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O Brasil foi a primeira colónia do continente americano a receber escravos africanos em 1509 e o fenómeno intensificou-se a partir dessa data. Portugal trazia-os dos reinos negros da África Ocidental onde o negócio já existia muito antes dos europeus ali chegarem. Calcula-se que Portugal terá negociado e transportado cerca de 4,65 milhões de escravos, enquanto a Inglaterra terá sido responsável por 2,6 milhões, a Espanha por 1,6 milhões, a França por 1,25 milhões e a Holanda por 500 mil. Entre 1450 e 1870, segundo afirma o historiador britânico Hugh Thomas (século XX) no seu livro The Slave Trade (1997), aproximadamente 13 milhões de africanos foram capturados, dos quais 11 milhões foram vendidos nos mercados americanos. Uma parte morria devido às desumanas condições de travessia atlântica ou no primeiro ano de cativeiro. Apenas uma minoria chegava viva ao destino. Por isso, alguns calculam que, em quatro séculos, se perderam entre 65 e 75 milhões de pessoas."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "No sentido de manter o monopólio comercial e o ciclo de trocas assentes na exploração de matérias-primas com os povos indígenas das novas colónias, voltou a recorrer-se à escravatura (nomeadamente ao tráfico de escravos africanos), numa altura em que a Europa já tinha iniciado a substituição progressiva do trabalho servil pelo assalariado. Desta forma, os nobres e os comerciantes exploradores das matérias-primas, controladores das viagens marítimas e dos mercados, foram retirando a importância das corporações de ofícios e à classe que produzia os bens, os artesãos."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Mapa: Principais rotas comerciais portuguesas e domínios portugueses (especiarias, pedras preciosas, sedas, perfumes, madeiras exóticas, porcelanas, escravos; moedas em ouro e prata, cobre, chumbo)."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "A Revolução Industrial e o proletariado"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Entre os séculos XVI e XVIII, Portugal e Espanha privilegiaram o mercantilismo baseado na exploração e na exportação das matérias-primas das colónias, enquanto países como França e Holanda começaram a investir em atividades produtivas, criando oficinas para manufaturar as matérias-primas e, posteriormente, as exportarem. A manufatura é um sistema de produção ainda com uma técnica de produção artesanal, basicamente manual, mas em que o processo produtivo se reparte por etapas, cada uma das quais desempenhada por um trabalhador especializado. É esta especialização que distingue a manufatura do artesanato, em que o produto é produzido na sua totalidade pelo mesmo trabalhador."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Manufatura",
+          "definicao": "Processo de produção de bens em grande escala, geralmente envolvendo a transformação de matérias-primas em produtos acabados. Envolve a utilização de máquinas, equipamentos, tecnologia e mão de obra para criar produtos de forma eficiente e económica."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Estas atividades desenvolvidas pela classe burguesa, bastante instruída, promoveram o surgimento do trabalho assalariado, ou seja, o trabalho começa a ser desempenhado em troca de um salário."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Trabalho",
+          "definicao": "Ocupação em alguma obra ou ministério. Exercício material ou intelectual para fazer ou conseguir alguma coisa. Não necessariamente remunerado. Toda a ação do Homem para realizar qualquer tarefa. Atividade do Homem que produz bens e serviços e que transforma o meio que o rodeia."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Emprego",
+          "definicao": "Modo ou forma de ganhar a vida. Implica o recebimento de um salário ou outra remuneração. Pode ser um lugar, uma ocupação num determinado lugar. Ocupação profissional pela qual se recebe uma remuneração."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Assalariado",
+          "definicao": "Trabalhador que recebe salário (remuneração monetária) como contrapartida pela atividade laboral desenvolvida."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Toda esta conjuntura socioeconómica conduziu, no século XVIII, à Revolução Industrial na Inglaterra, onde se multiplicaram as indústrias nas cidades. Uma nova classe social começa a afirmar-se sobre a ruína do sistema feudal: a burguesia comercial. Uma das evidências mais marcantes deste processo histórico foi o surgir do capitalismo, sistema económico e social assente na propriedade privada dos meios de produção (fábricas, máquinas, equipamentos), que são propriedade de uma minoria, os capitalistas. Não sendo um grupo inativo e parasitário como a aristocracia, assumem riscos, organizam a produção e dirigem a economia com vista a uma grande finalidade: o lucro, a acumulação de capital. Neste sistema, os trabalhadores criam mais-valia, mas esta não lhes é distribuída, recebem apenas em troca um salário. Este sistema assenta nos seguintes princípios: existência de propriedade privada; acumulação de capital; mercado livre; o lucro como motor de tudo; oposição entre operariado e capitalistas."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Gradualmente, o artesão e a oficina cedem lugar à fábrica e ao operário. O dono da fábrica passa a ser o burguês, e o trabalhador, o operário ou proletariado."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 7. Operários de uma fábrica metalúrgica. Pintura do século XIX."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Revolução industrial",
+          "definicao": "Designa um período de grande desenvolvimento, caracterizado por um enorme conjunto de transformações tecnológicas e industriais, com repercussões na economia, particularmente na indústria, que ocorreu em Inglaterra entre cerca de 1730 e 1850."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Capitalismo",
+          "definicao": "Termo que entrou em uso em meados do século XIX, como abreviatura para descrever a ordem social e económica baseada na propriedade privada. Assim, o capitalismo é um sistema económico caracterizado pela propriedade privada dos meios de produção, pelo predomínio do capital enquanto elemento produtivo e pela obtenção e acumulação de lucro."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Proletariado",
+          "definicao": "Classe trabalhadora que vive e depende da sua força de trabalho. O proletariado vende a sua capacidade de trabalho (aptidões e habilidades) a um empresário capitalista, em troca de um salário."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 8. Teares mecânicos no início da 1.ª Revolução Industrial. (FIG. 10 | Teares mecânicos no início da 1.ª Revolução Industrial.)"
+        },
+        {
+          "tipo": "citacao",
+          "autor": "W. O. Andersen, A Revolução Industrial",
+          "texto": "[A Revolução Industrial] “foi uma das maiores transformações da história. Em cerca de cem anos, a Europa das quintas, rendeiros e artesão tornou-se uma Europa de cidades abertamente industriais. Os utensílios manuais e os dispositivos mecânicos simples foram substituídos por máquinas; a loja do artesão, pela fábrica. O vapor e a eletricidade suplantaram as fontes tradicionais de energia – água, vento e músculo. Os aldeãos, como as suas antigas ocupações se tornavam supérfluas, emigravam para as minas e para as cidades fabris, tornando-se os operários da nova era, enquanto uma classe profissional de empreiteiros, financeiros e empresários, de cientistas, inventores e engenheiros se salientava e se expandia rapidamente. Era a Revolução Industrial.”"
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 9. Uso de crianças no trabalho das minas."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Com a afirmação da Revolução Industrial, os processos de fabrico evoluíram com a divisão do trabalho e a produtividade aumentou. Com a invenção da máquina a vapor, os instrumentos foram substituídos por máquinas e passa-se da manufatura à maquinofatura. O trabalhador passa de artesão a operário. Na sociedade capitalista, o trabalhador deixa de controlar o processo produtivo e passa a vender a sua força de trabalho em troca de um salário. O tempo de trabalho é controlado com rigor, de modo a medir a quantidade de horas de trabalho (que poderiam atingir as 15 horas). O local de trabalho passa a ser a fábrica. É introduzida a disciplina e um controlo da execução das tarefas muito rigorosa e exigente. O operário é sujeito a duras condições, com vista a maximizar a produtividade e o lucro. E, na perspetiva do máximo lucro, surge também o recurso ao trabalho feminino e o trabalho infantil, por ser mais barato e mais fácil de controlar e disciplinar mulheres e crianças."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Jean-Pierre Rioux, A Revolução Industrial, Publicações Dom Quixote, 1978 (adaptado)",
+          "texto": "Mão de obra na Revolução Industrial. Nos primeiros tempos da Revolução Industrial, quando a deslocação da mão de obra não está totalmente liberalizada e numerosos homens se afasta com aversão e altivez desse trabalho humilhante da caserna industrial, uma solução se impõe: utilizar mulheres e crianças. (…) Na tecelagem, na fiação, na indústria do vidro, nas oficinas mecânicas, nas minas, as mulheres fazem um trabalho de homem, sem qualquer privilégio. As crianças, pela sua agilidade e pequena estatura, são empregadas em trabalhos precisos, o que dispensa o dador de trabalho de acelerar o aperfeiçoamento mecânico do material: puxar, muitas vezes rastejando, as vagonetas nas galerias das minas, atar os fios partidos por detrás dos teares, limpar as partes pouco acessíveis das máquinas. (…) O emprego de crianças dos quatro aos seis anos é recorrente e procurado, desde que sabem andar e podem ser treinadas no trabalho das máquinas."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Thomas Heath (historiador inglês da Matemática do século XIX)",
+          "texto": "As distorções sociais da Revolução Industrial. Pergunta: “Tem filhos?” Resposta: “Não. Tinha dois, mas estão mortos, graças a Deus!” Pergunta: “Está contente pela morte de seus filhos?” Resposta: “Sim. Agradeço a Deus por isso. Estou livre do peso de sustentá-los e eles, pobres criaturas, estão livres dos problemas desta vida mortal.”"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A este modo de produção, que coloca em confronto o capitalista e o operário, corresponde uma estrutura política e jurídica, assente na liberdade económica e na ausência de intervenção do Estado na regulação das relações de trabalho, conhecida por liberalismo, cujos efeitos sociopolíticos viriam a ser estruturados por Marx e Engels, entre outros."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Liberalismo económico",
+          "definicao": "Teoria económica formulada por Adam Smith, autor da obra “A Riqueza das Nações”, 1776. Efetivado num sistema económico e político baseado na liberdade de iniciativa e de concorrência."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Não obstante o aumento da produtividade, fruto da especialização, do surgimento das maquinofaturas, a fábrica torna-se um espaço com centenas, nalguns casos, milhares de trabalhadores, laborando em condições de trabalho desumanas, sem higiene e sem segurança, ou seja, quase não havia direitos nem proteção laboral e social. Estas condições de subserviência, de exploração da mão de obra e de descontentamento dos trabalhadores conduziram a revoltas populares (do proletariado), a protestos e a contestações por melhores condições e melhores e mais justos salários."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "A génese da luta de classes"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A relação entre proprietário e trabalhador não era pacífica. Existiam movimentos como o “cartista”, que exigia melhores condições de trabalho e o fim do voto censitário e o movimento “ludista” que destruída as máquinas das fábricas. Destas contestações surgiram as associações (trade unions), que mais tarde, vieram originar os primeiros sindicatos modernos. A separação entre capital e trabalho consolida-se sobretudo a partir da Revolução Industrial. A burguesia é proprietária dos meios de produção e de comercialização e o proletariado apenas cria a riqueza. Foi este antagonismo que deu origem à luta de classes entre o capital e o trabalho. Este movimento de contestação origina a criação de sindicatos. A crítica social a esta situação de exploração do operário obriga o Estado a intervir, através da criação de legislação regulamentar do exercício do trabalho. Começa a ser elaborado o quadro legal que levará à criação do Direito do Trabalho."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Jean-Pierre Rioux, A Revolução Industrial, Publicações Dom Quixote, 1978 (adaptado)",
+          "texto": "As fábricas e as condições de trabalho. A atmosfera é desordenada, há um barulho permanente e variado, o local de trabalho é glacial no inverno e tórrido no verão; o óleo das máquinas suja a roupa, o arejamento é pouco, muitos raros os vestiários, as cantinas e instalações sanitárias, e a cadência e a vigilância militar dos contramestres tornam o trabalho penoso e degradante. Em cada momento o acidente é possível (…). Nenhuma proteção, a ponto de os inquéritos parlamentares ingleses de 1833 revelarem a existência de multidões de estropiados, na maior parte das vezes sem um braço, despedidos sem qualquer espécie de garantia (…). Mas na fábrica, o horrível faz gala de regularidade: pausas e horários das refeições encurtados pelos patrões, vigilância dos guardas, falcatruas variadas nos toques das sinetas e dos relógios no início do século, pagamento por peça fabricada em vez do pagamento à hora. Trabalho contínuo, sem feriados nem férias: a fábrica é um verdadeiro degrado, em que nem sequer o descanso dominical é sempre respeitado. (…) Os inquéritos ingleses estão cheios de exemplos de padrões sádicos que usam a chibata e o murro, contramestres peritos em torturas e aparelhagens ligadas aos membros demasiado curtos das crianças para os adaptarem à máquina, de “escolas de indústrias” em que as meninas são chicoteadas se a cadência da fiação baixa."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "A Segunda Revolução Industrial e a “Revolução do Conhecimento”"
+        },
+        {
+          "tipo": "citacao",
+          "autor": "J. F. Dortier, Dicionário de Ciências Humanas, Climepsi Editores, 2006",
+          "texto": "Terciarização do trabalho. No século XIX, o trabalho nos campos, nas fábricas e na construção civil era um trabalho físico, duro e extenuante. Quando surge a mecanização, o trabalho muda de natureza. Os tratores e as ceifeiras-debulhadoras aparecem nas quintas, enquanto as máquinas-ferramentas se generalizam nas fábricas. Nos escritórios, as máquinas de escrever e os estiradores darão lugar aos computadores. O trabalho torna-se cada vez mais técnicos e esta tecnicização do trabalho é uma tendência de futuro."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "No final do século XIX foram introduzidos outros inventos e tecnologias no processo de produção, bem como a utilização de novas fontes de energia: a eletricidade e o petróleo. Este processo ficou conhecido como a Segunda Revolução Industrial. Fruto destas inovações, vai ser colocada em marcha uma nova estrutura do trabalho:"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "Em primeiro lugar, assistimos à especialização, sendo cada trabalhador responsável por uma única tarefa, que, repetida milhares de vezes, haveria de conduzir a uma maior produtividade. Para garantir o incremento da produtividade, os trabalhadores vão-se especializando numa determinada função ou tarefa, ocorrendo a designada divisão técnica do trabalho.",
+            "Em segundo lugar, a partir do final dos anos 60, com as novas tecnologias robóticas, introduziu-se um sistema de automatização da produção, mais tarde aperfeiçoado, dando origem à chamada automação, ou seja, a robotização de tarefas. Aplicou-se ao processo produtivo o robô para desempenhar tarefas com maior rapidez, precisão e produtividade. Esta fase permitiu criar alguns empregos de natureza especializada com pessoas qualificadas a controlar, supervisionar e programar o trabalho desses robôs, mas, por outro lado, conduziu à redução de milhares de postos de trabalho, provocando um enorme desemprego. No entanto, estes novos sistemas de produção trouxeram uma enorme acumulação de capital assente no princípio de “maior produtividade a menor custo”, vincando as diferenças sociais."
+          ]
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Divisão técnica do trabalho",
+          "definicao": "Repartição de uma atividade produtiva em tarefas isoladas, na execução das quais se especializam os trabalhadores para incremento da produtividade."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Automatização",
+          "definicao": "Processo de programação das máquinas para funcionamento em cadeias, que surgiu no século XIX."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Automação",
+          "definicao": "Sistema automático avançado de controlo das máquinas por mecanismos que verificam o seu próprio funcionamento e, se necessário, introduzem correções sem a intervenção humana. A automação surge com o desenvolvimento do computador."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A automação pode ser utilizada em todas as atividades que envolvam tarefas repetitivas e rotineiras, como a manufatora, a robótica ou a indústria automobilística, por exemplo. Simultaneamente, as organizações, nomeadamente as grandes empresas, apostam na flexibilização do trabalho como estratégia para aumentar a produtividade. O trabalho tem-se tornado mais flexível. Ao mesmo tempo, exigem-se aos trabalhadores competências que contribuam para a sua adaptação às exigências do trabalho automatizado. A flexibilização do trabalho implica: o forte envolvimento e autonomia dos trabalhadores; um maior nível de responsabilização dos trabalhadores no aumento da produtividade e na diminuição do absentismo. A busca por equidade, direitos laborais e adaptação às exigências de uma sociedade em constante evolução continua a moldar as relações laborais e a organização social."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 10. Linha de montagem automóvel com robôs. (FIG. 16 | Linha de montagem automóvel com robôs.)"
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Christian Stoffaes, A crise da Economia Mundial, Publicações D. Quixote, 1991 (adaptado)",
+          "texto": "A inovação tecnológica e o emprego. As novas tecnologias vão destruir muitos empregos e transformar profundamente as qualificações exigidas, tanto na fábrica como nos escritórios. A automatização dos processos manufatureiros reduziu parte da população ativa, nomeadamente os operários da cadeia de montagem. Em contrapartida, vão aparecer ou desenvolver-se outras profissões nos locais de trabalho: os operadores de máquinas, os reparadores e os encarregados de manutenção, os especialistas em qualidade, destinados a eliminar os “defeitos de fabrico”. Muito mais do que os progressos técnicos, será a revolução dos modos de vida a redistribuir o trabalho. Os novos empregos constituir-se-ão a partir das novas necessidades emergentes graças à produtividade e à elevação do nível de vida. Depois das necessidades de base como a alimentação, o vestuário e das necessidades ligadas à civilização industrial, como o equipamento doméstico, o transporte, o urbanismo, serão as necessidades de “grau superior” como a cultura, a comunicação, os tempos livres, que virão satisfazer o crescimento."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Qualquer destes processos aumentou a acumulação de capital, mas também tornou o operário uma peça da própria máquina, retirando-lhe identidade, liberdade, motivação e iniciativa. Estes avanços puseram em marcha um modelo de estrutura de trabalho que haveria de durar até ao final da II Guerra Mundial: menor custo versus maior produtividade."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Com a chamada Revolução do Conhecimento, a partir dos anos 80, surgem os “trabalhadores do conhecimento”. Pessoas muito qualificadas, competentes científica e intelectualmente, dominando as tecnologias da informação, sendo por isso altamente valorizadas e procuradas pelas empresas, que procuram os melhores trabalhadores para acrescentar valor, inovação e competitividade ao desenvolvimento do trabalho. O conhecimento e a informação vão mudar a forma, o conteúdo e natureza do trabalho."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "As tecnologias de informação e comunicação aplicadas ao processo de produção vão originar o teletrabalho, que representa uma forma diferente de trabalhar. A partir de casa, em qualquer lugar, com um computador portátil e software apropriado, telemóvel e internet, qualquer teletrabalhador pode exercer a sua profissão, sem ter de se deslocar, enfrentar filas de trânsito e ocupar um lugar no tradicional local da empresa."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Tecnologias de Informação e Comunicação (TIC)",
+          "definicao": "Novo campo da tecnologia devido à fusão da informática com as telecomunicações."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Teletrabalho",
+          "definicao": "Trabalho à distância com recurso a meios informáticos e telecomunicações na produção e/ou transferência dos resultados do trabalho."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "www.expressoemprego.pt (adaptado)",
+          "texto": "Teletrabalho: Vantagens e desvantagens. “O mundo assiste hoje à integração e à implementação de novos meios que permitem uma maior rapidez e eficácia na troca de informação. O acesso a redes dentro e fora das empresas, a videoconferência, a utilização partilhada de documentos em tempo real e a redistribuição de chamadas telefónicas, a vulgarização da internet, do telemóvel e de outros meios de comunicação impuseram uma redefinição do espaço e horário de trabalho. Hoje é mais rápido enviar um e-mail do que uma carta pelo correio. Cada vez menos será o trabalhador a deslocar-se ao trabalho e, cada vez mais, será o trabalho que irá até ao trabalhador. Trabalhar a partir de casa parece ser, cada vez mais, a hipótese acertada. O teletrabalho surge como resposta às necessidades do Homem. Um fenómeno em pleno crescimento, uma consequência da Era da Informação. O teletrabalho é uma forma alternativa de organizar o trabalho. O que importa é o que se faz e quando se faz e não o local onde se faz.”"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Esta nova forma de trabalho adequa-se a um conjunto de profissões, enquanto outras são completamente incompatíveis: é o mundo dos designers, dos consultores financeiros e de marketing, dos jornalistas, dos gestores, dos desenhadores, dos programadores, dos vendedores por catálogo eletrónico, dos administradores, etc. No entanto, prevê-se que nos próximos 20 anos existam mais de 250 milhões de teletrabalhadores no Mundo, número que poderá vir a aumentar. Porém, esta forma de trabalho tem vantagens e desvantagens:"
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Teletrabalho",
+          "cabecalhos": [
+            "Perspetiva",
+            "Vantagens",
+            "Inconvenientes/barreiras"
+          ],
+          "linhas": [
+            [
+              "Trabalhador",
+              "Diminuição do stress e do autocontrolo. Aumento do bem-estar. Maior disponibilidade para a família. Lugar de estacionamento. Diminuição de despesas. Possibilidade de ser o próprio patrão. Possibilidade de trabalhar sem interrupções. Controlo do ritmo de trabalho. Aumento do tempo livre. Aumento de oportunidades para indivíduos portadores de deficiências, reformados, etc. Possibilidade de integração de mais trabalhadores com deficiência.",
+              "Inexistência de colegas de trabalho. Dificuldade em separar a vida profissional da vida pessoal. Possibilidade de não ser levado a sério. Falta de perfil para autodisciplina e organização/metodologia. Isolamento dos contactos sociais. Eventual dificuldade em adaptar-se a um novo emprego, se deixar de trabalhar em casa; Incompreensão por parte de colegas, família e vizinhos; Necessidade de espaço em casa que permita este tipo de trabalho; Medo pessoal de emprego precário; Exigência de adaptação do próprio, agregado familiar, amigos e colegas; Falta de legislação adequada."
+            ],
+            [
+              "Entidade patronal",
+              "Aumento do período diário de trabalho; Flexibilidade com clientes e fornecedores; Aumento da produtividade; Redução do espaço na empresa; Aumento da fidelidade à empresa.",
+              "Perda de unidade empresarial ao nível das relações pessoais/sociais."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "ordem": 4,
+      "titulo": "Formas e modelos de organização do trabalho",
+      "blocos": [
+        {
+          "tipo": "subtitulo",
+          "conteudo": "A organização científica do trabalho: Taylorismo e Fordismo"
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 11. Esquerda: Frederick Winslow Taylor (1856-1915). Direita: Henry Ford (1863-1947)."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Entre o final do século XIX e início do século XX, surgem as primeiras teorias sobre a organização do trabalho, com vista a uma maior produtividade e a uma redução no custo dos bens manufaturados, tornando-os acessíveis à maior parte da população (consumo de massas) e, consequentemente, alargando mercados. Para além disso, ao analisar as causas da baixa produtividade do trabalho numa época em que ocorriam inúmeras inovações na atividade industrial, Taylor concluiu que um operário sem orientação desperdiçava muito tempo e não trabalhava de forma científica."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Assim, Taylor e Ford revolucionaram o sistema de produção e a própria gestão industrial, ao dividir as diversas fases do trabalho e ao privilegiar a produção em série e a produção em massa."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Produção em série",
+          "definicao": "Produção de bens com recurso a máquinas, por operários especializados em tarefas iguais e repetidas ao longo de cada jornada de trabalho."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Produção em massa",
+          "definicao": "Produção de bens padronizados e execução através de linhas de montagem, em grande quantidade."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Grande Enciclopédia Portuguesa e Brasileira",
+          "texto": "Entre 1880 e 1910, Taylor concebeu a organização científica do trabalho (OCT), a qual se entende por: [a] “coordenação de atividades que têm por objetivo estabelecer e manter a ordenação possível do trabalho em qualquer empresa, serviço ou administração pública ou privada, baseada sobre princípios ou métodos resultantes de uma investigação científica.”"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O engenheiro norte-americano Frederick Taylor (1856-1915) iniciou os estudos para aplicar, nas oficinas e fábricas, uma organização do trabalho baseada em princípios que resultam de uma investigação com caráter científico. Este modelo ficou conhecido por taylorismo."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Taylorismo",
+          "definicao": "Modelo de produção que surgiu no século XX, nos EUA, que racionaliza a produção e evita o desperdício. É uma organização científica do trabalho em que se estudam os tempos e os movimentos de que os trabalhadores necessitam para realizar uma tarefa específica na produção de uma unidade do produto."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Correia A. (2016). “O homem na engrenagem”. VISÃO História, 34.",
+          "texto": "Dito de outra maneira, ele cronometrou os tempos de trabalho e aumentou o ritmo, dando incentivos monetários aos operários que produzissem mais peças […]. [O] resultado é a extrema divisão de tarefas, sendo cada trabalhador responsável por um pequeno setor da produção, numa execução absolutamente mecânica e repetitiva, a um ritmo ditado pelas máquinas […]."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Entre as medidas apresentadas por Taylor, incluíam-se:"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "A supressão dos gestos inúteis;",
+            "A cronometragem de todas as operações de trabalho, que passavam a ser definidas pela duração mais curta;",
+            "A “parcelização” de todas as tarefas, passando cada operário a executar uma parte (parcela) muito restrita do processo produtivo, de acordo com as suas competências;",
+            "O salário à peça, ou seja, o salário passava a estar diretamente dependente da produtividade de cada trabalhador;",
+            "A criação de um ambiente físico apropriado a cada oficina."
+          ]
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Paulo Sérgio Carmo, A Ideologia do Trabalho, Editora Moderna, São Paulo, 1995",
+          "texto": "O taylorismo. O surgimento, nos EUA, de uma nova conceção da produção, no início do século XX, é marcado pelo pioneirismo de Taylor. Pela primeira vez, o trabalho é analisado nos seus mínimos detalhes. O taylorismo raciona a produção e evita o desperdício. […] Taylor concretizou a noção de “tempo útil”. A […] sociedade do trabalho projetou essa preocupação com a obsessão pelo relógio – o tempo transformado em mercadoria. Taylor acreditava que o processo de produção não podia ser deixado a cargo dos trabalhadores, resistentes à mudança. Segundo ele, sem um método objetivo, o trabalhador fica à deriva, desperdiçando tempo e energia. […] A sua técnica difundiu-se pelas indústrias de todo mundo, chegou ao trabalho de escritório e até ao trabalho intelectual. Ao generalizar-se, transformou-se numa técnica social de dominação."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Taylor, precursor da Organização Científica do Trabalho (OCT), defendia que o processo de produção não podia ser deixado a cargo dos trabalhadores. Segundo ele, sem um método objetivo, o trabalhador fica à deriva, desperdiçando tempo e energia. O operário passa a ser considerado uma simples máquina, condenado a uma tarefa repetitiva. O pagamento do seu salário passa a ser à peça e não à hora de trabalho, sendo controlado o tempo de execução e a remuneração calculada de acordo com os resultados."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "No seu livro “Princípios de Administração Científica” (1911), Taylor considerava que deveriam estar presentes na organização do trabalho os seguintes princípios:"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "Planeamento: substituir os métodos empíricos por métodos científicos;",
+            "Seleção: selecionar, treinar e preparar os trabalhadores para o cargo;",
+            "Controlo: controlar os tempos e supervisionar o trabalho por um superior;",
+            "Execução: responsabilizar e disciplinar o trabalho."
+          ]
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Este modelo organizativo tinha como objetivo central a obtenção da máxima produção com a máxima eficácia. Esta metodologia implicava investigação, seleção de pessoal, partilha de responsabilidades entre direção e trabalhador, controlo de desempenho, especialização na tarefa e incentivos ao trabalho, através de prémios de produtividade e possibilidades de promoção."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Roland Guillon, Sociologia do Trabalho",
+          "texto": "“[…] pretende conciliar a divisão do trabalho onde a relação entre o trabalho de organização e trabalho de execução seja perfeita e onde a cooperação entre patrões e operários funcione. A direção prepara o trabalho, ordena-o e lança-o. O operário cumpre a sua ou as suas tarefas, reagindo a elas. A direção controla a quantidade e a qualidade do trabalho. Assim, cada trabalhador deve ser instruído diariamente e receber uma ajuda amistosa, em vez de ser comandado de forma bruta e violenta. É necessário elevar o nível profissional do operário e o seu salário, podendo este vir a tornar-se formador e instrutor: a promoção não é, pois, limitada a alguns operários, mas aberta a todos.”"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "São cinco os postulados da organização científica do trabalho que continuam a ser usados nos nossos dias:"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "A individualização do trabalho: Cada operário é responsável por atividades específicas em espaços separados. Os operários ganham em função da sua produtividade, tornando-se mais eficientes. O trabalho em equipa é desvalorizado.",
+            "A decomposição do trabalho: O trabalho em cadeia é mais simples e mais fácil de assegurar por um operário, mesmo pouco qualificado. A evolução da carreira faz-se pela passagem por outras tarefas e não por se obter mais conhecimentos.",
+            "A descrição pormenorizada dos postos: A cada posto de trabalho corresponde uma descrição da tarefa a realizar. As chefias podem controlar se os gestos correspondem ao que está estabelecido.",
+            "A programação: Os componentes das atividades estão fixados e os pormenores estão previstos. Os riscos de incerteza e de acaso são reduzidos.",
+            "Organização da empresa e circuitos de comunicações: A organização é vertical. A gestão concebe, decide e controla tudo. Os operários só executam. A comunicação é vertical: as informações podem subir, mas as decisões apenas descem."
+          ]
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Podemos sistematizar a organização científica do trabalho taylorista do seguinte modo:"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "Cada trabalhador desempenha uma única tarefa, de forma simples e rápida;",
+            "Aplicação do trabalho em cadeia, ou seja, nas fábricas são montados mecanismos como tapetes rolantes, em que a peça que está a ser fabricada se desloca até ao operário, que executa a sua tarefa específica no objeto em construção;",
+            "Os produtos são objeto de criação de modelos uniformes para que possam ser produzidos em série e em larga escala: estandardização e produção em massa."
+          ]
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O taylorismo será aplicado após a I Guerra Mundial. Assistimos, então, a uma grande concentração capitalista e ao surgir de grandes empresas em vários setores da produção. A destacar-se neste enorme crescimento industrial, temos o setor automóvel em que Henry Ford introduziu o trabalho em cadeia para a produção em massa do famoso “Ford T”. O facto de produzir um único modelo baixava os custos e aumentava a produtividade. O fordismo baseava-se na aplicação do modelo organizativo criado por Taylor, criando o sistema de cadeia de montagem."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Fordismo",
+          "definicao": "Sistema de produção industrial inspirado pelo Taylorismo, idealizado por Henry Ford, caracterizado pela utilização de linhas de montagem e de técnicas de produção em massa, baseado em inovações técnicas e organizacionais que se articulam tendo em vista, de um lado, a produção em massa e, do outro, o consumo em massa."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Correia, A. (2016). “O homem na engrenagem”. VISÃO História, 34.",
+          "texto": "“Na gigantesca fábrica, Ford controlava tudo, desde a entrada da matéria-prima à saída do produto acabado. Duplicou os salários praticados à época, de forma a que os melhores e mais experientes operários afluíssem para a Ford, poupando tempo e dinheiro em treino e formação. Na linha de montagem, cada trabalhador era responsável por uma ínfima parcela das etapas da produção e não tinha a mínima noção do todo. […] [A] fábrica Ford melhorou as condições dos operários, reduzindo a jornada de trabalho de doze para oito horas por dia.”"
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 12. Linha de montagem do modelo T da Ford."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A grande inovação consistiu na ligação entre as diferentes tarefas anteriormente separadas que passam a fazer parte de procedimentos contínuos. Em vez de o operário se deslocar ao objeto, é este que passa à sua frente a um ritmo imposto pela linha de montagem em movimento. As linhas de montagem mecanizadas estavam preparadas para produtos padronizados constituídos por peças previamente moldadas."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Revista Quero Saber, n.º 8, maior 2011",
+          "texto": "Os métodos revolucionários usados pela Ford abriram um mundo de possibilidades. A produção em massa com uma linha de montagem móvel foi a inovação mais importante no enorme sucesso do Modelo T. Até então, o fabrico de carros dirigia-se maioritariamente ao mercado de luxo, com modelos personalizados construídos à mão. Foi Henry Leland, que trabalhava na Cadillac, que introduziu a produção em série de componentes para automóveis. As linhas de produção móveis eram usadas em matadouros de Chicago. O génio de Ford foi ter integrado esses métodos e ter reduzido a produção do Modelo T a 84 pontos-chave. O chassis corria ao longo de uma pista e cada trabalhador executava uma tarefa simples e repetia, antes de o veículo ser movido para a área de trabalho seguinte. O motor e outros componentes eram construídos de forma similar antes de serem adicionados. Este processo servil possibilitou a redução do tempo de produção de um Modelo T de 12 horas e 8 minutos para 93 minutos. Em 1914, estas técnicas produziam 300 000 carros com 13 000 operários. Face aos 280 000 fabricados pelos 66 350 trabalhadores de todas as outras marcas. De 27 de setembro de 1908 até ao fim da sua produção, a 26 de maio de 1927, foram fabricados 15 milhões de Modelos T. O automóvel tinha excedido a visão de Ford de criar um carro simples com os melhores materiais, a um preço acessível a qualquer pessoa."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Para conseguir preços de custo muito baixos, Ford verticalizou todo o processo produtivo do automóvel. Produzia em fábricas separadas quase todos os componentes, desde os mais simples, depois reunidos na linha de montagem. Possuía plantações de borracha, siderurgias e navios e com isso produzia a borracha para os pneus, o aço para as carroçarias e transportava os produtos."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 13. Produção do modelo T no Mundo. (FIG. 19 | Produção do modelo T no Mundo: Highland Park Plant, Michigan, EUA; Trafford Park, Manchester, Reino Unido; Walkeville, Ontário, Canadá; La Boca, Buenos Aires, Argentina; Geelong, Victoria, Austrália; Berlim, Alemanha.)"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Ford introduziu inovações fundamentais:"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "A uniformização dos produtos;",
+            "A cadeia ou linha de montagem, o que padroniza a mão de obra e não dá espaço ao operário preguiçoso, nem ao operário zeloso, pois ambos retardam a marcha da produção;",
+            "O fabrico em massa;",
+            "Política de altos salários."
+          ]
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Paulo Sérgio Carmo, A Ideologia do Trabalho, Editora Moderna, São Paulo, 1995",
+          "texto": "O fordismo. A linha de montagem, criada por Ford (1863-1947) na fabricação em massa de automóveis elevou o grau de mecanização do trabalho e reduziu ainda mais a iniciativa e a autonomia dos operários. Ao ditar o ritmo de trabalho, a linha de montagem padroniza a mão de obra que elimina o operário zeloso ou o preguiçoso, pois ambos retardariam a marcha da produção. Através da esteira transportadora o fordismo fixa o operário no seu posto, fazendo com que as peças e os componentes venham até ele, para que “nenhum homem precise dar um passo”, dizia Ford."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Produzia-se em série para satisfazer a febre de consumo. Contudo, a euforia e a obsessão em produzir cada vez mais e (nem sempre) melhor, no mais curto espaço de tempo, levou à desvalorização e desumanização do operário. Hoje, apesar de ainda existirem no Mundo muitas fábricas que seguem os princípios enunciados, adotou-se um modelo que visa essencialmente sistemas de controlo de qualidade total em todos os pontos do processo produtivo, uma produtividade virada para as exigências do mercado, uma mecanização flexível, usando a robótica em muitas cadeias de montagem e a personalização dos produtos segundo o gosto do cliente. Na atualidade, grande parte das empresas tem o lema: “produzir o necessário, na quantidade necessária e no momento necessário”."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Peter Worsley, Introdução à Sociologia",
+          "texto": "“A aplicação generalizada destes princípios da organização científica do trabalho encontrou por parte dos operários uma forte resistência. Por um lado, o operário receava o desemprego originado pela mecanização e, por outro, fruto da divisão do trabalho e da especialização, perde o interesse pelo trabalho que executa, baixando, consequentemente a produtividade. De facto, a execução repetitiva e monótona da mesma tarefa provoca no trabalhador o enfraquecimento das suas capacidades intelectuais, da originalidade e do poder de invenção, bem como do espírito de iniciativa. Deste modo, o seu trabalho parece ser controlado por forças impessoais (pelo dinheiro, pela máquina, pelas transformações tecnológicas), assim, sente-se como se não fosse mais do que um dente de uma roda interior de uma complicada máquina, realizando tarefas insatisfatórias que satisfazem as suas necessidades de rendimento, mas não o satisfazem como homem total.”"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Os métodos de Ford reduziram bastante o tempo de montagem de um Ford T. Isso permitiu baixar o preço do automóvel e expandir o mercado e, com isso, aumentar o poder de compra dos operários, o que contribuiu para grandes alterações sociais no mundo do trabalho e dos cidadãos."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "A crise do modelo de organização científica do trabalho"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A aplicação dos modelos de Taylor e Ford não tiveram, contudo unicamente resultados positivos. A partir das décadas de 1920 e 1930 e, posteriormente, nas décadas de 1950 e 1960, desencadeou-se uma forte oposição de trabalhadores e cientistas sociais ao taylorismo e ao fordismo, uma vez que:"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "As linhas de montagem mecanizadas e a produção em massa de produtos padronizados serviam na industrial automóvel, mas noutras indústrias representavam custos de investimento muito elevados;",
+            "A rígida e pesada máquina de produção em série não conseguiu acompanhar nem responder à rápida modificação das tendências do mercado, cada vez mais heterogéneo em termos de consumidores;",
+            "Exigia-se aos trabalhadores atividades repetitivas, rotineiras, uma vez que o processo produtivo estava seccionado e a cada operário cabia executar uma única atividade, afetando negativamente a sua saúde mental e dando origem a um vasto conjunto de doenças profissionais;",
+            "As tarefas exigidas eram repetitivas e não exigiam criatividade, responsabilidade ou autonomia, tendo em conta que o planeamento e a organização passaram a ser da responsabilidade exclusiva do administrador."
+          ]
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A produção em massa é compatível com a indústria automóvel, mas este método não se generalizou a todos os tipos de indústria. As linhas de montagem mecanizadas são estruturas de difícil alteração. Sendo o objetivo da organização científica do trabalho a maximização da produtividade, com os operários a desempenharem uma única tarefa sem tempos nem gestos mortos, neste processo de produção não havia qualquer preocupação nem com a saúde nem com o desenvolvimento pessoal ou social do operário."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "João Freire, Sociologia do Trabalho",
+          "texto": "“O caráter alegadamente científico do método taylorista visa retirar espaço de discussão e contestação aos trabalhadores. O objetivo era legitimar as decisões da entidade patronal. Excessiva divisão do trabalho, que leva à falta de objetividade. Forma de intensificar a exploração do operariado. Conduz à degradação do trabalho e à desqualificação do trabalhador. Falta de credibilidade das normas de produção; excesso de especialização, que acaba por reduzir a produtividade; fuga dos jovens ao trabalho industrial; absentismo; ações de sabotagem. As pessoas recusam o papel de máquina executante.”"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Em reação à crise evidenciada por este modelo de organização do trabalho surgem novas orientações na organização do mesmo, que procuram valorizar aspetos como aspirações, motivações e satisfações do trabalhador, com vista a desenvolver um trabalho com condições e de qualidade."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "O Livro do Conhecimento. Círculo de Leitores, 2009 (adaptado)",
+          "texto": "Satisfação no emprego. Os empregados satisfeitos têm um desempenho mais eficaz, tendem a envolver-se mais ativamente no local de trabalho e apresentam um menor absentismo. Inúmeros fatores contribuem para a satisfação no emprego. Um aspeto importante é o sentimento de que o salário está adequado ao desempenho. Enquanto o baixo salário quase sempre resulta numa diminuição da motivação, o aumento salarial, por si só, não produz automaticamente satisfação laboral. Os níveis de motivação dos empregados tendem a aumentar quando as suas realizações e o seu desempenho são reconhecidos, quando assumem uma crescente responsabilidade e quando veem perspetivas futuras, como o potencial para uma promoção. De facto, os empregados que participam nos processos de tomada de decisão sentem-se mais motivados e mais responsáveis pelo sucesso da empresa."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O taylorismo e o fordismo, baseados fundamentalmente na organização do trabalho com vista à obtenção da máxima eficácia com o menor custo, não envolviam suficientemente o trabalhador no processo de produção. O trabalhador tinha uma responsabilidade muito pequena no processo produtivo, sentindo-se desmotivado e insatisfeito, sendo frequentes as greves, as contestações e o absentismo, com consequências na diminuição da produtividade."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "J. H. Ferreira, “Novas tecnologias nas relações de trabalho”, in Seminário de Comunicação Social da UNL",
+          "texto": "O modelo taylorista está posto em causa. O modelo taylorista está posto em causa um pouco por todo o mundo. Embora uma boa parte das empresas, nas sociedades modernas, ainda assente nesse modelo, já quase não terá defensores do plano teórico. O taylorismo chegou à fase de declínio. A maior participação de cada um na definição do seu próprio trabalho, a flexibilização, o sentido do trabalho coletivo são algumas das aquisições atuais que dificultam se perderão. Correspondem à adaptação das empresas ao mais moderno conhecimento do Homem como cidadão e produtor indissociáveis […]."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Paulo Sérgio Carmo, A Ideologia do Trabalho, Editora Moderna, São Paulo, 1995",
+          "texto": "A crise do modelo fordista. A linha de montagem, criada em 1909 […], fez com que a rotatividade dos trabalhadores se aproximasse dos 380% ao ano. Para evitar esse alto índice de pedidos de demissão, Ford triplicou os salários. A repetição das atividades e o tédio de um trabalho no qual os operários passavam a maior parte do tempo calados faziam com que os trabalhadores (principalmente os mais inteligentes) não suportassem por muito tempo essa atividade. Nos momentos de pleno emprego, este modelo de produção não consegue manter o operário “amarrado” à bancada, pois ele perde o medo […] da demissão e do desemprego”. A rotatividade da mão de obra em algumas indústrias automobilísticas americanas nos anos 60 atingiu os 100% ao ano. A seleção e o recrutamento de novos empregados elevam o custo das empresas. Na Europa, em algumas empresas, as faltas ao trabalho às segundas-feiras variavam de 5 a 25%."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 14. Engenheiro japonês Taiichi Ohno (1912-1990): criador do Toyotismo. (FIG. 22 | Engenheiro japonês Taiichi Ohno (1912-1990): criador do Toyotismo)"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A partir do final da década de 70 do século passado, começaram a chegar à Europa e aos EUA os relatos de experiências no Japão, envolvendo, com maior responsabilidade, os trabalhadores nos processos de organização, controlo e decisão e na partilha dos resultados. Começamos a assistir a uma evolução nas formas de organização do trabalho, que procuram dar ao trabalhador responsabilidade e qualidade no posto de trabalho. Um exemplo paradigmático é o Toyotismo."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Toyotismo",
+          "definicao": "Modelo de organização da produção capitalista, que surgiu inicialmente no Japão, nomeadamente na fábrica automóvel da Toyota (origem do nome), adquirindo, posteriormente, uma projeção global."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Após a II Guerra Mundial, o Japão, ao contrário dos EUA, necessitou de criar um sistema de automação flexível, que respondesse eficazmente ao seu reduzido mercado consumidor, com capital e matéria-prima escassos, mas com grande disponibilidade de mão de obra não especializada. Surgiu um modelo que, contrário ao Fordismo (que produzia muito e escoava essa mesma produção), produzia somente o necessário, na quantidade necessária e no momento necessário, tendo em conta o mercado – “just in time”, evitando ao máximo a produção de excedentes."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "De acordo com este modelo de organização efetuavam-se pesquisas de mercado para adaptar os produtos às exigências dos clientes. Assim, fabricavam-se pequenas quantidades dos vários modelos, voltadas para o mercado externo, de modo a gerar divisas para a obtenção de matérias-primas e alimentos, e para importar os equipamentos e bens de capital necessários para a reconstrução e desenvolvimento da própria indústria do país."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Para além da automação flexível, o Toyotismo apostava também em:"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "Formação da mão de obra, multifuncional e qualificada;",
+            "Implementação de sistemas de controlo de qualidade;",
+            "Responsabilidade partilhada por todos os trabalhadores em todos os pontos do processo produtivo (trabalho de equipa);",
+            "Personalização dos produtos (controlo visual)."
+          ]
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Desta forma, além da alta qualidade dos produtos, evita-se ao máximo o desperdício de matérias-primas (tempo e despesas logísticas). Na década de 1970, aquando da crise de capital, o modelo toyotista espalhou-se pelo mundo. A ideia principal era produzir somente o necessário, reduzindo os stocks (flexibilização da produção), produzindo em pequenos lotes, com a máxima qualidade, trocando a padronização fordista pela diversificação e produtividade. As relações de trabalho também foram modificadas, pois agora o trabalhador deveria ser mais qualificado, participativo e polivalente, ou seja, deveria estar apto a trabalhar em mais de uma função. (http://www.infoescola.com/industria/toyotismo, adaptado)."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A partir dos anos 80 do século XX, estas novas formas de organização do trabalho contemplam a especialização flexível e o trabalho em grupo (os círculos de controlo da qualidade, o trabalho em equipa e a rotação de tarefas)."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A especialização flexível procura responder a um consumidor cada vez mais exigente e diferenciado. Uma fábrica de carros não pode já produzir apenas um modelo para homens, pois as mulheres e os jovens também começam a representar uma quota-parte importante do mercado automóvel. Há que produzir modelos mais do agrado da sensibilidade feminina e mais baratos para os jovens. Esta situação exemplar na procura de bens específicos exige às empresas a diversificação da produção. Tal diversificação obriga ao recurso a técnicas inovadoras e a trabalhadores altamente especializados e com capacidade de adaptação a novas exigências e novas situações neste processo de produção flexível. Este trabalhador tem qualificações, tem formação, domina a tecnologia, é adaptável e flexível e sente-se motivado porque o seu trabalho já não é apenas uma rotina, comporta desafios e exige de si capacidade para acompanhar as mudanças introduzidas no processo de produção. O trabalhador identifica-se com as exigências do posto de trabalho."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O trabalho em grupo assenta no princípio da responsabilidade coletiva. O objetivo da formação de grupos de trabalho dentro das empresas é o enriquecimento do trabalho através dos vários contributos. Os grupos são de relativa dimensão, entre os cinco e os dez trabalhadores, ficando responsáveis por colaborarem entre si no processo de produção. O grupo define metas, planifica a melhor forma de as alcançar, reúne para avaliar os resultados e para introduzir melhorias no processo de produção. Discute, reflete, opina e propõe soluções para melhorar. O trabalho em grupo persegue uma maior motivação no trabalho e combate o absentismo, visa aumentar a qualidade da produção e da produtividade do trabalho e elimina custos desnecessários, apostando, ao mesmo tempo, na melhoria das relações humanas dentro da empresa."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Este conjunto de objetivos corresponde aos chamados círculos de controlo de qualidade, oriundos do Japão, que os aplicava com vista a introduzir melhorias na qualidade dos seus produtos industriais. Este tipo de organização do trabalho proporciona também a rotação de tarefas entre os diversos membros, evitando a rotina e a monotonia, permitindo também uma maior criatividade e empenho na realização das tarefas."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Com o aumento da complexidade do trabalho, nomeadamente no setor dos serviços, o trabalho em equipa e a rotação de tarefas visam a implementação de projetos concretos, cabendo, por isso, a cada elemento uma tarefa, em dado momento do projeto e, noutra fase, uma tarefa diferente, o que pressupõe formação, qualificação, flexibilidade e criatividade. Neste contexto, os trabalhadores têm uma grande adaptabilidade a novos projetos e a novas condições e situações de trabalho. Assim, a utilização de softwares colaborativos e de ferramentas de produtividade permite acrescentar o conceito “flexibilidade” ao de “trabalho”."
+        }
+      ]
+    },
+    {
+      "ordem": 5,
+      "titulo": "Formas de trabalho",
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O trabalho integra um grande número de atividades produtivas realizadas pelos seres humanos em diversas áreas, como, por exemplo: educação; saúde; construção; distribuição e comércio; hotelaria, turismo e restauração; administração pública; atividades culturais; produção artística; produção automóvel; meios digitais; banca; desporto…"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Cada tarefa (trabalho) apresenta as suas especificidades, por exemplo, o trabalho na sala de aula é diferente do trabalho realizado no hospital, na indústria automóvel, no tribunal ou na construção civil. As diferenças resultam da tecnologia utilizada, do grau de especialização dos recursos humanos, da autonomia na execução, das condições de trabalho, das relações laborais ou das competências exigidas, entre outras possibilidades."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A especificidade característica de cada atividade permite distinguir diversas formas de trabalho, que estão regulamentadas por leis."
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Formas de trabalho",
+          "cabecalhos": [
+            "Forma de trabalho",
+            "Descrição"
+          ],
+          "linhas": [
+            [
+              "Dependente (ou por conta de outrem)",
+              "Atividade remunerada exercida para uma entidade empregadora (patronal), com base num contrato que estabelece um vínculo laboral."
+            ],
+            [
+              "Independente",
+              "Prestação de serviços para uma ou mais entidades patronais sem existência de vínculo laboral e sem horário de trabalho ou local de trabalho fixos."
+            ],
+            [
+              "Tempo inteiro",
+              "A duração da jornada de trabalho corresponde à duração normal em vigor na organização, para a respetiva categoria profissional."
+            ],
+            [
+              "Parcial",
+              "A duração da jornada de trabalho semanal é inferior à duração normal em vigor na organização para a respetiva categoria profissional."
+            ],
+            [
+              "Temporário",
+              "Relação de trabalho por um período específico, que aumenta, em geral, em determinadas alturas do ano, como na época das colheitas ou das vindimas, no verão ou no Natal, por exemplo. Pode ser a tempo inteiro ou a tempo parcial."
+            ],
+            [
+              "Jornada contínua",
+              "Prestação ininterrupta de trabalho com paragem máxima de 30 minutos, considerados parte do tempo de trabalho. Deve ocupar apenas um dos períodos do dia (manhã ou tarde) e reduzir a duração da jornada de trabalho até uma hora por dia."
+            ],
+            [
+              "Por turnos",
+              "Vários trabalhadores ocupam sucessivamente os mesmos postos de trabalho. O mesmo trabalhador pode cumprir horários diferentes num determinado período, de dias ou semanas."
+            ],
+            [
+              "Presencial",
+              "O trabalhador desenvolve a sua atividade profissional presencialmente, ou seja, no local onde a organização para a qual trabalha está instalada."
+            ],
+            [
+              "À distância",
+              "Atividade profissional realizada à distância, utilizando as TIC e a internet. Pode ser realizada segundo duas modalidades: Teletrabalho e Trabalho remoto."
+            ],
+            [
+              "Teletrabalho",
+              "É desempenhado num local conhecido pela entidade patronal e em contacto contínuo com chefias e colegas de trabalho. O material de trabalho é fornecido pela entidade patronal."
+            ],
+            [
+              "Trabalho remoto",
+              "O local de trabalho não tem de ser conhecido e não é obrigatório o contacto contínuo com chefias e colegas de trabalho. O material de trabalho fica a cargo do trabalhador."
+            ],
+            [
+              "Híbrido",
+              "Combina o trabalho presencial com o trabalho à distância."
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Relações de trabalho e organização social"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Quando alguém trabalha para outrem estabelece relações com o empregador, com os sindicatos, com o Estado… Este conjunto de relações e interações que resultam do seu estatuto de trabalhador é designado relações de trabalho."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Relações de trabalho",
+          "definicao": "Conjunto de interações e vínculos que ocorrem entre empregadores, trabalhadores e os seus representantes. Atualmente são reguladas por um contrato de trabalho, que define os direitos e as obrigações de ambas as partes."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O trabalho realizado por um trabalhador para um empregador deve obedecer a um conjunto de regras que explicitam os direitos e deveres de cada uma das partes e que resultam de negociação entre o trabalhador e/ou os seus representantes e o empregador e/ou seus representantes. Esse conjunto de regras está explicitado num contrato: o contrato de trabalho."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Contrato de trabalho",
+          "definicao": "Contrato pelo qual uma pessoa singular se obriga, mediante retribuição, a prestar a sua atividade a outra ou outras pessoas, no âmbito de uma organização e sob a autoridade destas (artigo 11.º do Código do Trabalho)."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O contrato de trabalho é o documento que formaliza o vínculo entre o empregador e o trabalhador, estabelecendo as condições que vão regular a atividade labora do trabalhador. O contrato de trabalho inclui, obrigatoriamente, algumas disposições, nomeadamente:"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "Local de trabalho: Pode localizar-se nas instalações da entidade empregadora ou num lugar escolhido pelo trabalhador, dependendo da natureza das funções desempenhadas. Por exemplo: num restaurante, quer o cozinheiro quer o empregado de mesa trabalharão nas instalações do empregador; um consultor informático, ou um contabilista, pode realizar a sua função em teletrabalho, a partir de qualquer local; numa agência de viagens, o trabalhador pode deslocar-se para fora do local de residência habitual quando acompanha grupos de viajantes.",
+            "Horário de trabalho diário e/ou semanal: Pode ser de 35 ou 40 horas; de jornada contínua ou por turnos; repartido, como, por exemplo, o horário de um professor, só no período da manhã, só no período da tarde ou nos períodos da manhã e da tarde.",
+            "Remuneração: A remuneração, bem como outras obrigações monetárias do empregador, pode resultar da negociação entre trabalhador e empregador ou estar já estabelecida numa convenção coletiva de trabalho (que corresponde a um acordo negociado entre associações de empregadores e de trabalhadores para aquela tarefa ou função). Na remuneração estão incluídos os bónus, os prémios de produtividade, os subsídios, os descontos para a segurança social, o direito a férias e as condições de trabalho.",
+            "Data: O início do contrato e, por vezes, a data em que irá terminar.",
+            "Assinatura: O contrato só se torna vinculativo após assinado por trabalhador e entidade patronal."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Tipos de contrato de trabalho"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Em resultado do número elevado de empregadores e de atividades profissionais possíveis, os contratos de trabalho não são todos iguais. Existem diversos tipos de contrato reconhecidos pelo Código do Trabalho."
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Tipos de contrato de trabalho",
+          "cabecalhos": [
+            "Tipo de contrato",
+            "Descrição"
+          ],
+          "linhas": [
+            [
+              "Termo certo (ou a termo resolutivo)",
+              "Tem um período de duração definido e é usado para responder a necessidades temporárias de uma empresa."
+            ],
+            [
+              "Sem termo",
+              "Não tem data prevista de cessação, isto é, não tem data para terminar. É o contrato que mais garantias dá ao trabalhador."
+            ],
+            [
+              "Tempo parcial",
+              "O período semanal de trabalho é inferior ao praticado a tempo completo."
+            ],
+            [
+              "Termo incerto",
+              "Garante necessidades temporárias da empresa e não estipula data de cessação."
+            ],
+            [
+              "Temporário",
+              "Contrato a termo certo celebrado entre o trabalhador e uma empresa de trabalho temporário, que assume o estatuto de empregador (e não entre o trabalhador e a empresa onde trabalha)."
+            ],
+            [
+              "Muito curta duração",
+              "Contrato para situações muito específicas e de duração muito breve, como a realização de um evento."
+            ],
+            [
+              "Prestação de serviços",
+              "Contrato celebrado entre um trabalhador independente ou empresário em nome individual e uma empresa. É muito utilizado pelos trabalhadores que realizam serviços para diversos clientes simultaneamente."
+            ],
+            [
+              "Estágio",
+              "Estabelece os termos, os deveres e direitos do estagiário e da entidade empregadora, em função da duração e natureza do estágio. Podem ser curriculares, extracurriculares, profissionais ou obrigatórios para o ingresso numa carreira ou categoria num emprego público."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "ordem": 6,
+      "titulo": "Estruturas organizacionais e novas formas de organização do trabalho",
+      "blocos": [
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Estruturas organizacionais"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A atividade laboral desempenhada pelos trabalhadores de uma organização pode obedecer a diferentes esquemas, cada um deles com características diferentes e próprios de situações específicas. Cada empresa é organizada de acordo com uma estrutura que deve ser pensada para alcançar os objetivos e garantir um funcionamento eficiente. Por outras palavras, uma estrutura organizacional. Pode ser representado graficamente através de um organograma."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Estrutura organizacional",
+          "definicao": "Esquema que traduz a organização do trabalho e das relações de poder e de hierarquia em empresas e outras organizações."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "As estruturas organizacionais podem ser centralizadas ou descentralizadas e assumir diversas tipologias, com vantagens e desvantagens."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Estrutura hierárquica"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A organização em pirâmide é a mais comum. Esta tem múltiplos níveis de liderança e cada funcionário, à exceção do que desempenha o cargo mais elevado, tem uma chefia direta. Vantagens: as responsabilidades e os cargos estão bem definidos; permite promoções na carreira, promovendo a competição. Desvantagens: as ideias de inovação e a mudança demoram mais a chegar a quem “decide”; a colaboração entre departamentos é mais limitada; os funcionários preocupam-se mais com os resultados do seu departamento do que com o sucesso da empresa como um todo."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Estrutura linear"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Tipo de organização caracterizada pela existência de uma autoridade linear, ou seja, uma linha direta de autoridade e de responsabilidade entre o superior hierárquico e os seus subordinados. Cada subordinado recebe ordens apenas do funcionário que lhe está acima na cadeia hierárquica. Há, assim, uma autoridade única e exclusiva do superior hierárquico sobre os seus subordinados. Vantagem: a rigorosa delimitação de funções e responsabilidades; não há dúvidas em relação à chefia; a comunicação é direta; o ambiente é estável e adapta-se rapidamente à mudança. Desvantagens: limita a especialização e a inovação; estrutura pouco flexível; a rigidez e a burocracia do comando; a possibilidade de a autoridade ser exercida de forma autocrática, significando isso que todas as decisões são tomadas pelo topo da estrutura."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Estrutura funcional"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Tipo de organização caracterizada pela autoridade funcional, ou seja, uma autoridade baseada no conhecimento e na especialização, ao contrário do que acontece na estrutura linear. O funcionário recebe instruções de vários especialistas, tendo, assim, cada um deles uma autoridade parcial e apenas relativa à sua área de especialização (as decisões são descentralizadas). Vantagens: rapidez nas comunicações e na tomada de decisões; maior eficácia das decisões, por estas serem tomadas por especialistas. Desvantagens: é difícil apurar a responsabilidade das decisões porque são tomadas por vários intervenientes; não existe uma visão de conjunto por parte dos diferentes especialistas."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Estrutura matricial"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A organização matricial assemelha-se a uma grelha em que os funcionários partilham competências e prestam informações acerca do trabalho desenvolvido à gestão de projetos e aos responsáveis pelo departamento. Vantagens: a gestão de projeto pode selecionar as pessoais mais adequadas para cada tarefa; os funcionários são encorajados a desenvolver as suas competências; a comunicação e as responsabilidades são partilhadas; aumenta a eficiência da organização. Desvantagens: demasiada flexibilidade pode levar a mudanças constantes que causam instabilidade; conflitos entre gestores de projetos e os respetivos departamentos; difícil gestão de recursos e orçamentos."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Estrutura linha-staff"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Tipo de organização que procura ultrapassar as desvantagens e potenciar as vantagens dos modelos de organização anteriores, combinando a estrutura linear com a existência de órgãos de apoio especializado (órgãos de staff). Vantagem: a combinação da autoridade linear com a autoridade funcional de especialistas. Desvantagem: a possibilidade de interferência dos especialistas na autoridade do órgão a que dão apoio."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Outras estruturas de organização"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A utilização das ferramentas digitais e o fenómeno de globalização fizeram surgir novas estruturas de organização do trabalho, de que são exemplos: o trabalho colaborativo, o trabalho em equipa e o trabalho em rede."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Trabalho colaborativo"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Forma de organização do trabalho assente no relacionamento, em que os trabalhadores tentam resolver um problema em colaboração com outros ou atingir um determinado objetivo em colaboração uns com os outros, encontrando-se no mesmo local e ao mesmo tempo ou não. O trabalho colaborativo pode realizar-se através de plataformas digitais (uma vez que as plataformas online e as ferramentas de comunicação facilitam a partilha de conhecimentos, ideias e projetos) ou presencialmente no local de trabalho."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Trabalho em equipa"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Forma de organização do trabalho assente em grupos restritos que possuem grande poder organizacional. O planeamento da atividade a desenvolver é feito em conjunto e o produto do trabalho é da responsabilidade de todos. Este tipo de organização dá origem a um maior envolvimento dos trabalhadores nas atividades e a uma maior produtividade."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Trabalho em rede"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Forma de organização do trabalho assente na parcelização da produção. Os intervenientes encontram-se separados fisicamente, podem até trabalhar em países diferentes, e as parcelas do produto final são realizadas em interação através da internet e das comunicações digitais. As redes são consideradas com a mais significativa inovação humana no campo da comunicação e da organização do trabalho. O trabalho em rede tem a grande vantagem de elevar a produtividade. Todavia, contrariamente ao que acontece com o trabalho colaborativo e com o trabalho em equipa, implica o isolamento físico do trabalhador, o que poderá trazer-lhe problemas psicológicos."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Organização do trabalho",
+          "definicao": "Planeamento e estruturação das atividades laborais dentro de uma empresa ou de uma organização."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Novas formas de organização do trabalho"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Desde o Taylorismo e o Fordismo, na década de 1930, as formas de organização do trabalho tornaram-se mais humanizadas. Destacam-se:"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "A rotação dos postos de trabalho;",
+            "O alargamento e diversificação das atividades, que reduzem o cansaço psicológico que se instala com a repetição de tarefas;",
+            "A flexibilização no que respeita à capacidade de adaptação do trabalhador a novos equipamentos e tecnologias e aos vários postos de trabalho, o que exige desenvolver e adquirir variadas competências;",
+            "A direção participativa, em que os trabalhadores intervêm nas decisões e são também responsabilizados pelo processo produtivo;",
+            "Os círculos de qualidade, constituídos por grupos de 5 a 10 pessoas da organização, que periodicamente analisam e propõem alterações à qualidade do produto, à segurança, higiene e saúde no trabalho, à produtividade e à responsabilidade social da empresa, por exemplo, funcionando como uma estrutura de apoio aos órgãos de gestão."
+          ]
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Com o desenvolvimento da atividade económica e face à necessidade de responder à pressão da procura e da concorrência, têm sido encontradas novas soluções para organizar o trabalho e aumentar a produtividade em que as qualificações académicas e profissionais exigidas a trabalhadores e empregadores são altíssimas e a inovação é uma exigência quotidiana."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A investigação científica e tecnológica torna-se fundamental para a inovação e o progresso tecnológico, justificando a aposta na educação, na formação em contexto de trabalho e ao longo da vida, e na articulação entre a investigação e a atividade económica."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Atualmente, o trabalhador tem a possibilidade de ser também ele um produtor e de se realizar profissionalmente com empreendedor. O empreendedorismo surge e desenvolve-se como uma outra possibilidade de os cidadãos abordarem o mundo do trabalho, criando o seu próprio posto de trabalho."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "No atual sistema de globalização, as NTIC tornam-se instrumentos de organização das atividades produtivas e do trabalho. Contribuem para a sua maior fragmentação, uma vez que permitem decompor as atividades e realizá-las, em rede, nas mais variadas partes do mundo. Um exemplo da utilização das NTIC na área dos serviços é o teletrabalho: em casa e dispersos pelo mundo fora, milhares de trabalhadores concorrem para a produção. Este novo sistema de organização da produção, certamente mais eficiente, pode, no entanto, levantar algumas questões relativamente ao grau de satisfação e à realização pessoal do trabalhador pelo grau de isolamento a que pode estar sujeito."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Ultimamente, assistimos a uma nova “revolução” no mundo do trabalho com o desenvolvimento da inteligência artificial (IA). Esta área da ciência da computação pretende desenvolver sistemas para realizar tarefas que, normalmente, exigiriam inteligência humana. Esses sistemas são projetados para aprender, raciocinar e resolver problemas tentando imitar a forma como os seres humanos pensam, de modo a libertá-los para outras atividades. No quadro da IA, estão disponíveis: modelos convencionais de IA, que são desenvolvidos para realizar tarefas específicas com base em dados existentes; modelos generativos de IA, um subcampo da IA que se concentra na capacidade de criar, gerar ou produzir novos dados, textos, imagens e outros tipos de conteúdo de maneira autónoma. Os modelos generativos são projetados para criar algo original e novo, pelo que são frequentemente utilizados em tarefas criativas, como a geração de texto, de arte digital ou até mesmo de música, por exemplo, e destacam-se pela capacidade de produzir resultados inéditos, que devem, todavia, ser sempre validados por nós."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A IA reduz o tempo de trabalho e elimina ou diminui as tarefas rotineiras, mas confronta-nos com alguns desafios: entre outros exemplos, pode pôr em questão a privacidade e a segurança; com a crescente disponibilização e utilização de ferramentas como os chatbots, muitas profissões podem sofrer nos próximos tempos alterações e transformações significativas e muitos empregos poderão ser complementados ou eliminados."
+        }
+      ]
+    },
+    {
+      "ordem": 7,
+      "titulo": "Emprego, Desemprego e Formação",
+      "blocos": [
+        {
+          "tipo": "subtitulo",
+          "conteudo": "As novas tecnologias e os seus efeitos no trabalho e emprego"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Nas últimas décadas do século passado e no início do novo milénio, assistimos à generalização das chamadas tecnologias da informação e da comunicação (TIC), que vão ser aproveitadas para uso nos sistemas de trabalho. Fruto desta utilização, o trabalho e o emprego vão sofrer alterações, ou seja, os avanços tecnológicos têm vindo a alterar os critérios que estão na base da organização do trabalho, na contratação de trabalhadores, nas expectativas em relação ao futuro do trabalho, entre outros aspetos."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Filipe Almeida, Organizações, Pessoas e Novas Tecnologias",
+          "texto": "“A diversidade e importância dos efeitos das TIC e a extensão dos seus impactos económicos, sociais e humanos justificam uma reflexão sobre o sentido do desenvolvimento tecnológico das últimas décadas e a sua influência no perfil de uma economia renovada e repleta de novos desafios para as gerações atuais e vindouras. De facto, uma nova sociedade está a substituir a velha ordem capitalista industrial.”"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "As TIC englobam as seguintes ferramentas:"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "Computadores pessoais e portáteis;",
+            "Software de apoio à gestão e à produção;",
+            "Internet, com as variantes de intranet e extranet;",
+            "Correio eletrónico (e-mail);",
+            "Telefones móveis;",
+            "Tecnologia WAP (Wireless application protocol);",
+            "Videoconferências;",
+            "Fotocopiadoras e impressoras;",
+            "Televisão interativa."
+          ]
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Estas tecnologias estão hoje presentes em todos os domínios do trabalho, desde a agricultura, passando pelos serviços, até à medicina, nomeadamente em tecnologia de ponta laboratorial, em assistência ao trabalho médico em consultas à distância, a telemedicina."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Telemedicina",
+          "definicao": "Prestação de serviços de medicina à distância com recurso às tecnologias de informação e de comunicação (TIC)."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O rápido acesso e troca de informação é hoje extremamente valorizado, pois os mercados estão cada vez mais competitivos e as ferramentas digitais dão origem à chamada nova economia: servem para introduzir inovações nas empresas e nos postos de trabalho, facilitam os contactos em tempo real entre as pessoas e as empresas e, ao mesmo tempo, intensificam as trocas de bens e serviços. É neste contexto de grande exigência que o mundo do trabalho tem implementado tecnologia digital através da invenção dos satélites e da internet e novos sistemas de comunicação, através da troca de informação por telefone, telemóvel, email (internet), fax ou por videoconferência."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Com efeito, a junção das telecomunicações e da informática (telemática) origina um conjunto de novos serviços e novas profissões, promovendo novos empregos (teletrabalho), que propiciam que o espaço e o tempo se tornem crescentemente relativos, uma vez que se pode “trabalhar de qualquer lugar” e em horários maleáveis, definidos pelos funcionários e adequados às exigências da vida profissional, mas também pessoal. Mas, por outro lado, as novas tecnologias da informação e da comunicação vão tornar muitas profissões desnecessárias, levando milhares de trabalhadores para o desemprego."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Telecomunicações",
+          "definicao": "Todas as transmissões e emissões ou receções de sinais, imagens, sons ou mensagens por fio, via elétrica, radioelétrica ou eletrónica (rádio, radar, televisão, telefone, etc.)."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Telemática",
+          "definicao": "Conjunto de serviços informáticos fornecidos através de uma rede de telecomunicações."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "As TIC têm, pois, vantagens e desvantagens, colocando grandes desafios e alterações à atual economia, a nova economia. Eis alguns desses desafios:"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "Manter os empregados comprometidos com a empresa e motivados para o trabalho;",
+            "Esperar que os empregados sejam gestores deles próprios;",
+            "Construir uma rede sólida de colaboradores que partilhem e consigam gerir a informação;",
+            "Criar oportunidades de exploração da criatividade e inovação dos trabalhadores;",
+            "Lançar em todas as empresas canais de comunicação e comércio online;",
+            "Captar recursos humanos capazes de gerir e usar essas tecnologias."
+          ]
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "E eis algumas alterações:"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "Redução do número de trabalhadores necessários, em muitos setores de atividade. As TIC reduzem o tempo de trabalho e o número de pessoas. Desaparecem profissões;",
+            "As TIC criam novas exigências para o seu manuseamento e criam novas necessidades profissionais. Surgem novas profissões."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Alterações no emprego"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "As telecomunicações e as novas tecnologias estão cada vez mais presentes nas nossas vidas e no sistema e organização do trabalho. Com a afirmação de uma economia cada vez menos de base industrial e mais assente na multiplicação de serviços diversos, dá-se a terciarização da economia. O setor terciário tem-se tornado o setor de maior crescimento, quer em termos de emprego, quer em termos de produção de riqueza, em detrimento da atividade industrial."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Setor terciário",
+          "definicao": "Na classificação das atividades económicas, é o setor que corresponde aos serviços (o comércio, a banca, os seguros, os transportes, a comunicação social, a educação, o turismo, etc.). É um setor onde se incluem muitas e variadas atividades no âmbito dos serviços."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Contudo, este desenvolvimento tem provocado profundas alterações no mundo laboral. São profissões que desaparecem e outras que surgem, são pessoas que perdem o emprego e não se adaptam a empregos com exigências diferentes, são os vínculos laborais que ficam menos protegidos e passam a ser mais precários (contratos a termo certo, “recibos verdes”), provocando insegurança e assiste-se também à deslocalização de empresas para países com menores custos associados à mão de obra."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Por outras palavras, a evolução das tecnologias e dos transportes intensificou a globalização da economia, fomentando nas empresas o acesso ao mercado mundial. Muitas destas empresas contam com colaboradores altamente qualificados e especializados a operar em diferentes lugares: produzem num país, transportam os produtos para outros, controlam a gestão a partir de outro e, ainda, operam financeiramente noutro diferente, mas ligados de forma contínua e com grande rentabilidade."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Tudo isto cria uma situação de instabilidade e precarização do trabalho, uma vez que os trabalhadores e empresas enfrentam hoje, não apenas a concorrência regional e nacional, mas também a de qualquer outro país onde se verifiquem melhores condições de produção com menores custos. Termina o conceito de emprego para toda a vida, assistindo-se a alguma incapacidade dos trabalhadores que perdem um emprego, de se adaptarem a um novo emprego. A nova economia exige cada vez mais que o trabalhador se atualize com novos conhecimentos e competências, o que pressupõe formação ao longo de toda a vida, de modo que, pela atualização constante, consiga responder às exigências de uma economia de base tecnológica. O trabalhador com baixas qualificações da economia de base industrial já não dá resposta à procura existente no mercado de trabalho."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Com o desenvolvimento da informática, das telecomunicações e da eletrónica, as aplicações tecnológicas estendem-se, desde as tarefas de gestão corrente de perfil administrativo até à informatização dos processos de produção e aos processos de tomada de decisão nas organizações. Os trabalhadores na nova economia têm de ser altamente qualificados e de estar abertos a uma aprendizagem constante, de modo a adquirirem as competências profissionais necessárias. Quem não o conseguir fazer fica desempregado."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Desemprego e formas de o combater"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A diminuição e a precariedade do emprego disponível e o desemprego representam enormes desafios sociais e económicos. O desemprego é hoje um fenómeno com uma dimensão assustadora em termos mundiais e que tem vindo a afetar cada vez mais a população. Segundo dados referentes aos 34 países da OCDE (os chamados países desenvolvidos e industrializados), em 2012 este fenómeno atingia cerca de 48 milhões de pessoas, afetando em todo o mundo cerca de 800 milhões de pessoas. No caso de Portugal, de acordo com os dados divulgados pelo Instituto Nacional de Estatística, em 2021, mais de 390 mil pessoas estavam desempregadas."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Desempregado",
+          "definicao": "Indivíduo, com idade mínima de 15 anos que, se encontra simultaneamente nas situações seguintes: a) sem trabalho remunerado nem qualquer outro; b) disponível para trabalhar em trabalho remunerado ou não; c) com procura de trabalho realizada, isto é, com diligências realizadas para encontrar um emprego remunerado ou não."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Estes números indicam uma situação preocupante. E mais preocupante se torna se pensarmos que muitas destas pessoas são desempregados de longa duração, ou seja, estão sem emprego remunerado há um ano ou mais. Os números indicam também que os mais afetados são os jovens, o chamado desemprego juvenil (16-24 anos), e as mulheres."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Devido às proporções que o fenómeno do desemprego atinge, os Estados começam a valorizar, a nível do discurso político, a importância do conhecimento, da informação, da formação e da investigação. Como resultado, assistimos ao aumento do investimento em educação e formação profissional."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Como forma de responder às alterações do mercado de trabalho e combater a taxa de desemprego, são postas em ação várias medidas (quer de cariz económico, quer de cariz social):"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "Apoios de natureza técnica e financeira aos desempregados para a criação do seu próprio emprego;",
+            "A nível do sistema de ensino, assistimos ao reforço do ensino profissional com vista a qualificar os jovens para a vida ativa, generalizando-se o ensino das TIC;",
+            "São criados cursos profissionais como medida de reforço da formação inicial dos jovens, de forma a combater o desemprego juvenil;",
+            "São criados programas de requalificação para os mais idosos (acima dos 50 anos) que ficam sem emprego;",
+            "Em relação ao desemprego feminino, são tomadas medidas de combate à discriminação;",
+            "Criação de programas de qualificação ao longo da vida para a população adulta (empregada ou desempregada)."
+          ]
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Taxa de desemprego (TD)",
+          "definicao": "Taxa que permite definir o peso da população desempregada sobre o total da população ativa. Calcula-se da seguinte forma: TD% = (População desempregada / População ativa) x 100."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "SIC Notícias, 25-09-2023",
+          "texto": "Taxa de desemprego está a descer, mas especialistas temem novo aumento. Nunca houve tantas pessoas empregadas em Portugal e o número de desempregados também está a descer para valores historicamente baixos. A taxa de desemprego tem vindo a descer, sendo que ronda, há já algum tempo, os 6%. Ainda assim, os especialistas são cautelosos. No segundo trimestre deste ano foi atingido um máximo histórico: o número de pessoas empregadas aumentou, chegou aos cinco milhões. Por outro lado, desde a pandemia, que o desemprego tem vindo a descer. É certo que está ainda longe dos valores dos inícios dos anos 1990 (quando a taxa de desemprego desceu abaixo dos 5%. Mas está já há algum tempo a rondar os 6%. A taxa de desemprego entre os jovens, por exemplo, é elevada. Está nos 17%. Os jovens são, então, uma exceção e os números, no geral, são positivos. Mas, se muitos economistas acreditam que até ainda podem descer, outros defendem o contrário: com a subida das taxas de juro, o desemprego pode voltar a subir. Neste momento, há ainda 295 mil inscritos nos centros de emprego."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Como complemento ao conjunto de ações descritas, o Estado cria também apoios de natureza técnica e financeira para desempregados que criem o seu próprio emprego. Para além disso, o Estado é obrigado a desenvolver sistemas de proteção social aos desempregados, nomeadamente o subsídio de desemprego e o Rendimento Social de Inserção (RSI). Mas, mesmo com a intervenção do Estado, o fenómeno mantém-se, colocando o conceito tradicional de emprego em crise. Sobem os índices de escolaridade, mas as pessoas continuam sem conseguir obter um emprego. Ter um nível superior de formação já não é garantia de trabalho. A situação leva a perguntar: o que pode ser feito?"
+        }
+      ]
+    },
+    {
+      "ordem": 8,
+      "titulo": "Direitos e deveres fundamentais dos trabalhadores portugueses",
+      "blocos": [
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Constituição da República Portuguesa"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A Constituição da República Portuguesa (CRP) é a lei fundamental que estabelece os princípios, valores e normas que regem a organização e o funcionamento do Estado em Portugal."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Constituição da República Portuguesa",
+          "definicao": "Lei fundamental do país que estabelece os princípios, valores e normas que regem a organização e o funcionamento do Estado Português."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Adotada em 1976, na sequência da revolução de 25 de abril de 1974 que pôs fim à ditadura (1926-1974), a CRP:"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "Estabelece a estrutura dos órgãos de soberania;",
+            "Define o princípio da separação de poderes;",
+            "Defende os princípios democráticos e o Estado de Direito;",
+            "Garante os direitos fundamentais dos cidadãos, entre os quais os direitos, as liberdades e as garantias dos trabalhadores."
+          ]
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Constituição da República Portuguesa, Título III, Capítulo I, Artigo 58.º",
+          "texto": "De acordo com o artigo 58.º da CRP: Direito ao trabalho. Todos têm direito ao trabalho. Para assegurar o direito ao trabalho, incumbe ao Estado promover: A execução de políticas de pleno emprego; A igualdade de oportunidades na escolha da profissão ou género de trabalho e condições para que não seja vedado ou limitado, em função do sexo, o acesso a quaisquer cargos, trabalho ou categorias profissionais; A formação cultural e técnica e a valorização profissional dos trabalhadores."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Para dar cumprimento ao que está consagrado na Constituição, os principais direitos e deveres dos trabalhadores portugueses são estabelecidos no Código do Trabalho, legislação que estabelece as normas e regulamentações relativas às relações laborais no país."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Código do Trabalho",
+          "definicao": "Documento jurídico que regula as relações de trabalho entre trabalhadores e empregadores."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Código do Trabalho"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O Código do Trabalho (CT) é o documento jurídico que regulamenta as relações de trabalho entre empregados e empregadores, regulando aspetos como remunerações, horários, subsídios, períodos de férias, contratos e despedimentos, entre outros. Assim, o Código do Trabalho define as condições de trabalho e as garantias sociais associadas ao emprego. Entre outros aspetos relacionados com o ambiente laboral, o Código do Trabalho abrange: os contratos de trabalho; a duração do trabalho; as férias; os salários; as condições de segurança e de saúde no trabalho. O Código do Trabalho define também os direitos e os deveres de empregadores e de trabalhadores."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Direitos dos trabalhadores",
+          "definicao": "Garantias legais concedidas aos trabalhadores para proteger os seus interesses e assegurar condições de trabalho justas e seguras."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Deveres dos trabalhadores",
+          "definicao": "Responsabilidades e obrigações que os trabalhadores têm em relação ao seu emprego e ao ambiente de trabalho."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Constituição da República Portuguesa / Código do Trabalho – Artigo n.º 59",
+          "texto": "Artigo n.º 59 - Direitos dos Trabalhadores. Todos os trabalhadores, sem distinção de idade, sexo, raça, cidadania, território de origem, religião, convicções políticas ou ideológicas, têm direito: À retribuição, segundo a quantidade, natureza e qualidade, observando-se o princípio de que para trabalho igual salário igual, de forma a garantir uma existência condigna; A organização do trabalho em condições socialmente dignificantes, de forma a facultar a realização pessoal e a permitir a conciliação da atividade profissional com a vida familiar; A prestação do trabalho em condições de higiene, segurança e saúde; Ao repouso e aos lazeres, a um limite máximo da jornada de trabalho, ao descanso semanal e a férias periódicas pagas; À assistência material, quando involuntariamente se encontrem em situação de desemprego; A assistência e justa reparação, quando vítimas de acidente de trabalho ou de doença profissional."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Naturalmente, os trabalhadores para além dos direitos de que usufruem têm, também, obrigações a cumprir. Assim, o Código do Trabalho tem uma secção dedicada exclusivamente aos deveres do trabalhador."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Artigo 128.º - Deveres do trabalhador da Lei n.º 7/2009, de 12 de fevereiro, Anexo – Código do Trabalho",
+          "texto": "“Artigo 128.º Deveres do trabalhador. Sem prejuízo de outras obrigações, o trabalhador deve: Respeitar […] o empregador, os superiores hierárquicos, os companheiros de trabalho e as pessoas que se relacionem com a empresa […]; Comparecer ao serviço com assiduidade e pontualidade; Realizar o trabalho com zelo e diligência; Participar de modo diligente em ações de formação profissional […]; Cumprir as ordens e instruções do empregador respeitantes a execução ou disciplina do trabalho, bem como a segurança e saúde no trabalho, que não sejam contrárias aos seus direitos ou garantias; Guardar lealdade ao empregador, nomeadamente não negociando por conta própria ou alheia em concorrência com ele, nem divulgando informações referentes à sua organização, métodos de produção ou negócios; Velar pela conservação e boa utilização de bens […]; Promover ou executar os atos tendentes à melhoria da produtividade da empresa; Cooperar para a melhoria da segurança e saúde no trabalho […]; Cumprir as prescrições sobre segurança e saúde no trabalho […]; O dever de obediência respeita tanto a ordens ou instruções do empregador como de superior hierárquico do trabalhador, dentro dos poderes que por aquele lhe forem atribuídos.”"
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Ferro, C. (15 dezembro 2022). Diário de Notícias. Disponível em www.dn.pt [consult. out 2024]",
+          "texto": "“Dados do GPS são válidos para despedir empregado. Funcionário usou carro da empresa fora dos dias de trabalho e a firma utilizou esse argumento para rescindir o contrato. Ex-empregado contestou, mas perdeu em vários tribunais.”"
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Trigueirão, S. (16 maio 2016). Público. Disponível em www.publico.pt [consult. out 2024]",
+          "texto": "“Supremo confirma justa causa no despedimento de jornalista que pichou parede na RTP. De acordo com a decisão a que o PÚBLICO teve acesso, os juízes do STJ consideraram que “inscrever em parede das instalações interiores da empresa empregadora a expressão “abaixo as cunhas” viola, grave e culposamente, os deveres laborais de respeito, de lealdade e de conservar e bem utilizar os bens afetos à atividade laboral.”"
+        }
+      ]
+    }
+  ],
+  "referencias": [
+    "ALMEIDA, José; et al. – Ser Global – Módulos 5-6, Porto Editora, 2022.",
+    "AZEVEDO, Daniela; et al. – A Sociedade - O trabalho, a sua evolução e estatuto no Ocidente, Areal Editores, 2024.",
+    "BOIEIRO, Domingos; GALA, Elísio. A Sociedade – O Mundo do trabalho, Raiz Editora, 2022.",
+    "RIBEIRO, Isabel; et al. – A Sociedade – O trabalho, a sua evolução e estatuto no ocidente, Areal Editores, 2022.",
+    "RODRIGUES, Ana; et al. – PRO em AI – O trabalho, a sua evolução e estatuto no Ocidente, Texto Editora, 2024."
+  ]
+}

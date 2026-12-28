@@ -1,0 +1,86 @@
+{
+  "discipline": "Área de Integração",
+  "blocks": [
+    {
+      "blockId": "T1",
+      "label": "Tema 1",
+      "subthemes": [
+        { "code": "1.1", "title": "A construção do conhecimento ou o fogo de Prometeu" },
+        { "code": "1.2", "title": "Pessoa e cultura" },
+        { "code": "1.3", "title": "A comunicação e a construção do indivíduo" }
+      ]
+    },
+    {
+      "blockId": "T2",
+      "label": "Tema 2",
+      "subthemes": [
+        { "code": "2.1", "title": "Estrutura familiar e dinâmica social" },
+        { "code": "2.2", "title": "O sujeito e a construção do social" },
+        { "code": "2.3", "title": "A construção da democracia" }
+      ]
+    },
+    {
+      "blockId": "T3",
+      "label": "Tema 3",
+      "subthemes": [
+        { "code": "3.1", "title": "O Ser Humano e a Terra" },
+        { "code": "3.2", "title": "Filhos do Sol" },
+        { "code": "3.3", "title": "Ser Humano-Natureza: uma relação sustentável?" }
+      ]
+    },
+    {
+      "blockId": "T4",
+      "label": "Tema 4",
+      "subthemes": [
+        { "code": "4.1", "title": "A identidade regional" },
+        { "code": "4.2", "title": "A região e o espaço nacional" },
+        { "code": "4.3", "title": "Desequilíbrios regionais" }
+      ]
+    },
+    {
+      "blockId": "T5",
+      "label": "Tema 5",
+      "subthemes": [
+        { "code": "5.1", "title": "A integração no espaço europeu" },
+        { "code": "5.2", "title": "Cidadania europeia" },
+        { "code": "5.3", "title": "Cooperação transfronteiriça" }
+      ]
+    },
+    {
+      "blockId": "T6",
+      "label": "Tema 6",
+      "subthemes": [
+        { "code": "6.1", "title": "O trabalho, a sua evolução e estatuto no Ocidente" },
+        { "code": "6.2", "title": "O desenvolvimento de novas competências no trabalho e no emprego: o empreendedorismo" },
+        { "code": "6.3", "title": "As organizações do trabalho" }
+      ]
+    },
+    {
+      "blockId": "T7",
+      "label": "Tema 7",
+      "subthemes": [
+        { "code": "7.1", "title": "Cultura Global ou Globalização das culturas?" },
+        { "code": "7.2", "title": "Um desafio global: o desenvolvimento sustentável" },
+        { "code": "7.3", "title": "O papel das organizações internacionais" }
+      ]
+    },
+    {
+      "blockId": "T8",
+      "label": "Tema 8",
+      "subthemes": [
+        { "code": "8.1", "title": "Das Economias-mundo à Economia Global" },
+        { "code": "8.2", "title": "Da multiplicidade dos saberes à Ciência como construção do real" },
+        { "code": "8.3", "title": "De Alexandria à Era Digital: a difusão do conhecimento através dos seus suportes" }
+      ]
+    },
+    {
+      "blockId": "T9",
+      "label": "Tema 9",
+      "subthemes": [
+        { "code": "9.1", "title": "Os fins e os meios: que Ética para a vida humana?" },
+        { "code": "9.2", "title": "A formação da sensibilidade cultural e a transfiguração da experiência: a Estética" },
+        { "code": "9.3", "title": "A experiência religiosa como afirmação do espaço espiritual" }
+      ]
+    }
+  ]
+}

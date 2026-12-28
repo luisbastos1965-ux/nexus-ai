@@ -1,0 +1,965 @@
+{
+  "discipline": "Área de Integração",
+  "blockId": "T7",
+  "code": "7.1",
+  "title": "Cultura Global ou Globalização das culturas?",
+  "status": "completo",
+  "autor": "Prof. Luís Bastos",
+  "escola": "Profitecla",
+  "fonteFicheiro": "Manual (4).docx",
+  "enquadramento": {
+    "area": "ÁREA III - O MUNDO",
+    "unidadeTematica": "Unidade Temática 7 – A globalização das aldeias",
+    "temaProblema": "Tema-problema 7.1 - Cultura global ou globalização das culturas?",
+    "descricao": "No mundo atual, grande parte dos problemas coloca-se à escala global. Assim, esta Unidade Temática aborda o tema da globalização, dando relevo às suas dimensões, em especial à dimensão cultural, assim como à necessidade de dar respostas locais aos desafios globais, no sentido de se caminhar para um desenvolvimento humano sustentável e solidário e ao papel que as organizações internacionais desempenham nesse sentido. O Tema-problema 7.1 - Cultura global ou globalização das culturas? aborda as várias dimensões do conceito de globalização na sociedade atual – económica, financeira e cultural. Após uma breve referência aos fatores e às etapas que contribuíram para a globalização económica, será dada ênfase à globalização cultural do mundo atual, evidenciando os contributos dados pelas novas tecnologias da informação e comunicação para a aproximação entre diferentes culturas."
+  },
+  "seccoes": [
+    {
+      "ordem": 1,
+      "titulo": "Globalização e Mundialização",
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Globalização e mundialização são termos que traduzem a crescente interligação e interdependência entre países. Abarcam dimensões económicas, financeiras e políticas, mas também têm vertentes sociais e culturais. Refletem fenómenos relativamente recentes (embora as suas causas históricas sejam vastas e antigas), que resultam da liberalização dos fluxos internacionais de capitais, comércio, tecnologias de informação e crescente mobilidade das pessoas."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Com o desenvolvimento das tecnologias de informação e comunicação não se expandiram apenas as trocas comerciais, também facilitou a troca de ideias e a contaminação das culturas umas pelas outras. Assistiu-se a um duplo fenómeno: por um lado as culturas que se exprimem localmente ganharam uma dimensão global, as culturas surgiram como fenómenos globais, por outro, começou a emergir uma cultura global, resultado duma certa aproximação ou homogeneização do gosto e dos padrões de consumo."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Esquematicamente, podemos apresentar os seguintes aspetos como características da globalização: instantaneidade da informação, desenvolvimento acelerado e autonomização da esfera financeira da economia, multinacionalização das grandes empresas e fundamentação da atividade económica por ideologias neoliberais."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Pode dizer-se que o fenómeno da globalização em economia passou por várias etapas:"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "Internacionalização: fluxos de matérias-primas, produtos acabados, serviços, dinheiro, ideias e pessoas, entre dois ou mais países;",
+            "Transnacionalização: desenvolvimento de centros de decisão económicos mundiais que determinam onde e como atuar, independentemente do limite dos países;",
+            "Mundialização: estratégia de ação de grandes empesas multinacionais que determina a crescente integração das diferentes partes do mundo, devidas ao impulso das novas Tecnologias de Informação e de Comunicação (TIC), dos meios de transporte, etc. Traduz-se no crescimento das exportações de capitais, na divisão do trabalho e deslocalizações de unidades de produção;",
+            "Globalização: estratégia destinada a uniformizar os aspetos da atividade económica à escala mundial. Prevê, a nível dos países, a integração económica e tecnológica. O desenvolvimento das TIC constitui a causa principal da Globalização."
+          ]
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Economia",
+          "definicao": "Ciência social que estuda a forma como as sociedades utilizam os recursos nas fases de produção, distribuição e consumo de bens e serviços."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Internacionalização",
+          "definicao": "Processo económico que visa o aprofundamento de relações comerciais com parceiros estrangeiros."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Transnacionalização",
+          "definicao": "Estratégia de localização de segmentos do processo produtivo em vários países por forma a tornar os produtos competitivos."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Mundialização",
+          "definicao": "Processo de disseminação espacial do sistema económico capitalista."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Globalização",
+          "definicao": "Processo pelo qual determinados fenómenos técnicos, socioeconómicos e culturais se relacionam e se difundem por todo o planeta."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A globalização refere-se a um conjunto multidimensional de processos que criam, estendem e intensificam interdependências e intercâmbios à escala mundial enquanto, ao mesmo tempo, encorajam nas pessoas uma consciência crescente de ligações cada vez mais profundas entre o local e o longínquo."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Manfred B. Streger, A Globalização, Quasi Edições, 2003 (adaptado)",
+          "texto": "A globalização é um processo que não é uniforme, significando isso que as pessoas, vivendo em várias partes do mundo, são afetadas de maneira diferente por esta transformação gigantesca das estruturas sociais e zonas culturais."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Esquema de fluxo/etapas da globalização (círculo -> losango -> círculo -> quadrado)."
+        }
+      ]
+    },
+    {
+      "ordem": 2,
+      "titulo": "Etapas e contributos para a globalização",
+      "blocos": [
+        {
+          "tipo": "subtitulo",
+          "conteudo": "As tendências mundiais: A Era da Globalização"
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Augusto Mateus, J.M. Brandão e Victor Martins, Portugal XXI, Cenários de Desenvolvimento, Bertrand Editora (adaptado)",
+          "texto": "Enquanto, para alguns, a globalização é um fenómeno novo, de riqueza estritamente económica, furto do progresso técnico e das exigências de rentabilidade das empresas, para outros é um fenómeno mais profundo que prolonga tendências vindas de séculos anterior e que gera situações de interdependência estreita entre as várias regiões e os diversos aspetos da vida social: económicos, políticos e culturais."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "História da globalização e nova ordem mundial"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Nos sécs. XV e XVI surgem os precursores da globalização. A combinação de claros intentos estratégicos, o maior rigor científico existente na época e um notável planeamento logístico fizeram com que, primeiro Portugal e Espanha depois, através das descobertas marítimas, chegassem a todos os cantos do mundo e estabelecessem trocas comerciais e contactos civilizacionais, culturais e religiosos."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "No séc. XVIII, com a industrialização, revolucionaram-se as relações entre os Estados e todas as atividades humanas: novos meios de transporte e novas tenologias têm, a partir deste período, um desenvolvimento nunca visto. É também neste período que tem início o sistema económico que conhecemos como capitalismo."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "No séc. XX vemos nascer instituições de caráter mundial com um poder político por vezes superior ao dos próprios Estados. As Nações Unidas são um exemplo de como todas as nações do planeta acordaram em debater e tentar resolver, de modo comum, os problemas de integração política e da redução das desigualdades de riqueza e poder a nível internacional. No final da década de oitenta, há um conjunto de fatores que vão provocar uma transformação no panorama político-económico mundial: na URSS, a chegada de Gorbatchev ao Kremlin, com uma política assente na glasnost (transparência) e na perestroika (reestruturação), desencadeia um processo de desagregação da Guerra Fria. À desintegração da União Soviética e ao desmoronar do comunismo na Europa de Leste com a queda do muro de Berlim sucede a generalização do sistema político e económico neoliberal, que vai dominar, a uma escala planetária, os modos de produzir e de consumir, bem como as estratégias económicas e financeiras. Finda a divisão do mundo em economias de mercado e economias de direção central, finda a bipolaridade (URSS/EUA) que havia imperado no planeta durante quarenta anos, a nova ordem mundial, que mais parece uma desordem mundial, aparece com as seguintes características fundamentais:"
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 1. Mikail Gorbatchev e Ronald Reagen em Washington na assinatura do acordo de desarmamento nucelar, 1987. (Legenda complementar: Mikail Gorbatchev e Ronald Reagan em Washington na assinatura do acordo sobre desarmamento nuclear, 1987.)"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "Afirmação dos EUA como a única superpotência militar e com poder de decisão global;",
+            "Internacionalização e globalização dos mercados e formação de megablocos económicos;",
+            "Mudanças económicas nos ex-países socialistas;",
+            "Novos fluxos migratórios (sul/norte e leste/oeste);",
+            "Debate de novos temas, sobretudo direitos humanos e meio ambiente;",
+            "Desenvolvimento tecnológico dos meios de comunicação e internet;",
+            "Explosão de conflitos com raiz em fundamentalismos religiosos, étnicos e nacionalistas."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 2. Queda do muro de Berlim (Esquerda); Os símbolos do comunismo foram desmantelados em toda a Europa de Leste (Direita)."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "As etapas anteriormente discriminadas orientam a história da globalização a par da evolução do capitalismo. O capitalismo é um sistema económico baseado na propriedade privada dos meios de produção que foram conseguidos por acumulação de capitais (valores) e, visam obter lucro num mercado de livre concorrência. É o domínio da economia de mercado que tem como principal característica a regulação dos preços dos produtos segundo a lei da oferta e da procura."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Capitalismo",
+          "definicao": "Termo que entrou em uso em meados do século XIX, como abreviatura para descrever a ordem social e económica baseada na propriedade privada."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Economia de mercado",
+          "definicao": "Sistema económico caracterizado pela existência de iniciativa privada, detentora da propriedade dos meios de produção."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Lei da oferta e da procura",
+          "definicao": "Mecanismo de ajustamento entre a procura de um bem (compras potenciais pelos consumidores) e a oferta (volume colocado no mercado pelos produtores)."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Capitalismo comercial (do século XV ao século XVIII)"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Ao longo do século XV surgiram inovações (primeiro alto forno, incremento da metalurgia e avanços na ciência náutica) acompanhadas de uma nova conceção Homem-Mundo. As expedições marítimas realizadas por portugueses e espanhóis estabeleceram relações com África, América e Ásia, em busca de uma rota alternativa para as Índias, movidos pelo comércio do ouro, de prata e de especiarias, trouxeram novos produtos comerciais para a Europa (como açúcar, chá, café, tabaco, cacau, algodão, …) e implementaram o comércio de escravos. Estas explorações foram seguidas por países como França, Inglaterra e Holanda. Estabelecem-se feitorias comerciais europeias na Índia, na China e no Japão. É a primeira Mundialização do comércio."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "As novas ligações transoceânicas e o seu domínio pelas potências europeias originaram grandes impérios coloniais. Foi a época da migração em massa para a América."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 3. Rotas comerciais no séc. XV (Rota do ouro, Rota da seda, Rota das especiarias)."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Ramón Tamames, Estrutura da Economia Mundial, p. 24",
+          "texto": "O grande salto para um futuro comércio mundial havia de produzir-se em fins deste século [XV], com o avanço dos povos ibéricos na rota das Índias (Portugal) e da América (em primeiro lugar a Espanha). Com as explorações e primeiras feitorias e zonas de colonização da Espanha e de Portugal iniciou-se não só uma forte recuperação do comércio intereuropeu, mas também, ao mesmo tempo, nasceu o comércio mundial."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Capitalismo industrial (final do século XVIII e início do século XIX)"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "As revoluções burguesas foram um momento importante na história do capitalismo, com particular ênfase para a Revolução Inglesa e para a Revolução Francesa, no final do século XVIII."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Com estas revoluções nasceu a Declaração dos Direitos do Homem e do Cidadão (1789) que defende a igualdade de expressão, de religião, de decisão e de reunião e os direitos ao trabalho, à propriedade e à expressão livre de ideias. Assim, deu-se a ascensão da burguesia a cargos de Estado e, a nível económico, foram abolidas as alfândegas internas, permitindo maior liberdade de circulação de produtos que passaram a ter o mesmo preço dentro dos países. Foram abolidos os direitos senhoriais sobre as terras e estabeleceu-se a livre concorrência. Uniformizaram-se os pesos e as medidas através da adoção do sistema métrico. A economia de mercado passou a estar condicionada pela lei da oferta e da procura, não sendo controlada pelo Estado – liberalismo económico."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Liberalismo económico",
+          "definicao": "Sistema económico e político baseado na liberdade individual."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "A ordem europeia e mundial dos séculos XVIII e XIX"
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 4. Comércio mundial no século XVIII."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Atlas das Relações Internacionais, Plátano Edições Técnicas, 1999 (adaptado)",
+          "texto": "Durante estes dois séculos, a ordem mundial apresenta-se segundo um triângulo definido por Londres, Paris e uma cidade da Europa central, à vez Viena, Berlim e, mais raramente, São Petersburgo. Contudo, a Europa não dispunha de uma superioridade geográfica e demográfica incontestável: por altura de 1750, metade da humanidade vivia na Ásia. A Europa fez a sua marca no resto do planeta porque muito cedo se considerou como um continente universal. O seu avanço tecnológico, a sua expressão do racionalismo e as aplicações práticas em atividades civis e militares reforçaram a sua influência. Desde então, os outros continentes apenas ficaram com a escolha entre abertura e resistência."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "No final do século XVIII, deu-se a Revolução Industrial na Europa, com a utilização das máquinas em larga escala e a progressiva substituição da utilização da energia humana e animal pela energia do vapor de água obtida pela queima do carvão."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O novo modo de produção e o crescimento da concorrência (novas técnicas a custos mais baixos e redução da mão de obra) instalaram-se – capitalismo de concorrência."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Capitalismo de concorrência",
+          "definicao": "Sistema económico em que os produtores tentam diminuir os preços mantendo os lucros."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "No final do século XIX, como resultado da aplicação de novas técnicas (tratamento do aço e do alumínio), de novas fontes de energia (petróleo e eletricidade) e de novas máquinas (motor de explosão e motor elétrico) que implicam grandes investimentos, a indústria passou a ser controlada por um número reduzido de grandes empresas que passaram a impor os seus preços aos consumidores. Dá-se a segunda Revolução Industrial. As empresas individuais dão lugar a sociedades com reunião de capitais de várias pessoas (sociedades anónimas de acionistas) – capitalismo monopolista."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Capitalismo monopolista",
+          "definicao": "Concentração económica de empresas privadas em vários setores de atividade."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A Europa torna-se a primeira potência económica do Mundo e domina grande parte das trocas comerciais mundiais. Também mantém grandes impérios coloniais para onde exporta muitos produtos e de onde recolhe matérias-primas."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Capitalismo financeiro (século XX)"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Os interesses económicos constituíram a razão primordial das duas guerras mundiais na primeira metade do século XX. Entra-se numa nova época em que o Estado passa a interferir diretamente na economia tornando-se, muitas vezes, no maior produtor, no maior investidor e no maior consumidor – capitalismo monopolista de Estado."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Capitalismo monopolista de Estado",
+          "definicao": "Intervenção do Estado no sistema capitalista como entidade económica."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Os oito grandes…"
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Atlas das Relações Internacionais, Plátano Edições Técnicas, 1999",
+          "texto": "Nas vésperas da Primeira Guerra Mundial, o Mundo era dominado por oito grandes potências: aos atores europeus, Reino Unido, França, Impérios Alemão, Austro-húngaro, Russo e Otomano, juntaram-se, depois do final do século XIX, os Estados Unidos e o Japão. Ainda centrada sobre a Europa, a ordem mundial estava já modificada pela afirmação de potências extraeuropeias."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A necessidade de armamento, essencial às guerras, levou a um surto de novos eventos, dando-se uma nova revolução tecnológica – terceira Revolução Industrial (energia nuclear, desenvolvimento da eletrónica, automação, indústria espacial, …). Também na sequência das guerras surgem novos Estados e o equilíbrio económico capitalista tende a favor dos Estados Unidos da América. Começaram a desmoronar-se os impérios coloniais e novos países vão nascendo, instalando-se o neocolonialismo, com a exploração dos antigos colonizadores capitalistas."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Neocolonialismo",
+          "definicao": "Influência de países ricos sobre países pobres com o objetivo de exploração de recursos."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O Mundo torna-se bipolar e dá-se o início da “Guerra Fria”, em que os dois blocos constituíram organizações militares com potencial bélico, capazes de dissuadir qualquer tentativa de agressão de um em relação ao outro. Numa estratégia de alianças, os EUA apoiaram financeiramente a Europa e o Japão no sentido da reconstrução – Plano Marshall (Programa da Recuperação Europeia)."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Plano Marshall"
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Atlas das Relações Internacionais, Plátano Edições Técnicas, 1999 (adaptado)",
+          "texto": "O Plano Marshall era uma mistura de generosidade e de defesa esclarecida dos interesses americanos. Os Estados Unidos estavam conscientes das dificuldades económicas europeias. Receavam que essas dificuldades pudessem degenerar em agitações sociais, levando as forças políticas hostis à América a instalar-se no poder na Europa Ocidental. Finalmente, a recuperação económica da Europa abria-lhes um mercado. Foram atribuídos à Europa Ocidental, entre 1948 e 1951, 13 mil milhões de dólares, permitindo o seu arranque económico. Foi aí que se jogou verdadeiramente a divisão da Europa, entre os países que beneficiaram da ajuda americana e aqueles que recusaram."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 5. Símbolos da ONU, da Cruz Vermelha e da Aministia (Amnistia Internacional Portugal)."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "É neste quadro de devastação do período pós-guerra que se criou, em 1945, a Organização das Nações Unidas (ONU), um organismo internacional com objetivos de manter a paz e promover a cooperação internacional na solução dos problemas económicos, sociais e humanitários, segundo a Carta das Nações Unidas."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Vão sendo criadas muitas organizações: umas entre Estados (intergovernamentais), como é o exemplo da União Europeia e outras não-governamentais (ONG) ligadas por laços associativos e em regime de voluntariado (Comité Internacional da Cruz Vermelha, Amnistia Internacional, Médicos Sem Fronteiras, etc.)."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A partir da segunda metade do século XX, surgiram muitas organizações no mundo. Umas que interferem nas relações estabelecidas entre países e regiões, de natureza económica, política e de segurança – organizações governamentais, e outras em ações de ajuda – organizações não-governamentais. As primeiras dividem-se em dois ramos:"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "Organizações intercontinentais – como a ONU;",
+            "Organizações regionais – como a UE (União Europeia)."
+          ]
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "As organizações criam agências e programas especializados que trabalham em áreas diversas como a da saúde, agricultura, aviação civil, meteorologia, trabalho…"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "As ações de ajuda são, muitas vezes, feitas pelas ONG como é o caso da AMI (Assistência Médica Internacional) e dos Médicos do Mundo, que, mediante apoios diversos, conseguem satisfazer algumas carências em regiões afetadas recorrendo a missões. O seu principal objetivo é “uma verdadeira intervenção humanitária no Mundo” e sempre ligada ao voluntariado. Uma outra organização deste tipo é a Cruz Vermelha e o Crescente Vermelho que, além das ajudas humanitárias, tem promovido grandes campanhas de solidariedade com os mais necessitados. A ajuda humanitária tem um papel importante, principalmente nos casos de emergência, em situações de catástrofe (terramotos, tsunamis, inundações, …) e, ainda, conflitos armados, garantindo apoio aos refugiados. Outra vertente das ONG é o trabalho de sensibilização ambiental feita por associações ecologistas como é o caso da Greenpeace, WWF, etc."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A queda do muro de Berlim, em 1989, simbolizou o fim da “Guerra Fria”. Apesar da Europa de Leste enfrentar dificuldades económicas, dá-se o alargamento de novos mercados pois novos países interagem no mundo capitalista, internacionalizam-se e a União Europeia alarga-se."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A um mundo bipolar segue-se uma nova ordem económica, política e, até, cultural dominada por três polos – União Europeia, Japão e Estados Unidos da América – que se denomina Tríade. Em torno destes gravitam todos os outros países."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 6. Fluxo do comércio mundial, 2008. FIG. 10 | Fluxo do comércio mundial, 2008. Fonte: International Trade Statistics, 2009 (www.wto.org)."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Atlas das Relações Internacionais, Plátano Edições Técnicas, 1999 (adaptado)",
+          "texto": "O dinamismo dos novos países industrializados muito voltados para o comércio internacional, o desaparecimento do bloco soviético, a abertura da China ao “capitalismo” e a emergência de novos mercados na Ásia, América Latina e na África Austral, tenderam a mundializar o comércio internacional."
+        }
+      ]
+    },
+    {
+      "ordem": 3,
+      "titulo": "Globalização de vários ângulos",
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Para caracterizar a globalização, encontramos respostas distintas. Quatro linhas de orientação retratam-nos o fenómeno em toda a sua amplitude:"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "A globalização, como época histórica: característica principal do ciclo histórico em que a humanidade entrou a partir da abertura da China em 1978 (com as reformas levadas a cabo por Deng Xiaoping), da queda do muro de Berlim em 1989, do fim da União Soviética e do início das reformas económicas na Índia em 1991. Este processo levou à redefinição dos conceitos fundamentais sobre os quais se apoiava o edifício político-democrático construído no final do séc. XVIII, tais como, o Estado-Nação, a soberania, a cidadania;",
+            "A globalização, como fenómeno sociológico de compressão do espaço e do tempo: as novas tecnologias e os meios de comunicação encurtaram tão significativamente o tempo e as distâncias, que alteraram por completo o nosso modo de vida. Em termos económicos e financeiros, a liberdade de circulação do capital permitiu aos seus detentores (grandes empresas, bancos, multinacionais) ter uma vantagem decisiva sobre os demais cidadãos, sobretudo os que se encontram limitados pelos controlos de migração e pelos custos da mudança. A nova conceção de tempo traduz-se também numa nova fonte de valor e de poder. De facto, as grandes empresas passam a calcular os custos de produção em termos de tempo necessário para fazer as coisas, sendo o trabalho submetido à pressão da redução do tempo para realizar uma tarefa;",
+            "A globalização, como hegemonia dos valores liberais: duas perspetivas aqui se apresentam. Uma afirma que a globalização é uma criação ideológica que procura legitimar uma ordem internacional que sirva os seus interesses. A outra perspetiva defende que a globalização é um fenómeno real e observável que se confunde com a supremacia da ordem liberal, regida pela economia de mercado. Assim, uma economia global não passaria de uma economia dominada por três grandes blocos de riqueza constituídos pela Europa, Japão e América do Norte e, posteriormente, pelas economias emergentes – China e Índia. Poucas empresas seriam globais. Seriam no geral multinacionais (vinculadas aos seus países-sede, mas ramificadas por todo o mundo) ou transnacionais (atravessam fronteiras, deslocalizando-se com frequência);",
+            "A globalização, como fenómeno sociopolítico: resulta da interação de três processos ocorridos ao longo dos últimos vinte anos nas relações económicas internacionais: a expansão dos fluxos internacionais de bens, serviços e capitais; o aumento agressivo da concorrência nos mercados internacionais; e a maior integração dos sistemas económicos nacionais. Expressam esta nova realidade a produção e comercialização de mercadorias materiais e imateriais (bens e serviços). Mais do que a internacionalização (aumento das transações com o exterior), a globalização (integração progressiva de cada economia – em termos financeiros, comerciais e produtivos – na formação de um mercado mundial) implica a capacidade dos grandes grupos económicos, financeiros e políticos concertarem abordagens e condutas face aos mercados de compradores, às fontes de aprovisionamento, à localização da produção industrial e às estratégias da concorrência. Neste sentido, a ideia de uma economia-mundo já não é apenas uma ideia, é uma realidade."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Globalização e modificações tecnológicas"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "As modificações tecnológicas a que assistimos desde o séc. XVIII, a invenção do telégrafo, do barco a vapor, do comboio, da eletricidade, das inovações na química, do motor de explosão, do telefone, o uso do petróleo, do plástico, a invenção da televisão, do telemóvel, do motor elétrico, o uso da biotecnologia e dos novos materiais, tudo isto constitui a base que, culminando nas novas tecnologias da comunicação e da informação, são o suporte da globalização."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "As tecnologias informáticas estruturadas em termos de produção, processamento e transmissão de informação, interagindo com a economia, a cultura e a sociedade, trouxeram uma nova vivência do espaço e do tempo."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Momentos marcantes que contribuíram para isso foram os seguintes:"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "A introdução do computador pessoa, em 1975;",
+            "A introdução do computador portátil, nos anos 80;",
+            "O desenvolvimento da Word Wide Web (WWW), no final dos anos 80;",
+            "A internet pública de alta velocidade, em 1995."
+          ]
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Esta nova vivência a que estamos sujeitos acarreta perigos (atividades criminosas altamente sofisticadas na internet – o cibercrime) mas também inúmeras vantagens (produção de novos conhecimentos e de dispositivos de processamento, tratamento, armazenamento e comunicação da informação). A nova realidade em que vivemos deve-se em grande parte às descobertas científicas e às novas aquisições tecnológicas que alteraram por completo a nossa vida e a das nossas instituições."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Novas funções podem ser realizadas a partir de casa, tais como o trabalho, as compras, a assistência à saúde, o entretenimento, a educação, o acesso a serviços públicos, etc. Surgiram novas formas de relacionamento resultantes da possibilidade de, à distância, podermos conversar em tempo real com outra pessoa e ver a sua imagem. O dinheiro eletrónico cada vez mais substitui o papel-moeda. A moeda deixa de ter existência física, existindo como informação digital, na nova economia global. Os bancos, as empresas, os gestores de fundos e os investidores podem, a título pessoal, transferir grandes somas de capitais, bastando para isso carregar num botão e alterar a economia de um país ou de uma região."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "National Geographic, “O Estado do Planeta” – edição especial, 2010, p. 78",
+          "texto": "No final da década de 70, os primeiros computadores pessoais foram apresentados como instrumentos de trabalho e de lazer intelectual. Não há dúvida de que cumpriram o desígnio. O que marca realmente a era digital é a comunicação e a comunidade que ela gera. Graças ao aperfeiçoamento tecnológico, à descida dos preços e à expansão da infraestrutura, a Internet está a tornar-se realmente global. E graças aos portáteis e aos telemóveis com acesso à Web, a ligação permanente à rede é uma perspetiva cada vez mais próxima. A remoção das barreiras ao acesso permanece o maior desafio na construção de um mundo verdadeiramente interligado."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Globalização e aspetos socioculturais"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Embora os aspetos económicos, financeiros e ideológicos predominem na interdependência cada vez mais generalizada dos povos e países, os aspetos socioculturais da globalização transformaram a face do mundo. Basta pensar na universalização e acesso ao conhecimento, como se transformou o nosso modo de vida através do acesso a outros modos de ser e de estar, a consciencialização das questões locais, regionais, nacionais ou mundiais que são problema comum da humanidade."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Jornal Público (citando L’Express)",
+          "texto": "A poucas semanas da Cimeira Mundial da Alimentação das Nações Unidas [organizada pela FAO], que irá decorrer em Roma, e que pretende encontrar fórmulas para erradicar a fome do planeta, há quem pense noutros aspetos da coisa: a uniformização do que comemos. Aliás, há quem diga que a revolução alimentar está aí e chama-se world food. Ou se preferir está em marcha uma macdonalização do planeta que equivale à mundialização da produção (as matérias-primas são transformadas, acondicionadas e distribuídas da mesma forma pelos cinco continentes), dos comportamentos (os terráqueos comem as mesmas coisas, da mesma maneira) e do gosto (há uma uniformização das papilas gustativas, o que poderá acabar com os gastrónomos). Complicado? A última revista L’Express explica. Come-se pizza em Calcutá e bebe-se Coca-Cola na Guiné e, no Ocidente, cada vez é mais a hora da apropriação das tradições alimentares dos outros países. A L’Express escreve que já existem, pelo menos, oito comidas e bebidas universais: o saudável sushi (os nipónicos frutos do mar em estado cru), os couscous (a sêmola cozinhada vinda do Norte de África), os patés (trazidos da China por Marco Pólo), o hambúrguer (cujas primeiras cadeias de fast food aparecem nos EUA nos anos 20), a Coca-Cola (a soda “medicinal” que se tornou um símbolo do século XXI), a pizza (o napolitano disco de massa com tomate que os EUA tornaram famoso), o chili com carne (o feijão picante da América Latina que os jovens exportaram pelo mundo) e o café (a bebida dos homens de oração da Arábia do Sul). Sobrarão, no futuro, os pezinhos de coentrada?"
+        }
+      ]
+    },
+    {
+      "ordem": 4,
+      "titulo": "Radiografia do Mundo",
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O grau de desenvolvimento dos países é muito desigual. Fala-se de países desenvolvidos que geram riqueza (com PIB e IDH elevados) e de países em desenvolvimento com diferentes graus de pobreza. Todos lutam pelo aumento da sua riqueza e da qualidade de vida num processo de globalização cujos atores são:"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "Empresas multinacionais: empresas que, tendo a sua sede num país, atuam economicamente em diversos outros países. Instalam filias em busca de mercado consumidor, energia, matéria-prima e mão de obra baratas. Os lucros obtidos são enviados para o país sede e contribuem para a cumulação da riqueza no país de origem;",
+            "Estados industrializados;",
+            "FMI (Fundo Monetário Internacional): zela pela estabilidade económica mundial e apoia os países no equilíbrio das contas;",
+            "Banco Mundial: concede empréstimos a países em desenvolvimento para investir em projetos de crescimento económico sustentáveis, equitativos e estáveis;",
+            "OMC (Organização Mundial do Comércio): regulamenta, implementa e supervisiona acordos comerciais internacionais;",
+            "Organizações regionais: trabalham para deter os protecionismos nacionais;",
+            "Organizações não governamentais: lutam por ideais de equilíbrio e de proteção."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Países mais cobiçados por investidores e multinacionais"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "1. China – é o país preferido pelas empresas para investimentos – o crescimento vigoroso do país, a força de seu mercado interno e sua crescente abertura para os mercados mundiais são os mais atrativos elencados pelos executivos.",
+            "2. Índia – entre as 10 maiores economias do mundo, chama a atenção pela agricultura e pela produção manufatureira, a terceira maior da Ásia.",
+            "3. Brasil – as matérias-primas e o forte mercado doméstico brasileiros são os maiores atrativos.",
+            "4. EUA – abatidos pela crise, caem no ranking dos preferidos com a perda de investidores, que migraram boas partes de seus recursos para as economias em expansão.",
+            "5. Rússia – o país atrai a atenção dos investidores pelo setor manufatureiro em expansão e pela produção de petróleo em larga escala.",
+            "6. México – é o segundo país latino-americano entre os 10 mais atraentes.",
+            "7. Reino Unido – a solidez dos bancos britânicos e a maturidade de setores como a indústria ainda atraem a atenção dos investidores.",
+            "8. Vietname – é o oitavo país na lista de prioridades dos investidores devido a uma mão de obra barata e eficiente.",
+            "9. Indonésia – entre os 10 primeiros mostra a importância da Ásia.",
+            "10. Alemanha – maior economia da UE, é a 10ª na lista dos preferidos devido à importância dos seus bancos e das suas multinacionais de diversos setores, como o automobilístico e de telecomunicações."
+          ]
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Segundo a OIKOS (Organização para a Cooperação e Desenvolvimento) 15% da população mundial vive nos países ricos e 20% consome 80% dos recursos do planeta Terra. Compreende-se assim que, num mundo de grandes diferenças é difícil atingir o equilíbrio e distribuir a riqueza de forma mais equitativa. Será um dos desafios do século XXI."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "O clube dos milionários"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "As economias emergentes estão a ganhar peso no ranking dos milionários. O Brasil, a Rússia, a Índia e a China, conhecidos pela sigla BRIC, beneficiam das mais elevadas taxas de crescimento. Na Índia, as transações em bolsa potenciaram o crescimento (23%); na China, a rápida industrialização foi responsável (20%); no Brasil, as exportações de etanol alimentaram mais fortunas (19%); e, na Rússia, a exploração de gás e petróleo criou novos milionários (14%). Estes países juntaram-se aos suspeitos do costume: Emirados Árabes Unidos, Suíça e Singapura."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 7. O clube dos milionários, National Geographic Portugal, janeiro 2009."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 8. Como os mercados veem o Mundo, segundo o PIB de 2005 (World Bank 2009)."
+        }
+      ]
+    },
+    {
+      "ordem": 5,
+      "titulo": "Distribuição desigual dos recursos e de consumos",
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A maior parte dos países em desenvolvimento concentra a produção de matérias-primas essenciais à indústria moderna, o que resulta em dependência e problemas de abastecimento nos países mais desenvolvidos."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O consumo de energia tem crescido no Mundo e observam-se diferenças entre os países em desenvolvimento e os países desenvolvidos."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Nos países em desenvolvimento"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "O aumento do consumo de energia tem crescido a um ritmo bastante acentuado. No entanto, em termos gerais, é muito inferior ao dos países industrializados;",
+            "Atualmente, recorrem tendencialmente mais ao carvão e a certas energias renováveis (nomeadamente a biomassa) e menos ao petróleo, ao gás e à energia nuclear. A energia hidroelétrica tem tendência a desempenhar um papel mais importante."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Nos países desenvolvidos"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "Consumo de energia tem vindo a estabilizar;",
+            "A fonte de energia mais utilizada é o petróleo, o que provoca uma dependência energética dos países que não possuem grandes quantidades deste combustível fóssil, como é o caso de Portugal;",
+            "O carvão é outro combustível fóssil com grande utilização mundial com um consumo muito elevado;",
+            "A energia nuclear é utilizada em muitos países;",
+            "O recurso à utilização de energias limpas é de realçar, principalmente na última década, mas ainda representa uma parte muito reduzida da produção de energia."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 9. O petróleo no Mundo. (Fonte: ANP and BP Statistical Review of World Energy, 2011) — Maiores produtores de petróleo em 2010 e Maiores reservas provadas de petróleo em 2010."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Mais riqueza, mais consumos, mais resíduos"
+        },
+        {
+          "tipo": "citacao",
+          "autor": "National Geographic Portugal, O Estado do Planeta, Edição Especial 2007",
+          "texto": "Todos temos necessidade de alimentos, de abrigo e de vestuário. Os modos específicos como satisfazemos essas necessidades são um reflexo da nossa cultura, dos climas e dos ecossistemas em que vivemos. Porém, nenhum fator pesa mais do que a nossa riqueza. Com maiores rendimentos, há mais consumo, logo há mais resíduos. Os EUA são líderes mundiais na produção de lixo. Cada habitante gera dois quilos de lixo por dia, ao passo que os japoneses produzem pouco mais de um quilo. Ao longo da vida, os americanos produzem um volume de resíduos com 600 vezes o seu peso na idade adulta."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Petróleo, Gás e Carvão"
+        },
+        {
+          "tipo": "citacao",
+          "autor": "National Geographic Portugal, O Estado do Planeta, Edição Especial 2007",
+          "texto": "Embora as energias nuclear e hídrica tenham uma importância significativa em alguns países, os combustíveis fósseis continuam a ser responsáveis por quase 80% do abastecimento de energia mundial. Prevê-se que a procura de petróleo, gás natural e carvão continue a aumentar, e mais de 70% do acréscimo anual do consumo de energia deverá ser imputável às economias em desenvolvimento."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Situação atual: Países em Desenvolvimento"
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Jornal Público, Dossier Cimeira de Joanesburgo 2002",
+          "texto": "Entre 1,7 e 2 mil milhões de pessoas, especialmente em zonas rurais, não têm acesso a eletricidade. Outros doi mil milhões estão mal fornecidos. Um terço do mundo depende de combustíveis como madeira, estrume e resíduos agrícolas para satisfazer as suas necessidades diárias de aquecimento e confeção dos alimentos. As mil milhões de pessoas mais pobres do Mundo usam, anualmente, apenas 0,2 toneladas de energia, per capita. As mil milhões de pessoas mais ricas usam 25 vezes mais."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 10. Procura de energia mundial (Fonte: ANP and BP Statistical Review of World Energy, 2011) — Consumo per capita (em toneladas)."
+        }
+      ]
+    },
+    {
+      "ordem": 6,
+      "titulo": "Uma aldeia global",
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O que acontece num determinado ponto do globo (a nível social, económico, político, ambiental) pode propagar-se com rapidez a todo o planeta. A fantástica facilidade com que circulam bens, serviços, capitais e pessoas permite-nos falar de uma Era à escala planetária."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Edgar Morin, Os Sete Saberes Necessários à Educação do Futuro (adaptado)",
+          "texto": "O mundo torna-se cada vez mais um todo. Cada parte do mundo faz cada vez mais parte do mundo e o mundo, enquanto um todo, está cada vez mais presente em cada uma das suas partes. Isto verifica-se não só com as nações e os povos, mas também com os indivíduos. Doravante cada indivíduo recebe em si ou consome as informações e as substâncias vindas de todo o universo. Assim, o europeu, por exemplo, acorda todas as manhãs ligando a sua rádio japonesa e dela recebe as informações do mundo: erupções vulcânicas, tremores de terra, golpes de Estado, conferências internacionais chegam até ele enquanto toma o seu chá de Ceilão, da Índia ou da China, se não for um café de moca da Etiópia ou um arábia da América Latina; enfia a sua camisola, as suas cuecas e a sua camisola de algodão do Egito ou da Índia; veste-se com casaco e calças de lã da Austrália, tratada em Manchester. Pode encontrar na sua mesa de inverno os morangos e as cerejas da Argentina e do Chile, os feijões-verdes frescos do Senegal, os abacates ou ananases de África, os melões de Guadalupe. Enquanto o europeu está neste circuito planetário de conforto, um número muito grande de africanos, de asiáticos, de sul-americanos estão num circuito planetário de miséria. Sofrem no seu quotidiano os reveses do mercado mundial que afetam os preços do cacau, do café, do açúcar, matérias-primas que os seus países produzem. Foram expulsos das suas aldeias por sistemas mundializados provindos do Ocidente, nomeadamente pelos avanços da monocultura industrial; camponeses autossuficientes tornaram-se suburbanos à procura de um salário; as suas necessidades exprimem-se doravante em termos monetários. Aspiram à vida de bem-estar com a qual fazem sonhar as publicidades e os filmes do Ocidente. Utilizam louça de alumínio ou de plástico, bebem cerveja ou Coca-Cola. Deitam-se sobre placas restauradas de espuma de poliestireno e trazem t-shirts estampadas à americana. Dançam ao som de músicas sincréticas em que os ritmos da sua tradição entram numa orquestração vinda da América. Assim, para o melhor e para o pior, cada homem, rico ou pobre, do Sul ou do Norte, do Leste ou do Oeste, traz consigo, sem o saber, o planeta inteiro."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "É frequente ouvirmos falar, de um movo quase banalizado e por vezes sem distinção, de mundialização e de globalização. O primeiro termo, mundialização, de uso mais frequente na literatura francófona, traduz a ideia da instantaneidade das gigantescas transferências de capitais entre praças financeiras através das modernas tecnologias (informática, satélites, internet). O segundo termo, globalização, mais utilizado por autores anglo-saxónicos – sobretudo a partir dos anos 60/70 com a vulgarização da expressão Aldeia Global criada pelo pensador Herbert Marshall McLuhan, para designar o sistema global de comunidades então em expansão – surge como o aperfeiçoamento da intensidade daqueles fluxos de produção e de informação e o encurtamento ou retração das distâncias-tempo."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Anthony Giddens, Sociologia",
+          "texto": "Da próxima vez que entrar num supermercado, preste atenção à vasta gama de produtos ao seu dispor. A diversidade de vens de que dispomos no Ocidente, e que se encontram ao alcance de quem tiver dinheiro para os comprar, está dependente de uma rede económica surpreendentemente complexa que se estende pelo mundo inteiro. Os produtos que verá expostos terão sido feitos em centenas de países diferentes… Todos eles têm de ser transportados regularmente pelo mundo inteiro, sendo necessário constantes trocas de informação para coordenar milhões de transações diárias. Só muito recentemente é que podemos falar de formas de associação social que abrangem o mundo inteiro… O mundo tornou-se um único sistema social, consequência dos crescentes laços de interdependência que hoje em dia afetam praticamente toda a gente. O sistema global não é apenas um espaço físico dentro do qual determinadas sociedades… evoluem e mudam. Os laços económicos, sociais e políticos que atravessam as fronteiras entre países condicionam de forma decisiva o destino daqueles que vivem nelas. Globalização é a designação corrente dada a esta crescente interdependência entre sociedades do mundo. Hoje em dia, já nenhuma sociedade humana vive em total isolamento das outras, e mesmo nos países ricos toda a gente está dependente de bens importados no estrangeiro. (…) Os processos de globalização trouxeram inúmeros benefícios para muita gente das sociedades industrializadas: uma maior variedade de bens de consumo e produtos alimentares do que alguma vez existira. Ao mesmo tempo, o facto de toda a gente estar envolvida num mundo cada vez mais abrangente ajudou a criar alguns dos mais sérios problemas que enfrentamos hoje em dia… tal como lidar com a degradação ambiental ou impedir guerras militares em larga escala, são necessariamente uma preocupação mundial."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Glocalizar: da necessidade de harmonizar o local com o global"
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 11. Um bom exemplo de globalização. Anúncio da Coca-Cola em árabe."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "De um modo geral, a globalização é um processo económico e social que abrange ou abrangerá todos os países e pessoas. O mundo como que se “contrai”, e daí a impressão de que estamos a viver numa Aldeia Global. Através deste processo, as pessoas, as empresas e os governos, trocam e partilham ideias e culturas e realizam transações financeiras e comerciais, constituindo progressivamente o que se pode considerar um modo de viver e de pensar com características globais, e uma rede de conexões reais e virtuais que deixam as distâncias cada vez mais curtas. Sem uma definição que se possa dizer universalmente aceite, a globalização é vista como um fenómeno complexo, em que se interligam aspetos políticos, económicos, sociais, jurídicos, religiosos, culturais e científicos, que traduzem a necessidade de melhor entender as grandes transformações que estão a chegar e cujos efeitos afetarão as sociedades humanas a todos os níveis."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O aspeto mais visível da globalização expressa-se nas mudanças económicas possibilitadas pelas inovações tecnológicas, mas a transformação dos aspetos socioculturais é também evidente. A Aldeia Global tem exposto as tendências de confronto ou de harmonização do local com o global:"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "A indústria das telecomunicações está sob o domínio de algumas empresas mundiais que exercem o seu controlo nos campos mais lucrativos desta indústria;",
+            "A mobilidade de bens e pessoas é maior, mas há uma desigual distribuição dos transportes, o que faz com que certas regiões sejam privilegiadas e outras sejam marginalizadas, em função de imperativos de rentabilidade das empresas do setor dos transportes;",
+            "A tendência para a diminuição do número de línguas, a que acresce também a cada vez maior tendência dos seres humanos para a diglossia, isto é, para o uso, na vida local e do dia a dia, da língua vernacular e sobretudo do inglês para as atividades de maior prestígio ou reconhecimento;",
+            "A desigual repartição dos recursos naturais e da distribuição da população (fertilidade cada vez mais baixa nos países ricos e cada vez maior nos países mais pobres), o que, perante um cenário de crescimento demográfico, torna a produção alimentar e o consumo de água, desafios da maior importância;",
+            "A ascensão do turismo, a primeira indústria nacional para muito países e, em simultâneo, a manifestação de profundas desigualdades em que assenta a sua internacionalização, nomeadamente uma generalizada degradação das condições de trabalho e um brutal aumento das desigualdades;",
+            "O crescimento do comércio internacional, que prossegue à custa de profundos e muito graves desequilíbrios económicos, sociais e também ecológicos, de que são exemplo a urbanização galopante e a poluição industrial e agrícola;",
+            "A crescente polarização do mercado planetário em três blocos regionais (União Europeia, NAFTA – Acordo de Comércio Livre da América do Norte, e países da Ásia Oriental) onde, muitas vezes, longe do espontâneo funcionamento do mercado, as iniciativas económicas resultam do jogo de interesses de instituições internacionais apoiadas por governos e grupos privados multinacionais;",
+            "O aumento do fosso entre ricos e pobres, com cada vez menor acesso efetivo, por parte dos mais desfavorecidos, à água, à alimentação, ao alojamento e ao ensino, e com cada vez maior exclusão social."
+          ]
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Estes são alguns dos efeitos nefastos da globalização, nascida da hegemonia das grandes potências e das grandes empresas, que nos chamam a atenção para a necessidade de articular o local com o global. Um novo termo emerge para caracterizar tal necessidade: a glocalização."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Telecomunicações"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Comunicação designa toda a troca de informação entre indivíduos através do comportamento ou de um código comum, incluindo a fala e a escrita. Desde sempre o Homem comunicou, mas foi essencialmente a partir do século XIX que se intensificaram as telecomunicações."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Telecomunicações",
+          "definicao": "São todas as transmissões, emissões ou receções de sinais, imagens, sons ou mensagens por fio, via elétrica, radioelétrica ou eletrónica (rádio, radar, televisão, telefone, …)."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Nos nossos dias, as telecomunicações fazem chegar, a baixo preço e quase instantaneamente, de um lugar ao outro do planeta, uma massa prodigiosa de informação apoiada na informática, na palavra, em imagens, sinais, numeração ou escrita, com base em ferramentas que permitem os fluxos de informação e influenciam, condicionam e comandam a economia mundial – as Tecnologias de Informação."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Tecnologias de Informação",
+          "definicao": "Conjunto de atividades e soluções com recursos de computação com o intuito de armazenar, partilhar e usar a informação."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A aceleração das Tecnologias de Informação, com a utilização de raios laser, fibras óticas e satélites artificiais, juntamente com a transmissão de dados, permitiu uma rede mundial invisível, pela convergência entre a informática e as telecomunicações. Estas duas tecnologias que há alguns anos se consideravam independentes foram-se associando e deram origem à telemática. Cada vez se torna mais corrente o uso da internet, de videoconferências, caixas multibanco e telemóveis."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Telemática",
+          "definicao": "É o conjunto de serviços informáticos fornecidos através de uma rede de telecomunicações."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A massificação da informática e a internet vieram permitir o processamento e a transmissão de dados em tempo real e o desenvolvimento de produtos na área dos audiovisuais, contribuindo para a criação de uma rede mundial de comunicações e de novos negócios na área económica. Na verdade, qualquer pessoa ou empresa pode estabelecer comunicação com outras pessoas, em qualquer parte do planeta, e criar um negócio localizado na internet, vendendo produtos ou bens a milhares de consumidores dispersos pelo mundo, bastando para o efeito ter um computador com ligação à internet."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A internet é um dos pilares do processo de globalização. Permite ligar mercados e sociedades com um clique. Ter acesso à internet é um novo parâmetro para distinguir ricos e pobres. O número de fornecedores multiplicou-se por seis desde 1995, mas o acesso é desigual. (Altas Universal Expresso, 2005)."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A característica transnacional da internet coloca aos governos dificuldades na sua regulação e na prevenção e punição da sua utilização para fins ilícitos e criminais, como as vendas ilegais de medicamentos, por exemplo. A dificuldade de controlo deste meio de comunicação tem sido compensada por uma maior cooperação a nível da criação de normas internacionais, e pela responsabilização por parte dos utilizadores e operadores na promoção de códigos de conduta, por exemplo em matéria de proteção de direitos de autor, cujas obras são colocadas em rede."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O acesso às novas tecnologias de informação e comunicação ainda não é universal, já que largas camadas da população dos países mais pobres estão delas excluídas e muitas pessoas dos países mais ricos, que dominam a sociedade da informação, não possuem o conhecimento necessário para as utilizar. A existência destas desigualdades mostra que, em rigor, a informação não está globalizada, embora se possa classificar como global, por atingir uma dimensão mundial."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Generalização da informação"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A rádio é maciçamente utilizada e a televisão tem um significativo papel cultural e económico, sendo, atualmente, o meio que mais contribui para uniformizar os gostos das populações e modificar ou criar hábitos de consumo."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O trabalho, a saúde, o ensino, o comércio, a produção e a informação serão, nas próximas décadas, crescentemente suportado pelas telecomunicações."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 12. Jornais no Mundo em 2011 (Jornais publicados por 1000 indivíduos; Circulação dos jornais mais significativos)."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Toda esta informação abundante apoia-se em grandes agências de imprensa e em bancos de dados. A sua transmissão é assegurada pelos meios de comunicação social – os media, cada vez mais rápidos graças aos satélites de telecomunicações e à telemática. A imprensa escrita diária ou semanal, de cariz informativo, desportivo, económico, social, ou outro, tornou-se um meio cada vez mais utilizado, transformando-se num indicador de desenvolvimento e, simultaneamente, num meio de alfabetização a nível mundial."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Transportes – um novo sentido de distância"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Até à Revolução Industrial do Séc. XVIII, os meios de transporte foram evoluindo de forma lenta. No período que se seguiu, com a aplicação da máquina a vapor aos transportes, o desenvolvimento foi muito intenso. Os transportes ferroviário e marítimo permitiram levar rapidamente, e a menores custos, as matérias-primas a longas distâncias. Mais tarde, com a aplicação do motor de explosão e a eletricidade, a evolução dos transportes foi ainda mais intensa e a vulgarização de meios como o avião e o automóvel, aliados a progressos nas acessibilidades, determinaram a redução das distâncias, tanto em distância-tempo como em distância-custo. Essas mudanças alargadas a uma escala até em então nunca vista, foram importantes na vida de empresas e de todas as pessoas."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Acessibilidade",
+          "definicao": "Conjunto de características de um serviço, equipamento ou edifício que permitem o acesso a todas as pessoas; ou seja, em termos de transporte, quantas mais vias de comunicação convergirem nesse lugar, maior a sua acessibilidade."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Distância-tempo",
+          "definicao": "É o tempo necessário para percorrer uma certa distância desde a origem até ao local de destino, utilizando um determinado meio de transporte."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Distância-custo",
+          "definicao": "É o custo necessário para uma deslocação, utilizando um determinado meio de transporte."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Os transportes desempenham um papel fundamental no desenvolvimento dos países e das regiões, apresentando um conjunto de funções:"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "Geográfica: possibilitam uma relação entre o ser humano e o espaço;",
+            "Política: permite o controlo de todo o território e a ligação a todos os pontos do país;",
+            "Económica: impulsiona a difusão dos mercados e das atividades económicas, pela ligação entre os lugares de produção ou extração e os pontos de consumo;",
+            "Social: permite a mobilidade populacional, aproxima os diferentes povos e contribui para uma difusão cultural."
+          ]
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Para que os transportes cumpram estas funções necessitam de ter uma eficiência que está muito dependente do fluxo entre os locais de produção. A melhoria das redes de transporte só é possível com a conjugação de vários fatores:"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "As infraestruras, ou seja, o suporte físico como aeroportos, portos, vias-férreas ou estradas;",
+            "Os regulamentos jurídicos como licenças, sinais de trânsito, tarifas (portagens) e a concessão de novas linhas;",
+            "A segurança, a rapidez e a comodidade."
+          ]
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Estes fatores contribuem para o aumento da velocidade e da capacidade dos transportes, levando à redução da distância-tempo e da distância-custo. Assim, quanto maior for a densidade das redes de transporte maior será a acessibilidade, situação que é mais típica dos países desenvolvidos e das grandes metrópoles mundiais, onde as redes são muito densas, quase contínuas e coerentes. Nos países menos desenvolvidos as redes de transporte são pouco densas, muito dispersas e mesmo descontínuas (com interrupções no traçado)."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 13. O encurtamento da Terra, segundo David Harvey (adaptado); Quilómetros percorridos em 12 horas por diferentes modos de transporte (adaptado de Grande Atlas do Mundo, Público/Planeta Agostini)."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Geoffrey Blainey, Uma Breve História do Século XX, pp. 333-334",
+          "texto": "Na tradicional vida rural, poucos viajavam para longe de casa. Mesmo em 1939, provavelmente metade dos habitantes do Mundo não tinha viajado mais de duzentos quilómetros para longe da terra natal. Mesmo na Europa, onde os caminhos de ferro impulsionaram o turismo, muitos adultos nunca tinham visitado um país estrangeiro, e dezenas de milhões nunca tinham visto o mar, enquanto muitos outros apenas o tinham visto em excursões de um dia. A maioria das famílias europeias não possuía um automóvel e mesmo as que o tinham receavam fazer viagens longas até nações vizinhas. A aviação começaria a promover as viagens ao estrangeiro numa escala maciça, mas inicialmente apenas os mais abastados podiam pagar o bilhete. Quando a Pan American Airways inaugurou o primeiro voo comercial transatlântico, em junho de 1939, foi usado um hidroavião de quatro motores com lugar para apenas 22 passageiros. Aterrando com estrépito no porto dos Açores para se reabastecer, e tornando a aterrar nas águas de Lisboa, onde os passageiros foram dormir a terra, o hidroavião prosseguiu a sua viagem para Marselha na manhã seguinte. Considerava-se arriscado viajar durante a noite, e era impensável que, uma geração depois, o turismo internacional viesse a tornar-se uma das maiores indústrias mundiais."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Turismo"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O turismo compreende as atividades de viagens e as estadas de recreio e de lazer. Os serviços de turismo podem ser incluídos no setor terciário, como as agências de viagens, a hotelaria e a restauração."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Até meados do século XX, o turismo estava relacionado com as classes privilegiadas. O turismo entrou em plena expansão desde os anos 60, principalmente nos países desenvolvidos e, hoje em dia é, mesmo, um fenómeno de massas. O facto ficou a dever-se à evolução dos transportes e à evolução social (elevação do nível de vida, diminuição do horário de trabalho, aumento e repartição do período de férias, existência de subsídio de férias, …)."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Para além da componente económica, o turismo possui também uma dimensão cultural, uma vez que promove a abertura aos outros e fomenta o interesse por realidades culturais diversas, favorecendo a capacidade de compreensão e aceitação das diferenças e aproximando povos e culturas."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Multiplicam-se as viagens e o mundo torna-se mais pequeno"
+        },
+        {
+          "tipo": "citacao",
+          "autor": "National Geographic Portugal, O Estado do Planeta, Edição Especial 2007 (adaptado)",
+          "texto": "Os novos hábitos de viagem em trabalho, férias no estrangeiro e os movimentos de migração económica estão a mudar a face das sociedades e os nossos conceitos de distância, diferença e exotismo. Uma viagem pode abrir o espírito a novas culturas, ideias e realidade. Contribui também para dar forma à globalização, apoiando o desenvolvimento económico dos países anfitriões. As viagens de lazer representam 50% do total das deslocações internacionais. As viagens para tratamento médico, jornadas culturais e peregrinações religiosas têm um peso crescente no segmento das deslocações sem caráter profissional, e o tráfego de trabalhadores emigrados de regresso a casa constitui uma parcela substancial das chegadas internacionais nas suas terras de origem. Os países europeus atraem turistas de países vizinhos ou longínquos. O movimento com destino à China regista um crescimento extraordinário. E a razão da prosperidade da indústria turística saudita é muito distinta: a religião."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 14. Evolução do número de turistas internacionais por regiões (1950-2018)."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O continente europeu é considerado o maior centro turístico mundial. Os maiores fluxos coincidem com a costa do Mediterrâneo, da Espanha à Grécia, assim como inúmeras ilhas. As principais cidades europeias, como Paris, Londres, Veneza, etc., também recebem fluxos importantes de turistas. As regiões alpinas de Itália, França, Alemanha, Suíça e Áustria são também, juntamente com Andorra, alguns dos sítios mais procurados nas férias de inverno."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Turista",
+          "definicao": "Segundo a Organização Mundial do Turismo (OMT), turista é o visitante que permanece num país diferentes do seu, durante pelo menos 24 horas, por motivos que podem ser considerados de lazer (férias, saúde, desporto, religião, etc.)."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O norte de África, na costa do Mediterrâneo, é um polo atrativo importante. Marrocos, Tunísia e Egito são alguns dos países muito procurados por turistas europeus. Outra área recetora de grandes massas turísticas é a América do Norte. A Florida e a Califórnia e áreas como Las Vegas ou a Disneyworld, são polos atrativos mundiais. O quarto foco centra-se no Sudoeste Asiático: Tailândia, Malásia, Singapura, Taiwan, Hong Kong, Indonésia e os arquipélagos do Pacífico são destinos turísticos cada vez mais escolhidos por europeus e norte-americanos."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Migrações"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Migração, movimento e mobilidade da população são termos que designam deslocação de pessoas."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Migração",
+          "definicao": "Movimento de pessoas, grupos ou povos de um lugar para outro."
+        },
+        {
+          "tipo": "conceito",
+          "termo": "Mobilidade da população",
+          "definicao": "Mudança de área geográfica."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "As migrações referem-se a deslocações de população com um caráter de permanência definitivo ou longo, com mudança de residência. Muitas vezes a população desloca-se dentro do mesmo país e de forma definitiva – é o caso do êxodo rural, que leva as pessoas do campo para a cidade."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A mobilidade da população exprime uma mudança de posição geográfica, geralmente de ordem social (mudança de casa), profissional (professores, médicos, …) ou política (refugiados)."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "As migrações internacionais têm efeitos económicos consideráveis, visto que uma parte importante da poupança dos migrantes é transferida para os países de origem. Segundo o FNUP (Fundo das Nações Unidas para a População), nove décimos dos fluxos migratórios são realizados por razões económicas e só um décimo em consequência de conflitos armados."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Atlas das Relações Internacionais, Plátano Edições Técnicas, 1999",
+          "texto": "A avaliação quantitativa das migrações internacionais permanece ainda hoje delicada. A dificuldade provém da própria natureza do fenómeno estudado: são homens que se deslocam. A sua avaliação depende das estatísticas dos países de partida (inexistentes ou pouco fiáveis nos países pouco desenvolvidos) e das dos países de chegada. Por outro lado, o fenómeno dos clandestinos é por natureza impossível de quantificar com precisão. Finalmente, a separação entre as verdadeiras migrações e as outras deslocações da população (turismo e outras deslocações temporárias) é frequentemente difícil de fazer. A mundialização da economia encorajou um outro tipo de migrações económicas, as das elites, dos especialistas dispondo de uma competência particular rara em certo domínio (científico, financeiro, artístico, desportivo, …). Pode citar-se o caso do pessoal das firmas multinacionais, chamado a deslocar-se de acordo com as estratégias da sua empresa, ou ainda o fenómeno do brain drain (ou “fuga de cérebros”)."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Nas sociedades contemporâneas, a maior parte dos movimentos migratórios tem na sua origem motivações económicas, caracterizando-se pela saída da população dos países mais pobres em direção aos países mais desenvolvidos, à procura de melhores condições de vida. Os EUA, o Canadá, a Europa Ocidental e a Austrália são as regiões que mais imigrantes têm acolhido. Mais recentemente, tem-se verificado um fluxo migratório de trabalhadores qualificados, provenientes de países desenvolvidos, onde o emprego tem crescido a um baixo ritmo, para países cujas economias têm registado elevadas taxas de crescimento, como os países do Golfo Pérsico (por exemplo, a Arábia Saudita) ou Angola."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Línguas"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A mobilidade populacional a nível mundial misturou, ao longo dos tempos, línguas, etnias e religiões, o que fez desenvolver um princípio unificador – a língua. Assim, cada país tem uma língua oficial, mesmo que existam vários dialetos (variantes regionais de uma língua)."
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 15. População falante das principais línguas, em 2021. (Nota: 1 O Árabe não é considerado uma língua nativa.)"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A língua é um determinante humano muito forte, pois é o elemento fundamental de comunicação e de união entre as populações de um determinado local, região ou país."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Independentemente da língua falada e escrita numa região, o Mundo à escala internacional, por imposição de relações económicas, de comunicação e turísticas, utiliza vulgarmente as línguas mais faladas, como é o caso do inglês."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Vozes em risco"
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Atlas da Globalização: Le Monde Diplomatic, 2004",
+          "texto": "De 14 em 14 dias, morre uma língua. Metade das 7000 línguas faladas na Terra poderá desaparecer no próximo século, à medida que as comunidades abandonam as línguas nativas em favor do inglês, do mandarim ou do espanhol. 78% da população fala as 85 maiores línguas, enquanto as 3500 línguas mais pequenas partilham entre si uns escassos 8,25 milhões de falantes. Numa era globalizada, as línguas dominantes da comunicação e do comércio saltam as fronteiras geopolíticas e as barreiras geográficas, empurrando as línguas mais pequenas para a extinção. Durante o próximo século, segundo os linguistas, cerca de metade das línguas faladas no planeta poderá desaparecer. Mais de mil estão classificadas como em perigo gravíssimo ou grave de extinção. Nas aldeias tribais, os progenitores costumam frequentemente incentivar os seus filhos a abandonar a língua isolada dos antepassados, trocando-a por línguas que lhes permitem nível mais elevados de formação e sucesso."
+        }
+      ]
+    },
+    {
+      "ordem": 7,
+      "titulo": "O sentido da Globalização Perspetivas",
+      "blocos": [
+        {
+          "tipo": "subtitulo",
+          "conteudo": "A diversidade de perspetivas"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "As perspetivas sobre a globalização são muito extremadas. Segundo os céticos, não estamos a assistir a um verdadeiro processo de globalização, mas ao surgimento de blocos regionais de interesses, como são o caso da União Europeia, América do Norte e Ásia-Pacífico, que privilegiam as trocas comerciais no seu interior. Nesta perspetiva, os governos nacionais possuem ainda um papel fundamental, nomeadamente o de regulador das trocas."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "No campo oposto, os hiperglobalizadores defendem que a globalização se aprofundará, passando por cima das fronteiras nacionais, edificando uma nova ordem mundial. Neste sentido, os países deixam de controlar as suas economias devido ao poderoso fluxo do comércio mundial e à atividade de novas instituições regionais e internacionais, como a União Europeia, o Banco Mundial, o Fundo Monetário Internacional e a Organização Mundial do Comércio."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Noutro campo, os transformacionalistas adotam uma posição intermédia concebendo a globalização como um processo dinâmico, onde ocorrem mudanças fundamentais que estão a alterar as sociedades contemporâneas. A ordem mundial está em transformação, sem prejuízo de se manterem vários padrões tradicionalmente os governos locais, que ainda conservariam algum do seu poder."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Jean-François Revel, A Obsessão Antiamericana, p. 134",
+          "texto": "A ideia de que uma cultura preserva a sua identidade erguendo barreiras contra as influências estrangeiras é uma ilusão estafada que sempre resultou ao contrário do pretendido. Não se pode ser diferente sozinho. É a livre circulação das obraamerics e dos talentos que permite a perpetuação das culturas pelo ato de renovação. O isolamento apenas engendra a esterilidade, como se demonstra pelo velho paralelismo entre Esparta e Atenas. Foi Atenas, cidade aberta, que se afirmou como centro prolífico de criação no domínio das artes e das ciências, da filosofia e da matemática, das ciências políticas e da história. Esparta, ao defender ciosamente a sua “excecionalidade”, conseguiu a proeza de ser a única cidade grega que não produziu nenhum poeta, nenhum orador, nenhum pensador, nenhum arquiteto. A diferença pela qual se afirmou foi o vazio."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Alain Touraine, “La globalización como ideologia”, in El Pais, 16 de setembro de 1996",
+          "texto": "Sem dúvida, hoje somos dominados por uma ideologia neoliberal, cujo princípio fundamental é o de afirmar que a liberalização económica e a supressão de formas obsoletas e degradadas de intervenção do Estado são suficientes para garantir o nosso desenvolvimento. Isto significa que a economia deve ser regulada apenas por si, pelos bancos, escritórios de advocacia, pelas agências de notação financeira e nas reuniões dos chefes de estados mais ricos e dos governadores dos bancos centrais. Essa ideologia inventou um conceito: a globalização. Trata-se de uma construção ideológica e não da descrição de um novo ambiente económico. Constatar o aumento das trocas mundiais, o papel das novas tecnologias e multipolarização do sistema de produção é uma coisa; dizer que constitui um sistema global autorregulado e, portanto, que a economia escapa e deve escapar a controlos políticos é outra muito diferente. Substitui-se uma descrição exata por uma interpretação errada."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Globalização: uma transformação multidimensional"
+        },
+        {
+          "tipo": "figura",
+          "legenda": "Figura 16. O Mundo e o dinheiro."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A globalização trouxe inúmeras vantagens ao Homem e alterou profundamente o nosso modo de viver. O aparente sucesso do sistema livre do comércio internacional, a movimentação rápida de capitais e a especulação financeira têm consequências. As grandes multinacionais deslocalizam as suas empresas para os países onde a mão é muito mais barata e os trabalhadores não têm condições dignas de trabalho, gerando o desemprego nos países onde estavam localizadas, na mira de obter lucros muito superiores. Eis o elogio irónico da perspetiva economicista:"
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Paul La Fargue, O Direito à Preguiça",
+          "texto": "Creio no Capital, que governa a matéria e o espírito. Crio no Juro, seu filho legítimo, e no Crédito, o Espírito Santo, que procede dele e é adorado conjuntamente. Creio no ouro e na prata… que por serem demasiado pesados, depois de terem circulado por toda a Terra, desceram às caves do Banco para ressuscitar em forma de Papel-Moeda. Creio no Rendimento a cinco por centro, a quatro e a três, e na Cotação autêntica dos valores. Creio no Grande Livro da Dívida Pública, que põe o Capital a coberto dos crimes do comércio, da indústria e da usura. Creio na Propriedade Privada, fruto do trabalho dos outros, e na sua duração até ao fim dos séculos. Creio na necessidade da miséria, provedora de assalariados e mãe do excesso de trabalho. Creio na eternidade do Salário, que livra o trabalhador das inquietações da propriedade. Creio no prolongamento da jornada de trabalho e na Redução dos Salários, como também na falsificação dos produtos. Creio no dogma sagrado de Comprar Barato e Vender Caro, e também creio nos princípios eternos da nossa santíssima Igreja, a Economia Política Oficial."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A globalização económica e capitalista parece não ser acompanhada por uma globalização dos direitos humanos e da melhoria das condições de vida de todos os povos. O mundo tornou-se num enorme mercado, e os homens são vistos ou como meios ou como consumidores. A globalização económica provocou graves desigualdades nas sociedades e entre países. Como resposta, têm surgido várias organizações não governamentais que realizam encontros e manifestações a nível mundial, consolidando a pouco e pouco um grande movimento crítico da globalização."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "As posições sobre a defesa e a rejeição da globalização acentuam-se. De um lado, a Organização Mundial do Comércio, o Fundo Monetário Internacional, o Banco Mundial, o G8, que regulam a economia a nível global; do outro lado, o Fórum Social Mundial, a Ação Global dos Povos Contra o Livre Comércio e a Organização Não Governamentamental, Globalização Social e Política, Globalizar os Direitos Humanos, que contestam o predomínio dos interesses económicos e financeiros e o esquecimento da cidadania e dos direitos sociais e humanos."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Manuel Castells, Globalização, Estado e Sociedade Civil",
+          "texto": "A globalização é a palavra-chave da transformação estrutural que está a sofrer o nosso mundo. A sofrer é o termo adequado, reconhecendo muito embora o extraordinário desenvolvimento tecnológico e económico que estamos a viver nas sociedades desenvolvidas, porque o processo de mudança se apresenta para a maioria das pessoas como alheio, incontrolável e inevitável. Daí que tenham surgido fortes reações defensivas e movimentos críticos contra o processo de globalização. E uma das críticas refere-se ao desenvolvimento unidimensional da globalização à volta de interesses económicos e capitalistas. Mas, na realidade, a transformação que estamos a viver é multidimensional. E com a globalização da tecnologia e da economia, coloca-se com força crescente a globalização da política e da cultura. A partir de cima, mediante a conexão entre os Estados e a expansão planetária dos meios de comunicação. A partir de baixo, mediante a emergência de vozes críticas e movimentos sociais, que reclamam o controlo social da globalização económica, assim como a globalização dos direitos humanos e exigem a afirmação política do seu respeito universal. Para além da globalização em sentido estrito, assistimos também à globalização da ciência, da tecnologia e da informação; a globalização da comunicação, tanto nos meios de comunicação de massa e multimédia, como nas novas formas de comunicação através da internet; numa dimensão mais sinistra, a globalização do crime organizado tende a penetrar nas instituições governamentais em numerosos países, com efeitos perversos sobre a soberania e a legitimidade política."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Para uns, a globalização é um passo no progresso da melhoria das nossas condições de vida, uma etapa irreversível. Para outros, é apenas o triunfo de um modelo político e económico dominante que quer impor o seu modo de viver e transformar o mundo num mercado dos seus produtos e especulações financeiras."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "As expectativas face à globalização"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A globalização tem mudado o modo como olhamos para o mundo. Estamos mais conscientes de que todos os povos estão ligados entre si e de que as decisões de uns afetam também os outros. Esta imensa rede de interdependências implica que adotemos uma visão mais solidária do mundo e dos seus problemas. Na aldeia global, os problemas também surgem globalizados: a pobreza do nosso vizinho acaba por resultar em diminuição de mercados, imigração ilegal, poluição, doenças contagiosas, insegurança, fanatismo, terrorismo."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Ao mesmo tempo, possuímos uma consciência mais aguda dos problemas que a própria globalização veio criar e intensificar: na dinâmica da globalização, os problemas também não se detêm diante das fronteiras e surge globalizados e globais."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Concretamente, surgiram novos riscos, com uma dimensão nunca vista, que constituem matéria de muitas das interrogações sobre o futuro. Trata-se de riscos que resultam da própria atividade humana, do seu saber e tecnologia incidindo sobre o mundo. Falamos de riscos ambientais devido à intervenção humana descontrolada sobre a Natureza; também nos referimos a riscos de saúde, como por exemplo as pandemias. Ou, ainda, as ameaças à segurança coletiva e as violações dos direitos humanos. Num mundo aberto, os riscos não enfrentam barreiras. Em relação a estes riscos surge a consciência de que nenhum Estado pode resolver isoladamente esses problemas globais. Daí a necessidade de os Estados partilharem os problemas e as soluções, os recursos e as alternativas com outras organizações como a ONU e a UE."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O Estado deixou de ser o único agente de governação. Ao mesmo tempo, com a globalização, surge a consciência de que somos também cidadãos do mundo, que o mundo é a nossa casa. Essa cidadania traz consigo responsabilidades acrescidas, nomeadamente exige de nós uma maior participação no cuidado do planeta. Aí reside também a esperança dum futuro melhor."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Por um outro modelo de globalização"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "A globalização permite que a consciência, o debate e a ação face aos problemas que o Homem enfrenta se tornem universais, gerando movimentos à escala mundial para os combater, sejam eles a doença, a fome, a guerra, os desequilíbrios ecológicos, ou os problemas éticos que o desenvolvimento científico coloca. Os meios de comunicação permitem alertar para problemas que de outro modo seriam ocultados ou que demoraria a serem conhecidos."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Os textos que se seguem chamam-nos a atenção para a necessidade de adquirirmos consciência crítica sobre a globalização, incitando-nos ao debate e convidando-nos à ação."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "J. Ignacio Ramonet, Le Monde Diplomatic (Por uma outra ideia de globalização)",
+          "texto": "O Fórum Social Mundial será (é) um lugar de troca e de debates sobre as grandes opções económicas, sociais e culturais, científicas, tecnológicas e políticas com as quais a humanidade está confrontada, mas por oposição a Davos (Fórum Económico Mundial), esses desafios serão abordados segundo uma perspetiva cívica, ou seja, do ponto de vista dos cidadãos, não dos senhores das finanças. Os intelectuais e criadores convidados não estarão lá como peças decorativas, o que “mexe” num contrapoder planetário em emergência. Quanto aos ministros e governantes habituais de Davos, eles terão ocasião, se o quiserem, de constatar que existem outros atores da vida pública internacional… São iniciativas destas que mostram modestamente que um outro mundo é possível."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "J. Ignacio Ramonet, Le Monde Diplomatic (O modelo atual de globalização e um novo modelo a conquistar)",
+          "texto": "A OMC (Organização Mundial do Comércio) transformou-se, desde 1995, numa instituição dotada de poderes supranacionais e situada fora de qualquer controlo por parte das democracias parlamentares. Quando se propõe intervir, a OMC pode declarar as legislações nacionais, em matéria de direito laboral, de meio ambiente ou de saúde, contrárias à liberdade de comércio, e pedir a sua derrogação. Por outro lado, desde maio de 1995, no seio da OCDE, à margem da opinião pública dos diferentes países, negoceia-se o muito importante Acordo Multilateral Sobre o Investimento (AMI), que foi assinado em 1998, e que se orienta a dar plenos poderes aos investidores frente aos governos. O desarme do poder financeiro deve converter-se num objetivo de interesse cívico de primeira grandeza, se se quer evitar que o mundo do próximo século se transforme num jugo onde os predadores impõem a sua lei."
+        },
+        {
+          "tipo": "citacao",
+          "autor": "R. Carracedo, Cidadania, Nacionalismo e Direitos Humanos (Uma outra globalização a propósito dos direitos humanos)",
+          "texto": "O Ocidente sucumbiu persistentemente não só à tentação de dominar o mundo, mas também à de o configurar à sua imagem e semelhança. Deste modo, de forma direta ou indireta, os nossos belos ideais revolucionários apenas ocultavam o genocídio cultural… Pretender universalizar os direitos, os direitos humanos com a sua roupagem legal aos países africanos e asiáticos, significa, pelo menos, passar por alto a exigência de diferenciação que faz o contrapeso à universalidade, mas que lhe confere autenticidade. O universalismo dos direitos humanos que propomos não é um universalismo liberal-ocidental, mas um universalismo que se trata de constituir, a partir da discussão e da reelaboração da Declaração Universal, um universalismo autodiferenciado com adaptações razoáveis e interculturalmente convenientes. O processo de universalização… necessita de um reajustamento nos valores que exprimem a dignidade humana para atender devidamente às exigências de diferenciação. (…) Universalismo não se opões a diferencialismo mas a particularismo. Quando falo de universalidade e diferença, não me refiro ao universalismo… do capitalismo, que confunde universalismo com uniformidade e universalização com homogeneização, mas de um novo universalismo… em que se trata a realização de um valor-princípio (por exemplo, a liberdade) que se diferencia em várias direções."
+        },
+        {
+          "tipo": "subtitulo",
+          "conteudo": "Uma resposta europeia: o Fundo Europeu de Ajustamento à Globalização"
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Nascido da necessidade de solidariedade com os trabalhadores afetados por despedimentos coletivos decorrentes de ajustamentos comerciais, o Fundo Europeu de Ajustamento à Globalização (FEG) entrou em vigor no início de 2007, na sequência da adoção pelo Parlamento Europeu e pelo Conselho Europeu. Criado inicialmente para vigorar até 2013, encontra-se ainda operacional."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "Este fundo tem objetivo combater os efeitos negativos da globalização, sobretudo junto dos trabalhadores mais vulneráveis e menos qualificados de alguns setores que perderam os seus empregos, como resultados das mudanças ocorridas no comércio mundial. De que modo o faz? Financiando serviços personalizados tais como:"
+        },
+        {
+          "tipo": "citacao",
+          "autor": "Regulamento (CE) n.º 1927/2006 do Parlamento Europeu e do Conselho (in www.raizeditora.pt)",
+          "texto": "Assistência na procura de emprego, orientação profissional, formação e reconversão específicas, nomeadamente em competências ligadas às novas tecnologias da informação, validação da experiência adquirida, ajuda à recolocação e promoção do espírito empresarial ou apoio ao exercício de uma atividade por conta própria. Medidas especiais limitadas no tempo, tais como subsídios de procura de emprego, de mobilidade ou atribuídos a pessoas que participam em ações de formação e de aprendizagem ao longo da vida; e incentivos dirigidos, em particular, aos trabalhadores desfavorecidos ou mais idosos a permanecerem ou regressarem ao mercado de trabalho."
+        },
+        {
+          "tipo": "paragrafo",
+          "conteudo": "O fundo, procurando conciliar o crescimento económico e a coesão social, foi especialmente instituído para financiar o apoio individual àqueles trabalhadores, de modo a reintegrá-los o mais rapidamente possível no mercado de trabalho."
+        }
+      ]
+    }
+  ],
+  "referencias": [
+    "ALMEIDA, José; LOURENÇO, João – Ser Global Módulos 1-2, Porto Editora, 2017.",
+    "CARDOSO, Ana Margarida; et al. – Área de Integração – O Mundo – A globalização das aldeias, Raiz Editora, 2022.",
+    "RIBEIRO, Isabel; et al. – O Mundo – Cultura Global ou Globalização das Culturas?, Areal Editores, 2022."
+  ]
+}
