@@ -1,5 +1,5 @@
 import { formatCitation, getChunksByFilter, loadBlockDataset, normalizeText, searchKnowledgeBase, type QueryTerm } from './rag';
-import { areaOf, type BlockChunk, type BlockDataset, type BlockFilter, type Scope, type SubthemeCode } from './types';
+import { areaOf, type BlockChunk, type BlockDataset, type BlockFilter, type QuizQuestion, type Scope, type SubthemeCode } from './types';
 import type { ChatCitation } from './storage';
 
 export type QuickActionType = 'summary' | 'concepts' | 'recovery' | 'quiz';
@@ -39,6 +39,7 @@ export interface TutorResponse {
   text: string;
   citations: ChatCitation[];
   engineLabel: 'RAG Local (Fallback)';
+  quiz?: QuizQuestion[];
 }
 
 const STOPWORDS = new Set(
@@ -596,6 +597,143 @@ function buildRecoveryGuide(hits: Candidate[], dataset: BlockDataset | null): st
   return lines;
 }
 
+type Definition = { term: string; definition: string; chunk: BlockChunk };
+
+// Minúscula inicial, sem mexer em siglas ("UNESCO")
+const lowerFirst = (t: string): string =>
+  /^[A-ZÀ-Ú][a-zà-ú\s]/.test(t) ? `${t.charAt(0).toLowerCase()}${t.slice(1)}` : t;
+
+function tidyDefinition(raw: string): string {
+  // Citação seguida de referência bibliográfica: fica só o que está entre aspas
+  const quoted = raw.trim().match(/^“([^”]+)”/);
+  // Sem o "é/são" inicial: fica no formato "Conceito: definição" e não denuncia a opção certa
+  const text = lowerFirst((quoted ? quoted[1] : raw).trim().replace(/^(é|são)\s+/i, ''));
+  return /[.!?…]$/.test(text) ? text : `${text}.`;
+}
+
+// Conceitos do tema com a respetiva definição, tal como estão nos chunks
+function extractDefinitions(hits: Candidate[]): Definition[] {
+  const found = new Map<string, Definition>();
+  const add = (term: string, definition: string, chunk: BlockChunk) => {
+    const name = term.replace(/\s*\(.*\)/, '').trim();
+    const key = normalizeText(name);
+    if (!found.has(key)) {
+      const clean = `${name.charAt(0).toUpperCase()}${name.slice(1)}`;
+      found.set(key, { term: clean, definition: tidyDefinition(definition), chunk });
+    }
+  };
+
+  // 1) Definições destacadas no texto: “Pessoa” é ...
+  for (const { chunk } of hits) {
+    for (const paragraph of chunk.content.split('\n\n')) {
+      const m = paragraph.match(/^(?:Assim, )?“([^”]{3,40})”(?:, em sentido [^,]+,)? é (.+?\.)(?=\s|$)/);
+      if (m) add(m[1], m[2], chunk);
+    }
+  }
+  // A keyword pode ter ficado no chunk anterior ao da definição, por isso junta-se todas
+  const known = new Set(hits.flatMap((h) => h.chunk.keywords));
+  // 2) Blocos de conceito ("Termo: definição"), pela ordem das secções já alternada
+  for (const { chunk } of hits) {
+    for (const paragraph of chunk.content.split('\n\n')) {
+      const term = [...known].find((k) => paragraph.startsWith(`${k}:`));
+      if (term) add(term, paragraph.slice(term.length + 1), chunk);
+    }
+  }
+  return [...found.values()];
+}
+
+// Alterna entre secções para a lista e o quiz não ficarem presos à primeira
+function balanceDefinitions(defs: Definition[]): Definition[] {
+  const groups = new Map<string, Definition[]>();
+  for (const d of defs) {
+    const key = sectionKey(d.chunk);
+    groups.set(key, [...(groups.get(key) ?? []), d]);
+  }
+  const out: Definition[] = [];
+  for (let i = 0; out.length < defs.length; i += 1) {
+    for (const g of groups.values()) if (g[i]) out.push(g[i]);
+  }
+  return out;
+}
+
+// Baralhar determinístico: a mesma pergunta sai sempre igual
+function hash(text: string): number {
+  let h = 2166136261;
+  for (let i = 0; i < text.length; i += 1) h = Math.imul(h ^ text.charCodeAt(i), 16777619);
+  return h >>> 0;
+}
+
+// Esconde o próprio termo dentro da definição, para não denunciar a resposta
+function maskTerm(definition: string, term: string): string {
+  const escaped = term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return definition.replace(new RegExp(`(?<![\\p{L}])${escaped}(?![\\p{L}])`, 'giu'), '_____');
+}
+
+function shorten(text: string, max = 220): string {
+  const first = text.split(/(?<=[.!?])\s+(?=[A-ZÀ-Ú])/)[0];
+  return first.length <= max ? first : `${first.slice(0, first.lastIndexOf(' ', max))}…`;
+}
+
+// Dois conceitos demasiado próximos dariam duas opções defensáveis
+function tooClose(a: Definition, b: Definition): boolean {
+  const x = normalizeText(a.term);
+  const y = normalizeText(b.term);
+  return x.includes(y) || y.includes(x) || sentenceOverlap(a.definition, b.definition) >= 0.6;
+}
+
+function buildMultipleChoice(defs: Definition[], max = 5): QuizQuestion[] {
+  const questions: QuizQuestion[] = [];
+
+  for (const item of defs) {
+    if (questions.length >= max) break;
+    const seed = `${item.chunk.id}:${item.term}`;
+    const others = defs
+      .filter((d) => d !== item && !tooClose(d, item))
+      // primeiro os distratores de outras secções
+      .sort(
+        (a, b) =>
+          Number(sectionKey(a.chunk) === sectionKey(item.chunk)) -
+            Number(sectionKey(b.chunk) === sectionKey(item.chunk)) || hash(seed + a.term) - hash(seed + b.term)
+      );
+    const distractors: Definition[] = [];
+    for (const d of others) {
+      if (distractors.length < 3 && !distractors.some((x) => tooClose(x, d))) distractors.push(d);
+    }
+    if (distractors.length < 2) continue;
+
+    // Alterna o formato: escolher a definição / escolher o conceito
+    const askDefinition = questions.length % 2 === 0;
+    const label = (d: Definition) => (askDefinition ? shorten(maskTerm(d.definition, d.term)) : d.term);
+    const id = `q${questions.length + 1}-${item.chunk.id}`;
+    const options = [item, ...distractors]
+      .map((d) => ({ d, order: hash(`${seed}|${d.term}`) }))
+      .sort((a, b) => a.order - b.order)
+      .map(({ d }, i) => ({ id: `${id}-o${i + 1}`, label: label(d), correct: d === item }));
+
+    questions.push({
+      id,
+      prompt: askDefinition
+        ? `Qual é a definição de «${item.term}»?`
+        : `Que conceito corresponde a esta definição: «${shorten(maskTerm(item.definition, item.term))}»`,
+      options: options.map(({ id: optionId, label: text }) => ({ id: optionId, label: text })),
+      correctOptionId: options.find((o) => o.correct)!.id,
+      feedback: `${item.term}: ${item.definition} (Fonte: TP ${item.chunk.subthemeCode}, ${item.chunk.pageOrSection}.)`,
+      citationId: item.chunk.id,
+    });
+  }
+
+  return questions;
+}
+
+function quizAsText(questions: QuizQuestion[]): string {
+  return [
+    '### Quiz de revisão',
+    ...questions.map(
+      (q, i) => `${i + 1}. ${q.prompt}\n${q.options.map((o, j) => `   ${'abcd'[j]}) ${o.label}`).join('\n')}`
+    ),
+  ].join('\n\n');
+}
+
 export async function generateGroundedTutorReply(params: {
   prompt: string;
   blockFilter: BlockFilter;
@@ -640,7 +778,16 @@ export async function generateGroundedTutorReply(params: {
   // A recuperação cobre o TP todo; o resto cita só o que entrou na síntese
   const hitsForCitations = uniqueBySection(action === 'recovery' ? pool : hitsForSynthesis, 4);
 
-  const citations: ChatCitation[] = hitsForCitations.map((h) => ({
+  // Conceitos e quiz citam as secções de onde saíram as definições
+  const definitions =
+    action === 'concepts' || action === 'quiz' ? balanceDefinitions(extractDefinitions(pool)) : [];
+  const quiz = action === 'quiz' ? buildMultipleChoice(definitions) : [];
+  const usedIds = new Set(
+    action === 'quiz' ? quiz.map((q) => q.citationId) : definitions.slice(0, 12).map((d) => d.chunk.id)
+  );
+  const cited = uniqueBySection(pool.filter((h) => usedIds.has(h.chunk.id)), 4);
+
+  const citations: ChatCitation[] = (cited.length ? cited : hitsForCitations).map((h) => ({
     id: h.chunk.id,
     label: h.citationLabel,
     subthemeCode: h.chunk.subthemeCode,
@@ -686,19 +833,26 @@ export async function generateGroundedTutorReply(params: {
   }
 
   if (action === 'quiz') {
+    if (quiz.length) {
+      // o citationId aponta para o chip da mesma secção
+      const linked = quiz.map((q) => {
+        const source = pool.find((h) => h.chunk.id === q.citationId);
+        const chip = source && cited.find((c) => sectionKey(c.chunk) === sectionKey(source.chunk));
+        return { ...q, citationId: chip?.chunk.id };
+      });
+      return { text: quizAsText(linked), quiz: linked, citations, engineLabel: 'RAG Local (Fallback)' };
+    }
+    // Sem definições suficientes para escolha múltipla: perguntas abertas
     const lines = buildQuiz(groupBySection(pool));
     return { text: lines.join('\n'), citations, engineLabel: 'RAG Local (Fallback)' };
   }
 
   if (action === 'concepts') {
-    const concepts = extractConcepts(pool);
-    const lines: string[] = [];
-    if (concepts.length) lines.push(`**Conceitos-chave:** ${concepts.join(', ')}`);
-    hitsForCitations.forEach((h) => {
-      const first = splitSentences(h.chunk.content, h.chunk.pageOrSection)[0];
-      if (first) lines.push(`- ${stripLeadingConnector(first)}`);
-    });
-    return { text: lines.join('\n'), citations, engineLabel: 'RAG Local (Fallback)' };
+    const lines = definitions.slice(0, 12).map((d) => `- **${d.term}:** ${d.definition}`);
+    const text = lines.length
+      ? lines.join('\n')
+      : 'Este tema ainda não tem definições de conceitos identificadas nas fontes carregadas.';
+    return { text, citations, engineLabel: 'RAG Local (Fallback)' };
   }
 
   const first = hitsForSynthesis[0];

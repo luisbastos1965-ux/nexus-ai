@@ -1,4 +1,4 @@
-import type { AreaCode, BlockFilter, Descriptor, Scope, SubthemeCode } from './types';
+import type { AreaCode, BlockFilter, Descriptor, QuizQuestion, Scope, SubthemeCode } from './types';
 
 export interface ChatCitation {
   id: string;
@@ -19,6 +19,7 @@ export interface ChatMessage {
   content: string;
   createdAt: number;
   citations?: ChatCitation[];
+  quiz?: QuizQuestion[];
 }
 
 export interface ChatSession {

@@ -78,6 +78,21 @@ export interface BlockDataset {
   chunks: BlockChunk[];
 }
 
+export interface QuizOption {
+  id: string;
+  label: string;
+}
+
+export interface QuizQuestion {
+  id: string;
+  prompt: string;
+  options: QuizOption[];
+  correctOptionId: string;
+  /** Explicação baseada no excerto de onde saiu a pergunta */
+  feedback: string;
+  citationId?: string;
+}
+
 export interface SearchHit {
   chunk: BlockChunk;
   score: number;

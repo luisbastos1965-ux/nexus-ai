@@ -5,6 +5,7 @@ import { ArrowUp, Menu, Sparkles } from 'lucide-react';
 import Sidebar from '@/components/layout/Sidebar';
 import TopicPicker from '@/components/chat/TopicPicker';
 import SourceModal from '@/components/chat/SourceModal';
+import QuizCards from '@/components/QuizCards';
 import { loadProgramManifest } from '@/lib/rag';
 import { loadSessions, saveSessions, type ChatCitation, type ChatMessage, type ChatSession } from '@/lib/storage';
 import { generateGroundedTutorReply, QUICK_ACTIONS, type QuickActionType } from '@/lib/llm';
@@ -72,7 +73,7 @@ export default function HomePage() {
     add({ role: 'user', content }); setInput(''); setBusy(true);
     try {
       const r = await generateGroundedTutorReply({ prompt: content, blockFilter, subthemeCode: subthemeFilter, action });
-      add({ role: 'assistant', content: r.text, citations: r.citations });
+      add({ role: 'assistant', content: r.text, citations: r.citations, quiz: r.quiz });
     } catch {
       add({ role: 'assistant', content: 'Não foi possível ler as fontes. Tenta enviar de novo.' });
     } finally { setBusy(false); }
@@ -131,12 +132,16 @@ export default function HomePage() {
         </div>
         <div className="thin-scrollbar min-h-0 flex-1 overflow-y-auto px-3 py-4" aria-live="polite">
           {!active?.messages.length ? (
-            <h1 className="display grid h-full place-items-center text-center text-3xl">Por onde começas?</h1>
+            <h1 className="display grid h-full place-items-center text-center text-3xl">Pronto para pensar fora da caixa?</h1>
           ) : (
             <div className="mx-auto max-w-3xl space-y-2">
               {active.messages.map((m) => (
                 <article key={m.id} className={`whitespace-pre-line rounded-2xl px-4 py-3 text-sm leading-relaxed ${m.role === 'user' ? 'ml-auto w-fit max-w-[85%] bg-[var(--ink)] text-[var(--sheet)]' : 'sheet'}`}>
-                  {rich(m.content)}
+                  {m.quiz?.length ? (
+                    <QuizCards messageId={m.id} questions={m.quiz} />
+                  ) : (
+                    rich(m.content)
+                  )}
                   {!!m.citations?.length && (
                     <div className="line mt-2 flex flex-wrap gap-1.5 border-t pt-2">
                       {m.citations.map((c) => (
