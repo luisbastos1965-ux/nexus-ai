@@ -1,31 +1,41 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useMemo, useSyncExternalStore } from 'react';
 import type { QuizQuestion } from '@/lib/types';
 
 type Answers = Record<string, string>; // questionId -> optionId
 
 const storageKey = (messageId: string) => `nexus-quiz:${messageId}`;
 
-export default function QuizCards({ messageId, questions }: { messageId: string; questions: QuizQuestion[] }) {
-  const [answers, setAnswers] = useState<Answers>({});
+// Respostas em memória (recurso sem armazenamento) e quem as está a observar
+const memory = new Map<string, string>();
+const listeners = new Set<() => void>();
+const subscribe = (listener: () => void) => {
+  listeners.add(listener);
+  return () => { listeners.delete(listener); };
+};
+const read = (key: string) => {
+  const cached = memory.get(key);
+  if (cached !== undefined) return cached;
+  try { return localStorage.getItem(key) ?? '{}'; } catch { return '{}'; }
+};
 
-  // Lido só no cliente, para não haver erros de hidratação no App Router
-  useEffect(() => {
-    try {
-      setAnswers(JSON.parse(localStorage.getItem(storageKey(messageId)) ?? '{}') as Answers);
-    } catch {
-      setAnswers({});
-    }
-  }, [messageId]);
+export default function QuizCards({ messageId, questions }: { messageId: string; questions: QuizQuestion[] }) {
+  const key = storageKey(messageId);
+  const raw = useSyncExternalStore(subscribe, () => read(key), () => '{}');
+  const answers = useMemo<Answers>(() => {
+    try { return (JSON.parse(raw) as Answers | null) ?? {}; } catch { return {}; }
+  }, [raw]);
 
   const save = (next: Answers) => {
-    setAnswers(next);
+    const value = JSON.stringify(next);
+    memory.set(key, value);
     try {
-      localStorage.setItem(storageKey(messageId), JSON.stringify(next));
+      localStorage.setItem(key, value);
     } catch {
       // sem armazenamento: as respostas ficam só em memória
     }
+    listeners.forEach((listener) => listener());
   };
 
   const answered = questions.filter((q) => answers[q.id]).length;

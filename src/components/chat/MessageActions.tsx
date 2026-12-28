@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import { Check, Copy, Languages, Plus, Share2, Square, Volume2, X } from 'lucide-react';
 import { FOLLOW_UPS } from '@/lib/llm';
 import type { ChatMessage } from '@/lib/storage';
@@ -35,6 +35,27 @@ type BrowserTranslator = {
 };
 const translatorApi = () => (window as unknown as { Translator?: BrowserTranslator }).Translator;
 
+// Capacidades do browser: não mudam, e no servidor contam como indisponíveis
+const noSubscribe = () => () => {};
+const unsupported = () => false;
+const hasSpeech = () => 'speechSynthesis' in window;
+const hasShare = () => typeof navigator.share === 'function';
+const hasTranslator = () => !!translatorApi();
+
+function IconButton({ label, onClick, pressed, children }: {
+  label: string;
+  onClick: () => void;
+  pressed?: boolean;
+  children: React.ReactNode;
+}) {
+  return (
+    <button type="button" title={label} aria-label={label} aria-pressed={pressed} onClick={onClick}
+      className={`grid h-8 w-8 place-items-center rounded-lg hover:bg-[var(--paper)] ${pressed ? '' : 'muted'}`}>
+      {children}
+    </button>
+  );
+}
+
 type Props = {
   message: ChatMessage;
   isLast: boolean;
@@ -46,18 +67,16 @@ export default function MessageActions({ message, isLast, busy, onSend }: Props)
   const [copied, setCopied] = useState(false);
   const [speaking, setSpeaking] = useState(false);
   const [open, setOpen] = useState(false); // barra de ferramentas do "+"
-  const [can, setCan] = useState({ speak: false, share: false });
+  const canSpeak = useSyncExternalStore(noSubscribe, hasSpeech, unsupported);
+  const canShare = useSyncExternalStore(noSubscribe, hasShare, unsupported);
+  const canTranslate = useSyncExternalStore(noSubscribe, hasTranslator, unsupported);
   const [langs, setLangs] = useState(false);
   const [translation, setTranslation] = useState<{ lang: string; text: string } | null>(null);
   const [status, setStatus] = useState('');
-  const [canTranslate, setCanTranslate] = useState(false);
   const reading = useRef(false);
   const chipsRef = useRef<HTMLDivElement>(null);
 
-  // Só no cliente: cada botão aparece apenas se o browser o suportar
   useEffect(() => {
-    setCan({ speak: 'speechSynthesis' in window, share: typeof navigator.share === 'function' });
-    setCanTranslate(!!translatorApi());
     // pede já a lista de vozes: alguns browsers só a carregam depois do primeiro pedido
     if ('speechSynthesis' in window) window.speechSynthesis.getVoices();
     return () => {
@@ -121,13 +140,6 @@ export default function MessageActions({ message, isLast, busy, onSend }: Props)
     } catch {} // sem permissão ou fora de HTTPS
   }
 
-  const icon = (label: string, child: React.ReactNode, onClick: () => void, pressed?: boolean) => (
-    <button type="button" title={label} aria-label={label} aria-pressed={pressed} onClick={onClick}
-      className={`grid h-8 w-8 place-items-center rounded-lg hover:bg-[var(--paper)] ${pressed ? '' : 'muted'}`}>
-      {child}
-    </button>
-  );
-
   const chips = isLast && message.citations?.length && !message.quiz
     ? Object.entries(FOLLOW_UPS).filter(([key]) => key !== 'criteria' || message.citations?.some((c) => c.criteria))
     : [];
@@ -136,12 +148,29 @@ export default function MessageActions({ message, isLast, busy, onSend }: Props)
     <div className="mt-2 grid gap-2 whitespace-normal">
       <div className="flex items-center">
         {/* rodado 180° para o quadrado inteiro ficar em cima, à esquerda */}
-        {icon(copied ? 'Copiado' : 'Copiar', copied ? <Check size={16} /> : <Copy size={16} className="rotate-180" />, () => void copy())}
-        {can.speak && icon(speaking ? 'Parar leitura' : 'Ouvir', speaking ? <Square size={14} /> : <Volume2 size={16} />, listen, speaking)}
-        {can.share && icon('Partilhar', <Share2 size={16} />, () => void navigator.share({ text: plain(message.content) }).catch(() => {}))}
-        {canTranslate && !message.quiz && icon('Traduzir', <Languages size={16} />, () => { setLangs(!langs); setTranslation(null); setStatus(''); }, langs)}
-        {!!chips.length && icon(open ? 'Fechar ferramentas' : 'Mais ferramentas',
-          <Plus size={18} className={`transition-transform ${open ? 'rotate-45' : ''}`} />, () => setOpen(!open), open)}
+        <IconButton label={copied ? 'Copiado' : 'Copiar'} onClick={() => void copy()}>
+          {copied ? <Check size={16} /> : <Copy size={16} className="rotate-180" />}
+        </IconButton>
+        {canSpeak && (
+          <IconButton label={speaking ? 'Parar leitura' : 'Ouvir'} onClick={() => listen()} pressed={speaking}>
+            {speaking ? <Square size={14} /> : <Volume2 size={16} />}
+          </IconButton>
+        )}
+        {canShare && (
+          <IconButton label="Partilhar" onClick={() => void navigator.share({ text: plain(message.content) }).catch(() => {})}>
+            <Share2 size={16} />
+          </IconButton>
+        )}
+        {canTranslate && !message.quiz && (
+          <IconButton label="Traduzir" onClick={() => { setLangs(!langs); setTranslation(null); setStatus(''); }} pressed={langs}>
+            <Languages size={16} />
+          </IconButton>
+        )}
+        {!!chips.length && (
+          <IconButton label={open ? 'Fechar ferramentas' : 'Mais ferramentas'} onClick={() => setOpen(!open)} pressed={open}>
+            <Plus size={18} className={`transition-transform ${open ? 'rotate-45' : ''}`} />
+          </IconButton>
+        )}
       </div>
       {langs && (
         <div className="rounded-2xl border border-[var(--line)] p-1">

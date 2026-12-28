@@ -1,5 +1,5 @@
 'use client';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import { Newsreader, Archivo } from 'next/font/google';
 import { ArrowDown, ArrowUp, Menu, Pencil, Sparkles, Square } from 'lucide-react';
 import Sidebar from '@/components/layout/Sidebar';
@@ -23,6 +23,25 @@ const fresh = (): ChatSession => ({
   subthemeFilter: 'ALL', pinned: false, updatedAt: Date.now(), messages: [],
 });
 
+// Tema guardado em 'nexus_theme'; a variável serve de recurso se não houver armazenamento
+let themeDark: boolean | null = null;
+const themeListeners = new Set<() => void>();
+const subscribeTheme = (listener: () => void) => {
+  themeListeners.add(listener);
+  return () => { themeListeners.delete(listener); };
+};
+const readTheme = () => {
+  if (themeDark === null) {
+    try { themeDark = localStorage.getItem('nexus_theme') === 'dark'; } catch { themeDark = false; }
+  }
+  return themeDark;
+};
+const writeTheme = (value: boolean) => {
+  themeDark = value;
+  try { localStorage.setItem('nexus_theme', value ? 'dark' : 'light'); } catch {}
+  themeListeners.forEach((listener) => listener());
+};
+
 // Mostra o **negrito** das respostas e retira os marcadores de título.
 const rich = (text: string) =>
   text.replace(/^### /gm, '').split(/(\*\*[^*]+\*\*)/g).map((part, i) =>
@@ -40,7 +59,7 @@ export default function HomePage() {
   const [drawer, setDrawer] = useState(false);
   const [picking, setPicking] = useState(false);
   const [tools, setTools] = useState(false);
-  const [dark, setDark] = useState(false);
+  const dark = useSyncExternalStore(subscribeTheme, readTheme, () => false);
   const [source, setSource] = useState<ChatCitation | null>(null);
   const [scrolledUp, setScrolledUp] = useState(false);
   const [intro, setIntro] = useState(false); // animação de entrada a correr
@@ -51,9 +70,11 @@ export default function HomePage() {
 
   useEffect(() => {
     void loadProgramManifest().then(setManifest);
-    const saved = loadSessions();
-    setSessions(saved); setActiveId(saved[0]?.id ?? ''); setReady(true);
-    try { setDark(localStorage.getItem('nexus_theme') === 'dark'); } catch {}
+    // Depois da hidratação, fora do corpo síncrono do efeito
+    queueMicrotask(() => {
+      const saved = loadSessions();
+      setSessions(saved); setActiveId(saved[0]?.id ?? ''); setReady(true);
+    });
   }, []);
   useEffect(() => { if (ready) saveSessions(sessions); }, [sessions, ready]);
   useEffect(() => {
@@ -118,7 +139,7 @@ export default function HomePage() {
     onToggle: () => setCollapsed((c) => !c),
     onNew: () => { setDrawer(false); setPicking(true); },
     dark,
-    onTheme: () => { setDark(!dark); try { localStorage.setItem('nexus_theme', dark ? 'light' : 'dark'); } catch {} },
+    onTheme: () => writeTheme(!dark),
     onSelect: (id: string) => { setActiveId(id); setDrawer(false); },
     onPin: (id: string) => patch(id, (s) => ({ pinned: !s.pinned })),
     onRename: (id: string, title: string) => patch(id, () => ({ title })),
